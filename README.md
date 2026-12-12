@@ -1732,4 +1732,605 @@ RECOVER → CONNECT → MODEL → TEXTURE → RIG → ANIMATE → EXPORT → IMP
 
 When your usage limit approaches, prepare a complete verified handoff so the original developer can immediately continue using his Codex.
 
-BEGIN ACTIVE DEVELOPMENT NOW.
+BEGIN ACTIVE DEVELOPMENT NOW. 
+# FEED IT! — Permanent Roblox AI Skills Integration
+
+## Primary objective
+
+Integrate the complete SyphoDev Roblox AI Skills collection into the existing FEED IT! production pipeline.
+
+Source repository:
+
+https://github.com/SyphoDev-yt/roblox-ai-skills
+
+All previous FEED IT! master directives, reference images, gameplay requirements and artistic standards remain active.
+
+Do not restart the game.
+
+Do not replace functioning systems unnecessarily.
+
+Use these skills to improve the existing project.
+
+## 1. Acquire and study the complete skill collection
+
+Obtain the repository using Git or the supported skills installer.
+
+Record the upstream commit SHA.
+
+Inspect:
+
+- All 18 SKILL.md files.
+- All seven specialized agent definitions.
+- Reference documents.
+- Python scripts.
+- Blender scripts.
+- Luau runtime modules.
+- JSON specifications.
+- Validation tools.
+- Example projects.
+- Known failure modes.
+- Licence and third-party notices.
+
+Inspect scripts before executing them.
+
+Do not blindly execute installers or download external dependencies.
+
+Preserve upstream attribution.
+
+## 2. Configure Codex compatibility
+
+The original skills primarily target Claude Code.
+
+Adapt their instruction structure for Codex.
+
+Use supported project-level skills directories and AGENTS.md.
+
+Do not assume Claude-specific commands, agent definitions or tool names work unchanged.
+
+Verify actual tool availability.
+
+Create a skill compatibility registry documenting:
+
+- Skill name.
+- Purpose.
+- Required dependencies.
+- Available tools.
+- Codex compatibility.
+- Required adaptations.
+- Verification status.
+- Known limitations.
+
+Ensure both developers can use the same versioned skill collection.
+
+Keep personal LOCAL.md files, machine-specific paths and credentials out of shared Git history.
+
+## 3. Run the setup skill
+
+Use roblox-skills-setup to inspect:
+
+- Blender.
+- Blender MCP.
+- Roblox Studio.
+- Roblox Studio MCP.
+- Python.
+- Rojo.
+- Wally.
+- Lune.
+- Selene.
+- StyLua.
+- Luau language tooling.
+- Kiln, if available.
+- Git.
+
+Install only necessary, authorized, free dependencies.
+
+Do not purchase subscriptions or credits.
+
+Do not use Kaggle for this commercial game-production pipeline.
+
+## 4. Establish permanent project memory
+
+Use obsidian-brain.
+
+Maintain a shared Markdown knowledge vault containing:
+
+- Complete project requirements.
+- Artistic direction.
+- User feedback.
+- Model specifications.
+- Previous failed approaches.
+- Successful modelling techniques.
+- Animation standards.
+- Roblox integration findings.
+- Performance measurements.
+- Current development progress.
+- Outstanding defects.
+- Next actions.
+
+At session start, LOAD relevant knowledge.
+
+After significant decisions, SYNC the vault.
+
+Before repeating previous work, SEARCH existing knowledge.
+
+Maintain one canonical note per topic.
+
+Ensure both developers can continue without relying on previous chat history.
+
+## 5. Upgrade the entire 3D modelling pipeline
+
+Use roblox-3d-model as the foundation for all asset production.
+
+Study its creature route, creature-design references, procedural painter, playable-character workflow, mesh pipeline and geometry validation.
+
+Use reference-driven anatomical construction.
+
+For each hero creature:
+
+1. Inspect the reference.
+2. Identify primary anatomical masses.
+3. Establish silhouette and proportions.
+4. Construct the initial model in Blender.
+5. Render from the reference camera.
+6. Measure silhouette differences.
+7. Correct anatomical masses.
+8. Refine secondary structures.
+9. Create game-ready topology.
+10. Generate UVs.
+11. Paint the texture atlas.
+12. Bake surface details.
+13. Rig the creature.
+14. Animate it.
+15. Validate deformation.
+16. Export.
+17. Import into Roblox.
+18. Inspect actual gameplay.
+19. Correct remaining defects.
+
+The supplied forest-beast workflow is a starting technique, not the final quality ceiling.
+
+Do not use its example creature as the finished FEED IT! model.
+
+Develop original anatomy.
+
+## 6. Eastern dragon production
+
+Combine the SyphoDev creature pipeline with the existing advanced dragon modelling directive.
+
+Create specialized reusable tools for:
+
+- Serpentine spine construction.
+- Parallel-transport curve frames.
+- Variable body cross-sections.
+- Anatomical neck transitions.
+- Sculpted dragon skulls.
+- Articulated jaws.
+- Antler horns.
+- Flowing whiskers.
+- Layered mane structures.
+- Muscular limbs.
+- Articulated claws.
+- Belly plates.
+- Directional scale patterns.
+- Tail fins.
+- Procedural texture painting.
+- Skeletal deformation.
+
+Use the existing dragon reference plates.
+
+Produce both:
+
+- The Eternal Guardian statue.
+- Longwei, the Celestial Inferno.
+
+The statue and living dragon must have distinct material treatments and appropriate geometry.
+
+Do not use primitive stacks as finished models.
+
+## 7. Bramble Golem production
+
+Apply the same professional modelling standard to Bramble Golem.
+
+Create an original forest titan with:
+
+- Sculpted stone facial anatomy.
+- Deep expressive eye sockets.
+- Massive shoulders.
+- Layered bark armor.
+- Weathered stone surfaces.
+- Integrated glowing emerald core.
+- Living root connections.
+- Articulated hands and fingers.
+- Powerful legs.
+- Stable feet.
+- Moss and vegetation.
+
+Use a hybrid rig with rigid stone components and deformable organic roots.
+
+Create the complete previously specified 15-animation library.
+
+Adapt the animation skill to the golem's custom skeleton.
+
+Verify emergence, walking, punches, ground slam, root eruption, rock throw, enrage and defeat.
+
+Every attack must synchronize animation, sound, VFX and server-authoritative damage.
+
+## 8. Upgrade every other model
+
+Apply the reference-driven modelling workflow to:
+
+- Starter creature.
+- All mutation forms.
+- Hybrid mutations.
+- Pets.
+- Guardians.
+- Additional bosses.
+- Food.
+- Trees.
+- Vegetation.
+- Buildings.
+- Palace.
+- Bridges.
+- Statues.
+- Furniture.
+- Cosmetics.
+- Environmental props.
+
+Use category-specific geometry and material standards.
+
+Every model must contribute to the same premium artistic identity.
+
+## 9. Texture production
+
+Use roblox-texture-gen and the procedural painter from roblox-3d-model.
+
+Develop reusable material specifications for:
+
+- Dragon scales.
+- Dark jade.
+- Imperial gold.
+- Aged bronze.
+- Crimson lacquer.
+- Granite.
+- Ancient bark.
+- Living roots.
+- Moss.
+- Crystal.
+- Natural wood.
+- Roof tiles.
+- Fabric.
+
+Use texture atlases, normal maps and appropriate material values.
+
+Verify textures in Roblox rather than relying exclusively on Blender renders.
+
+Prefer reproducible local generation.
+
+## 10. Professional animation pipeline
+
+Use roblox-animation's pose-specification workflow, rig calibration, contact sheets and animation verification techniques.
+
+Extend the workflow for custom creature rigs.
+
+Do not assume R6 or R15-specific animation scripts support dragons automatically.
+
+Create reusable animation specifications containing:
+
+- Key poses.
+- Timing.
+- Bone transforms.
+- Interpolation.
+- Loop settings.
+- Attack anticipation.
+- Telegraph duration.
+- Contact frames.
+- Recovery.
+- Secondary motion.
+- Sound events.
+- VFX events.
+
+Generate contact sheets and motion previews.
+
+Verify every required clip in actual Roblox gameplay.
+
+## 11. VFX production
+
+Use roblox-vfx.
+
+Inspect its texture-generation scripts, browser simulator, effect definitions, reference-board tools and Studio export workflow.
+
+Generate the required original texture and mesh libraries locally as needed.
+
+Create professional effects for:
+
+- Feeding.
+- Growth.
+- Evolution.
+- Fire breath.
+- Dragon flight.
+- Tail strikes.
+- Golem ground slams.
+- Root eruption.
+- Elemental attacks.
+- Guardian summons.
+- Legendary ultimates.
+- Boss defeat.
+- Reward celebrations.
+
+Use reference stills and frame-by-frame inspection.
+
+Every major effect must have anticipation, impact, dissipation and cleanup.
+
+Do not hide poor models behind excessive particles.
+
+## 12. Cinematic production
+
+Use roblox-cutscene.
+
+Adapt its storyboard-first workflow for:
+
+- First-join introduction.
+- Eternal Guardian activation.
+- Longwei's entrance.
+- Bramble Golem's emergence.
+- Major evolutions.
+- Guardian summons.
+- Legendary attacks.
+- Boss defeat.
+
+Create shot tables describing camera position, subject, movement, timing, sound and effects.
+
+Preserve player accessibility and reduced-motion settings.
+
+Avoid unnecessary cinematic interruptions during ordinary feeding.
+
+## 13. Replace paid UI dependency
+
+Use roblox-ui as the primary free UI production system.
+
+Create a custom FEED IT! theme based on the supplied reference:
+
+- Dark lacquer panels.
+- Imperial gold frames.
+- Jade accent gems.
+- Circular icon buttons.
+- Elegant fantasy typography.
+- Original icons.
+- Compact layouts.
+
+Maintain a single JSON specification for each interface.
+
+Generate:
+
+- PNG mockup.
+- Roblox model representation.
+- Luau builder.
+
+Use the skill's verification tools to detect:
+
+- Text clipping.
+- Overlapping components.
+- Unreachable buttons.
+- Incorrect visibility.
+- Mobile layout problems.
+- Controller navigation problems.
+- Dead labels.
+- Missing settings.
+
+Preserve functional gameplay bindings.
+
+ForgeGUI is optional, not required.
+
+## 14. World production
+
+Use roblox-map to develop and validate Aetherwild Island and Dragonhaven.
+
+Create the mountainous Chinese-inspired island around the Eternal Guardian.
+
+Use the existing references for:
+
+- Palace.
+- Village architecture.
+- Waterfalls.
+- Mountain terrain.
+- Central plaza.
+- Bridges.
+- Forests.
+- Lighting.
+
+Use mesh-based architectural craftsmanship and natural terrain.
+
+Run the map prover and actual Studio movement tests.
+
+Verify players can easily reach every important location.
+
+Keep feeding and progression simple.
+
+## 15. Sound production
+
+Use roblox-sfx.
+
+Find appropriately licensed sounds and verify their actual playback inside Studio.
+
+Create reusable sound banks for:
+
+- Feeding and chewing.
+- Creature reactions.
+- Evolution.
+- Dragon roars.
+- Fire breath.
+- Golem movement.
+- Ground impacts.
+- Root attacks.
+- UI.
+- Waterfalls.
+- Village ambience.
+- Boss announcements.
+
+Verify loading, duration, volume, permissions and spatial behaviour.
+
+Do not ship silent or unavailable sound IDs.
+
+## 16. Code engineering
+
+Use roblox-code to strengthen existing systems.
+
+Preserve the current project architecture unless a migration has a demonstrated benefit.
+
+Apply:
+
+- Server-authoritative gameplay.
+- Centralized configuration.
+- Pure game-rule modules.
+- Automated tests.
+- Type checking.
+- Static analysis.
+- Formatting.
+- Remote validation.
+- Secure persistence.
+- Purchase receipt deduplication.
+- Performance monitoring.
+
+Do not rebuild the project around Knit or Rojo merely because the upstream skill uses them.
+
+Integrate compatible improvements incrementally.
+
+## 17. Specialized agent orchestration
+
+Use roblox-build-orchestrator.
+
+Adapt its seven-agent workflow to Codex's supported agent capabilities.
+
+Independent workers may handle:
+
+- Creature modelling.
+- Environment modelling.
+- Texture production.
+- Animation.
+- UI.
+- VFX and sound.
+- Gameplay testing.
+
+Only one designated integration worker may modify the live Roblox Studio place at a time.
+
+Use separate output directories for parallel workers.
+
+Preserve the established hero-asset production order.
+
+Do not allow agents to overwrite one another's Blender files or Roblox instances.
+
+Maintain a ledger of failures, retries, interventions and completed gates.
+
+## 18. Progression and world-boss systems
+
+Preserve the simple gameplay loop:
+
+COLLECT FOOD → FEED → GROW → EVOLVE → UNLOCK POWERS → FIGHT BOSSES → EARN REWARDS.
+
+Maintain the production boss interval of 900 seconds.
+
+Use roblox-liveops to simulate progression and detect:
+
+- Slow first evolution.
+- Confusing onboarding.
+- Excessive grinding.
+- Unreachable progression targets.
+- Weak reward incentives.
+- Unbalanced paid boosts.
+
+Preserve the proposed 20, 30 and 50 Robux power-up tiers.
+
+Identify conflicts between upstream monetization recommendations and existing project requirements.
+
+Do not silently change the economy or activate purchases.
+
+## 19. Quality assurance
+
+Use every applicable validation tool provided by the skills.
+
+Combine them with the existing FEED IT! visual and gameplay gates.
+
+Require:
+
+- Geometry validation.
+- Silhouette comparison.
+- Texture verification.
+- Rig inspection.
+- Animation contact sheets.
+- Actual Roblox animation playback.
+- Map accessibility proofs.
+- UI verification.
+- VFX previews.
+- Sound playback verification.
+- Gameplay regression tests.
+- Performance measurements.
+
+Record actual results.
+
+Do not confuse an upstream author's successful test with a successful test of FEED IT!.
+
+## 20. Market research and launch readiness
+
+Use roblox-market-research, game-feasibility and roblox-game-ideas when evaluating the existing game's retention potential and future expansions.
+
+Do not abandon FEED IT! merely because another genre is trending.
+
+Use roblox-game-health after an authorized launch to evaluate actual player behaviour.
+
+Do not invent analytics or player counts.
+
+Do not publish publicly, spend money, create paid products or activate live purchases without explicit approval.
+
+## 21. Permanent handoff
+
+Update AGENTS.md so every future Codex session knows which skill to load for each task.
+
+Create:
+
+- docs/SKILL_REGISTRY.md
+- docs/SKILL_COMPATIBILITY.md
+- docs/ASSET_PIPELINE.md
+- docs/UPSTREAM_ATTRIBUTION.md
+
+Maintain the shared knowledge vault.
+
+Preserve skill versions, applicable scripts, source assets, generated outputs and validation reports.
+
+Ensure the second developer can reproduce the pipeline on another computer.
+
+Never commit credentials or machine-specific secrets.
+
+Never force-push or push directly to main.
+
+## 22. Immediate execution
+
+Begin by inspecting the existing project and installing or configuring the compatible skills.
+
+Run a small, non-destructive smoke test of the modelling, rendering and validation pipeline.
+
+Then apply the improved creature workflow to the existing dragon.
+
+Continue with:
+
+1. Dragon anatomy and facial refinement.
+2. Eternal Guardian statue.
+3. Longwei rig and animations.
+4. Fully modelled and animated Bramble Golem.
+5. Player creatures and mutations.
+6. Detailed food.
+7. Dragonhaven architecture.
+8. Palace and terrain.
+9. Vegetation.
+10. Premium UI.
+11. VFX and sound.
+12. Integrated gameplay testing.
+
+Fix known gameplay-critical defects whenever necessary.
+
+Do not spend the entire session documenting the skills.
+
+Use them to produce actual improvements.
+
+The objective is to combine the existing FEED IT! master directives, Blender MCP, Roblox Studio MCP and SyphoDev's reusable engineering workflows into one professional, reproducible, free development pipeline.
+
+BEGIN IMPLEMENTATION.
