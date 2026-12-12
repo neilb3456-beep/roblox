@@ -66,7 +66,7 @@ function S.Feed(player,id,abilityReach)
  local unlocked=S.Unlock(s); S.Metrics.Feeds+=1
  s.UltimateCharge=math.min(100,(s.UltimateCharge or 0)+4)
  player:SetAttribute("LastEat",workspace:GetServerTimeNow())
- effect:FireAllClients("Eat",{Position=food.Position,Color=f.Color,UserId=player.UserId,XP=xp,Mutation=unlocked})
+ effect:FireAllClients("Eat",{Pickup=id,Position=food.Position,Color=f.Color,UserId=player.UserId,XP=xp,Mutation=unlocked})
  S.Push(player,unlocked and ("DISCOVERED "..C.MutationById[unlocked].Name) or nil)
  if food.Region=="SunnyMeadow" then S.CheckMeadow(player) end
  Tween:Create(food.Main,TweenInfo.new(.22),{Size=Vector3.one*.05,Transparency=1}):Play()
@@ -125,6 +125,7 @@ local function nearby(player,range)
 end
 local function bossHit(player,mutation,amount,reach)
  local boss=S.Boss; local r=root(player)
+ if boss and boss.WorldEnd and not BossEncounter.CanJoin(boss,workspace:GetServerTimeNow()) then return false end
  if not boss or boss.Dead or not r or (r.Position-boss.Position).Magnitude>(reach or 28) then return false end
  local definition=C.MutationById[mutation]
  local family=definition and definition.Family or "Nature"
@@ -140,9 +141,8 @@ local function bossHit(player,mutation,amount,reach)
    if s then s.Data.Coins+=100; s.Data.XP+=180; S.Push(contributor,"TEAM FEAST! +100 crumbs / +180 XP") end
   end
   for _,p in boss.Model:GetDescendants() do if p:IsA("BasePart") then p.Transparency=.8 end end
-  task.delay(30,function()
-   BossEncounter.Reset(boss,os.clock())
-  end)
+  -- A single server clock owns recovery, so an old delay cannot reset a new event.
+  boss.RestoreAt=workspace:GetServerTimeNow()+C.WorldBoss.Recovery
  end
  return true
 end
@@ -259,16 +259,27 @@ function S.Travel(player,destination)
  local s=S.Players[player]; local r=root(player)
  local humanoid=player.Character and player.Character:FindFirstChildOfClass("Humanoid")
  if not s or not r or not humanoid or humanoid.Health<=0 then return false,"Wait until you respawn" end
- if destination~="Village" and destination~="Meadow" then return false end
+ local joining=destination=="WorldBoss"
+ if joining then
+  if not BossEncounter.CanJoin(S.Boss,workspace:GetServerTimeNow()) then return false,"The world event has closed" end
+ elseif destination~="Village" and destination~="Meadow" then return false end
  if destination=="Meadow" and C.Progress(s.Data.XP)<5 then return false,"Reach level 5 to visit Sunny Meadow" end
  if (s.TravelAt or 0)>os.clock() then return false,"Portal recharging" end
  s.TravelAt=os.clock()+3
  local meadow=destination=="Meadow"
  player:SetAttribute("CurrentStage",meadow and "SunnyMeadow" or "SnackVillage")
  if meadow then s.Data.Region=true end
- player.Character:PivotTo(CFrame.new(meadow and 230 or 0,6,meadow and 53 or 57))
+ if joining then
+  local away=S.Boss.Position-S.Boss.Home
+  -- Enter along the arena axis, clear of the electric orchard to the west.
+  local landing=S.Boss.Home+Vector3.new(0,0,away.Z < -5 and 17 or -17)
+  player.Character:PivotTo(CFrame.lookAt(landing,S.Boss.Home))
+  effect:FireClient(player,"ArenaArrival",{Landing=landing,Focus=S.Boss.Position})
+ else
+  player.Character:PivotTo(CFrame.new(meadow and 230 or 0,6,meadow and 53 or 57))
+ end
  r.AssemblyLinearVelocity=Vector3.zero; r.AssemblyAngularVelocity=Vector3.zero
- S.Push(player,meadow and "Welcome to Sunny Meadow" or "Welcome home to Evergrove Village")
+ if joining then S.Push(player) else S.Push(player,meadow and "Welcome to Sunny Meadow" or "Welcome home to Dragonhaven") end
  return true
 end
 function S.Handle(player,kind,value)
@@ -345,6 +356,7 @@ function S.BuildFood()
 end
 function S.BuildBoss()
  S.Boss=BossEncounter.Create(C.BossHealth)
+ BossEncounter.Schedule(S.Boss,workspace:GetServerTimeNow())
 end
 function S.BuildMeadowEnemies()
  S.MeadowEnemies={}
@@ -455,7 +467,7 @@ function S.Init()
       end
      elseif stage=="SunnyMeadow" and r.Position.X<145 then
       player:SetAttribute("CurrentStage","SnackVillage")
-      S.Push(player,"Back in Evergrove Village")
+      S.Push(player,"Back in Dragonhaven")
       stage="SnackVillage"
      end
     end
@@ -491,12 +503,12 @@ function S.Init()
  end
  prompt.Triggered:Connect(S.EnterMeadow)
  local returnGate=Instance.new("Part"); returnGate.Name="MeadowReturn"; returnGate.Transparency=1; returnGate.Size=Vector3.new(12,8,2); returnGate.Position=Vector3.new(230,5,65); returnGate.Anchored=true; returnGate.CanCollide=false; returnGate.Parent=workspace
- local returnPrompt=Instance.new("ProximityPrompt"); returnPrompt.ActionText="Return to Evergrove"; returnPrompt.ObjectText="Meadow portal"; returnPrompt.MaxActivationDistance=12; returnPrompt.Parent=returnGate
+ local returnPrompt=Instance.new("ProximityPrompt"); returnPrompt.ActionText="Return to Dragonhaven"; returnPrompt.ObjectText="Meadow portal"; returnPrompt.MaxActivationDistance=12; returnPrompt.Parent=returnGate
  function S.ReturnMeadow(player)
   local s=S.Players[player]; local r=root(player)
   if not s or not r or player:GetAttribute("CurrentStage")~="SunnyMeadow" or (r.Position-returnGate.Position).Magnitude>15 then return false end
   player:SetAttribute("CurrentStage","SnackVillage"); player.Character:PivotTo(CFrame.new(0,5,57)); r.AssemblyLinearVelocity=Vector3.zero
-  S.Push(player,"Back in Evergrove Village")
+  S.Push(player,"Back in Dragonhaven")
   return true
  end
  returnPrompt.Triggered:Connect(S.ReturnMeadow)

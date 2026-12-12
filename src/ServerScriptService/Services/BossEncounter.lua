@@ -1,6 +1,7 @@
 -- Bounded server-owned encounter. No client can choose damage, targets or rewards.
 local Players=game:GetService("Players")
 local RS=game:GetService("ReplicatedStorage")
+local Timing=require(RS.Shared.GameConfig).WorldBoss
 local B={}
 local HOME=Vector3.new(82,6,6)
 local function living(player)
@@ -15,6 +16,7 @@ function B.ClearWarning(b)
  b.Attack=nil
 end
 function B.Reset(b,now)
+ b.RestoreAt=nil
  for contributor in b.Contributors do b.Model:SetAttribute("Contribution_"..contributor.UserId,nil) end
  B.ClearWarning(b); b.Position=HOME; b.Health=b.MaxHealth; b.Dead=false; b.Contributors={}; b.LastFamily=nil
  b.Started=nil; b.EmptyAt=nil; b.NextAttack=now+3; b.RecoverUntil=nil; b.ImpactAt=nil; b.Phase=1; b.Stuck=0; b.VisualHealth=b.Health; b.FlashUntil=0; pivotBoss(b,CFrame.new(HOME))
@@ -153,8 +155,70 @@ local function pose(b,now)
   b.Core.Color=now<(b.FlashUntil or 0) and Color3.fromHex("FFF8DC") or Color3.fromHex(warning and "FFD37F" or "91C885"):Lerp(Color3.fromHex("D9FFA9"),pulse*.55)
  end
 end
+-- One clock per server. The beginner fight stays available between world windows.
+-- Deadlines advance from their original anchor, even if a server step arrives late.
+function B.Schedule(b,now)
+ b.NextWorld=now+Timing.Interval
+ b.BaseHealth=b.MaxHealth
+ b.Model:SetAttribute("NextWorld",b.NextWorld)
+ b.Model:SetAttribute("WorldState","Inactive")
+end
+
+function B.CanJoin(b,now)
+ return b and not b.Dead and b.WorldEnd~=nil and now<b.WorldEnd
+end
+
+function B.Advance(b,now,clock)
+ if not b.NextWorld then return end
+ local function event(name)
+  if b.Model:GetAttribute("WorldState")~=name then b.Model:SetAttribute("WorldState",name) end
+ end
+ if b.WorldEnd then
+  if not b.Dead and now<b.WorldEnd then
+   event("Active")
+   b.Model:SetAttribute("TimeLeft",math.ceil(b.WorldEnd-now))
+   return
+  end
+  b.Model:SetAttribute("WorldResult",b.Dead and "Defeated" or "Expired")
+  b.WorldEnd=nil
+  b.Model:SetAttribute("WorldEnd",nil)
+  b.RestoreAt=now+Timing.Recovery
+  b.Dead=true
+  B.ClearWarning(b)
+ end
+ if b.RestoreAt and now>=b.RestoreAt then
+  b.MaxHealth=b.BaseHealth
+  b.Model:SetAttribute("MaxHealth",b.MaxHealth)
+  B.Reset(b,clock)
+ end
+ if now>=b.NextWorld then
+  local start=b.NextWorld+math.floor((now-b.NextWorld)/Timing.Interval)*Timing.Interval
+  b.NextWorld=start+Timing.Interval
+  b.Model:SetAttribute("NextWorld",b.NextWorld)
+  if now<start+Timing.Duration then
+   -- Preserve earned damage and credit if players are in a beginner fight.
+   if b.Dead or not next(b.Contributors) then B.Reset(b,clock) end
+   b.Health+=Timing.MaxHealth-b.MaxHealth
+   b.MaxHealth=Timing.MaxHealth
+   b.VisualHealth=b.Health
+   b.WorldEnd=start+Timing.Duration
+   b.Model:SetAttribute("Health",b.Health)
+   b.Model:SetAttribute("MaxHealth",b.MaxHealth)
+   b.Model:SetAttribute("WorldEnd",b.WorldEnd)
+   b.Model:SetAttribute("TimeLeft",math.ceil(b.WorldEnd-now))
+   b.Model:SetAttribute("WorldResult",nil)
+   event("Active")
+   return
+  end
+ end
+ local untilStart=b.NextWorld-now
+ event(untilStart<=Timing.Prepare and "Preparing" or untilStart<=Timing.Announce and "Announced"
+  or b.RestoreAt and "Cooldown" or "Inactive")
+end
+
 function B.Step(b,dt,now)
- if b.Dead then B.ClearWarning(b); state(b,"Defeated"); return end
+ B.Advance(b,workspace:GetServerTimeNow(),now)
+ if b.Dead then B.ClearWarning(b); state(b,b.RestoreAt and b.Health>0 and "Expired" or "Defeated"); return end
  dt=math.clamp(dt,0,.2)
  b.Phase=b.Health<=b.MaxHealth*.2 and 3 or b.Health<=b.MaxHealth*.5 and 2 or 1; b.Model:SetAttribute("Phase",b.Phase)
  if b.Health<(b.VisualHealth or b.Health) then b.FlashUntil=now+.2 end
@@ -172,12 +236,15 @@ function B.Step(b,dt,now)
   B.ClearWarning(b); b.EmptyAt=b.EmptyAt or now; state(b,"Returning")
   local delta=HOME-b.Position
   if delta.Magnitude>.1 then b.Position+=delta.Unit*math.min(delta.Magnitude,dt*8); pivotBoss(b,CFrame.new(b.Position)) end
-  if now-b.EmptyAt>=8 then B.Reset(b,now) end
+  if not b.WorldEnd and now-b.EmptyAt>=8 then B.Reset(b,now) end
   return
  end
  b.EmptyAt=nil; b.Started=b.Started or now
- local left=math.max(0,math.ceil(180-(now-b.Started))); b.Model:SetAttribute("TimeLeft",left)
- if left==0 then B.Reset(b,now); b.Stats.Recoveries+=1; return end
+ if not b.WorldEnd then
+  local left=math.max(0,math.ceil(180-(now-b.Started)))
+  b.Model:SetAttribute("TimeLeft",left)
+  if left==0 then B.Reset(b,now); b.Stats.Recoveries+=1; return end
+ end
  if b.Attack then
   if now>=b.Attack.ResolveAt then
    local attack=b.Attack

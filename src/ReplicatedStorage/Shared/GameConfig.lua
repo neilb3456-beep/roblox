@@ -22,6 +22,7 @@ C.CombatDamage = {
  Electric={M1=11,E=23,R=33,F=90},
 }
 C.BossHealth = 420
+C.WorldBoss = {Interval=900, Announce=60, Prepare=15, Duration=180, MaxHealth=840, Recovery=30}
 C.DevelopmentData = true -- Isolated session adapter; never writes production data.
 export type Food = {Id:string, Name:string, Family:string, XP:number, Coins:number, Level:number, Size:number, Color:Color3, Shape:string}
 C.Foods = {

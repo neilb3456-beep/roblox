@@ -53,7 +53,7 @@ local function button(name,parent,text,size,pos,callback,tag)
  if callback then b.Activated:Connect(callback) end; return b
 end
 local status=obj("Frame","Status",gui,UDim2.new(.5,0,0,85),UDim2.fromOffset(12,12)); round(status,14); outline(status)
-status.BackgroundColor3=Color3.fromHex("24434A")
+status.BackgroundColor3=Color3.fromHex("192F30")
 local statusConstraint=Instance.new("UISizeConstraint"); statusConstraint.MinSize=Vector2.new(220,0); statusConstraint.MaxSize=Vector2.new(310,85); statusConstraint.Parent=status
 local portrait=Instance.new("ViewportFrame"); portrait.Name="MonsterPortrait"; portrait.Size=UDim2.fromOffset(61,61); portrait.Position=UDim2.fromOffset(9,10); portrait.BackgroundColor3=Color3.fromHex("47606B"); portrait.Ambient=Color3.fromRGB(190,198,219); portrait.LightColor=Color3.fromRGB(255,229,184); portrait.Parent=status; round(portrait,11)
 local portraitRim=Instance.new("UIStroke"); portraitRim.Color=Color3.fromHex("E7C47D"); portraitRim.Thickness=2; portraitRim.Parent=portrait
@@ -85,16 +85,16 @@ local menuConstraint=Instance.new("UISizeConstraint"); menuConstraint.MaxSize=Ve
 local nav=obj("Frame","Navigation",gui,UDim2.fromOffset(132,268),UDim2.fromOffset(12,111)); nav.BackgroundTransparency=1
 local navToggle=button("NavigationToggle",gui,"MENU",UDim2.fromOffset(70,36),UDim2.fromOffset(12,108)); navToggle.Visible=false; navToggle.BackgroundColor3=Color3.fromHex("2B6C6D"); navToggle.TextColor3=Color3.fromHex("FFFFFF")
 local refreshNav
-local objective=obj("Frame","ObjectiveCard",gui,UDim2.new(.31,0,0,52),UDim2.new(.5,0,0,12)); objective.AnchorPoint=Vector2.new(.5,0); objective.BackgroundColor3=Color3.fromHex("24434A"); round(objective,11); outline(objective)
+local objective=obj("Frame","ObjectiveCard",gui,UDim2.new(.31,0,0,52),UDim2.new(.5,0,0,12)); objective.AnchorPoint=Vector2.new(.5,0); objective.BackgroundColor3=Color3.fromHex("192F30"); round(objective,11); outline(objective)
 local objectiveC=Instance.new("UISizeConstraint"); objectiveC.MaxSize=Vector2.new(320,52); objectiveC.Parent=objective
 local objectiveStripe=obj("Frame","ObjectiveStripe",objective,UDim2.fromOffset(5,34),UDim2.fromOffset(9,8)); objectiveStripe.BackgroundColor3=Color3.fromHex("EFC467"); round(objectiveStripe,4)
-local region=label("Region",objective,"EVERGROVE  /  AETHERWILD",UDim2.new(1,-33,0,17),UDim2.fromOffset(23,3),"Small"); region.Font=Enum.Font.GothamBold; region.TextXAlignment=Enum.TextXAlignment.Left; region.TextColor3=Color3.fromHex("F3D488")
+local region=label("Region",objective,"DRAGONHAVEN  /  AETHERWILD",UDim2.new(1,-33,0,17),UDim2.fromOffset(23,3),"Small"); region.Font=Enum.Font.GothamBold; region.TextXAlignment=Enum.TextXAlignment.Left; region.TextColor3=Color3.fromHex("F3D488")
 local hint=label("Hint",objective,"A hungry friend found you. Feed it 4 snacks of one element.",UDim2.new(1,-33,0,29),UDim2.fromOffset(23,19)); hint.Font=Enum.Font.GothamBold; hint.TextSize=12; hint.TextXAlignment=Enum.TextXAlignment.Left; hint.TextWrapped=true; hint.TextColor3=Color3.fromHex("F8F4E9")
 local toast=label("Toast",gui,"",UDim2.new(.85,0,0,58),UDim2.new(.5,0,.55,0),"Title"); toast.AnchorPoint=Vector2.new(.5,.5); toast.TextWrapped=true; toast.Visible=false
 local footer=obj("Frame","ActionDeck",gui,UDim2.new(.62,0,0,58),UDim2.new(.5,0,1,-16)); footer.AnchorPoint=Vector2.new(.5,1); footer.BackgroundTransparency=1
 local footerC=Instance.new("UISizeConstraint"); footerC.MinSize=Vector2.new(280,0); footerC.MaxSize=Vector2.new(350,58); footerC.Parent=footer
-local feedButton=button("Feed",footer,"FEED  [E]",UDim2.new(.5,-5,0,44),UDim2.fromOffset(0,0),nil,"Mint"); feedButton.BackgroundColor3=Color3.fromHex("67CBA1"); feedButton.TextColor3=Color3.fromHex("183D3D")
-local abilityButton=button("Ability",footer,"EVOLVE FIRST  [Q]",UDim2.new(.5,-5,0,44),UDim2.new(.5,5,0,0)); abilityButton.BackgroundColor3=Color3.fromHex("D28D5E"); abilityButton.TextColor3=Color3.fromHex("3E2C24")
+local feedButton=button("Feed",footer,"FEED  [E]",UDim2.new(.5,-5,0,44),UDim2.fromOffset(0,0),nil,"Mint"); feedButton.BackgroundColor3=Color3.fromHex("55C29E"); feedButton.TextColor3=Color3.fromHex("183D3D")
+local abilityButton=button("Ability",footer,"EVOLVE FIRST  [Q]",UDim2.new(.5,-5,0,44),UDim2.new(.5,5,0,0)); abilityButton.BackgroundColor3=Color3.fromHex("E2AF60"); abilityButton.TextColor3=Color3.fromHex("3E2C24")
 local targetLabel=label("Target",footer,"Approach a snack",UDim2.new(1,0,0,14),UDim2.fromOffset(0,45),"Small"); targetLabel.TextXAlignment=Enum.TextXAlignment.Center; targetLabel.TextColor3=Color3.fromHex("FFFFFF"); targetLabel.TextStrokeColor3=Color3.fromHex("32283E"); targetLabel.TextStrokeTransparency=.12
 -- Four game actions remain visible while leaving the middle of the screen open.
 -- The server owns damage, cooldowns and ultimate charge; these are display controls.
@@ -124,8 +124,8 @@ for index,slot in {"M1","E","R","F"} do
  local key=label("Binding",card,slot,UDim2.fromOffset(20,13),UDim2.new(1,-23,0,1)); key.Font=Enum.Font.GothamBold; key.TextSize=9; key.TextColor3=Color3.fromHex("F4D69A")
  local chargeBack=obj("Frame","ChargeTrack",card,UDim2.new(1,-12,0,4),UDim2.fromOffset(6,55)); chargeBack.BackgroundColor3=Color3.fromHex("172A2B"); round(chargeBack,3); chargeBack.Visible=slot=="F"
  local chargeFill=obj("Frame","ChargeFill",chargeBack,UDim2.fromScale(0,1),UDim2.new()); chargeFill.BackgroundColor3=Color3.fromHex("F5D477"); round(chargeFill,3)
- local veil=obj("Frame","CooldownVeil",card,UDim2.fromScale(1,1),UDim2.new()); veil.BackgroundColor3=Color3.fromHex("14252B"); veil.BackgroundTransparency=.2; veil.Visible=true; round(veil,10)
- local timer=label("CooldownText",veil,"LOCKED",UDim2.fromScale(1,1),UDim2.new()); timer.Font=Enum.Font.GothamBold; timer.TextSize=10; timer.TextColor3=Color3.fromHex("FFF2D0")
+ local veil=obj("Frame","CooldownVeil",card,UDim2.fromScale(1,1),UDim2.new()); veil.BackgroundColor3=Color3.fromHex("14252B"); veil.BackgroundTransparency=.36; veil.Visible=true; round(veil,10)
+ local timer=label("CooldownText",veil,"LOCKED",UDim2.fromScale(1,.62),UDim2.new()); timer.Font=Enum.Font.GothamBold; timer.TextSize=10; timer.TextColor3=Color3.fromHex("FFF2D0")
  combatButtons[slot]={Button=card,Icon=mark,Title=title,Key=key,Veil=veil,Timer=timer,Charge=chargeFill}
 end
 local modal=obj("Frame","Journal",gui,UDim2.new(.88,0,.72,0),UDim2.fromScale(.5,.52)); modal.AnchorPoint=Vector2.new(.5,.5); round(modal,24); outline(modal); modal.Visible=false; modal.ZIndex=10
@@ -144,7 +144,15 @@ local layout=nil
 local data=nil; local activeTab="Mutations"; local nearest=nil; local toastVersion=0
 local combatReady={}; local ultimateCharge=0; local combatFamily="Nature"; local combatLevel=1
 -- Only appears near the arena. Server attributes supply health, phase and contribution.
+local join=button("JoinWorld",gui,"",UDim2.fromOffset(238,38),UDim2.new(1,-12,0,70),function()
+ action:FireServer("Travel","WorldBoss")
+end)
+join.AnchorPoint=Vector2.new(1,0); join.Visible=false; join.TextSize=12
+join.TextColor3=Color3.fromHex("FFEBC1")
+join.TextScaled=true
+local joinText=Instance.new("UITextSizeConstraint"); joinText.MaxTextSize=12; joinText.Parent=join
 local bossPanel=obj("Frame","BossPanel",gui,UDim2.new(.43,0,0,88),UDim2.new(.5,0,0,12)); bossPanel.AnchorPoint=Vector2.new(.5,0); bossPanel.Visible=false; round(bossPanel,12); outline(bossPanel)
+for _,panel in {currency,status,objective,join,bossPanel} do panel.UIStroke.Color=Color3.fromHex("C89C51"); panel.UIStroke.Thickness=2 end
 local bossPanelLimit=Instance.new("UISizeConstraint"); bossPanelLimit.MaxSize=Vector2.new(400,88); bossPanelLimit.Parent=bossPanel
 local bossTitle=label("BossTitle",bossPanel,"BRAMBLE GOLEM",UDim2.new(1,-16,0,24),UDim2.fromOffset(8,3)); bossTitle.Font=Enum.Font.FredokaOne
 local bossTrack=obj("Frame","BossTrack",bossPanel,UDim2.new(1,-24,0,13),UDim2.fromOffset(12,31)); bossTrack.BackgroundColor3=Color3.fromHex("483C4C"); round(bossTrack,6)
@@ -222,7 +230,7 @@ local function refreshMenu()
   card("First discoveries","Feed four snacks of one family to discover its creature form. Mix families to find hybrids.")
   card("Sunny Meadow",data.MeadowComplete and "Complete. You earned a win, Pipseed and Thornheart." or "Reach level 5, collect six meadow seeds and defeat two Bramblelings.")
  elseif activeTab=="Teleport" then
-  card("Evergrove Village","Your home is the central FEED IT! fountain. The wooded crossing leads east.","TRAVEL",function() closeMenu(); action:FireServer("Travel","Village") end)
+  card("Dragonhaven","Your home is the central FEED IT! fountain. The wooded crossing leads east.","TRAVEL",function() closeMenu(); action:FireServer("Travel","Village") end)
   local unlocked=C.Progress(data.XP)>=5
   card("Sunny Meadow",unlocked and "Unlocked. Find six seeds and defeat two Bramblelings." or "Reach level 5 to unlock the meadow portal.",unlocked and "TRAVEL" or nil,unlocked and function() closeMenu(); action:FireServer("Travel","Meadow") end or nil)
  end
@@ -233,41 +241,62 @@ local function open(tab)
  status.Visible=false; currency.Visible=false; menuRow.Visible=false; nav.Visible=false; navToggle.Visible=false; footer.Visible=false; combatBar.Visible=false; objective.Visible=false; bossPanel.Visible=false
  GuiService.TouchControlsEnabled=false
 end
-local navColors={"EDB374","A4D6B2","86C8BE","E5A5A0","E8CA78","92BBD0","C5B6A4"}
+local navColors={"713228","164C41","273B48","613532","57412B","214049","322C30"}
 local function drawNavIcon(buttonObject,kind)
- local icon=obj("Frame","Icon",buttonObject,UDim2.fromOffset(27,27),UDim2.fromOffset(6,4)); icon.BackgroundColor3=Color3.fromHex("FFF4D8"); round(icon,7)
- local ink=Color3.fromHex("3C3833")
+ local icon=obj("Frame","Icon",buttonObject,UDim2.fromOffset(27,27),UDim2.fromOffset(6,4)); icon.BackgroundColor3=Color3.fromHex("E9B961"); round(icon,15)
+ local ink=Color3.fromHex("362325")
  local function shape(name,w,h,x,y,rot,roundness)
   local piece=obj("Frame",name,icon,UDim2.fromOffset(w,h),UDim2.fromOffset(x,y)); piece.BackgroundColor3=ink; piece.Rotation=rot or 0; if roundness then round(piece,roundness) end; return piece
  end
  if kind=="Shop" then
-  shape("Counter",17,3,5,17); shape("Awning",19,4,4,7); shape("Door",7,7,10,10)
+  shape("Counter",17,3,5,17); shape("Awning",19,4,4,7); shape("Door",13,7,7,10); shape("Opening",6,6,10,11).BackgroundColor3=icon.BackgroundColor3
  elseif kind=="Mutations" then
   shape("GeneA",11,11,4,8,45,2); shape("GeneB",8,8,15,11,45,2)
  elseif kind=="Collection" then
-  shape("PageBack",12,15,6,5,-12,2); shape("PageFront",12,15,10,8,5,2)
+  shape("PageBack",12,15,6,5,-12,2); shape("PageFront",12,15,10,8,5,2); shape("Page",8,11,12,10,5,1).BackgroundColor3=icon.BackgroundColor3
  elseif kind=="Pets" then
   shape("Paw",12,9,8,14,0,6); shape("ToeA",5,5,5,6,0,4); shape("ToeB",5,5,11,4,0,4); shape("ToeC",5,5,18,6,0,4)
  elseif kind=="Quests" then
-  shape("Note",15,17,6,5,0,2); shape("LineA",8,2,9,9); shape("LineB",7,2,9,14)
+  shape("Note",15,17,6,5,0,2); shape("LineA",8,2,9,9).BackgroundColor3=icon.BackgroundColor3; shape("LineB",7,2,9,14).BackgroundColor3=icon.BackgroundColor3
  elseif kind=="Teleport" then
   local ring=shape("Portal",17,17,5,5,0,10); local hole=obj("Frame","Core",ring,UDim2.fromOffset(9,9),UDim2.fromOffset(4,4)); hole.BackgroundColor3=Color3.fromHex("FFF4D8"); round(hole,8)
  elseif kind=="Settings" then
-  shape("SpokeH",18,4,4,12); shape("SpokeV",4,18,11,5); shape("Cog",10,10,8,9,45,2)
+  shape("SpokeH",18,4,4,12); shape("SpokeV",4,18,11,5); shape("Cog",12,12,7,8,45,2); shape("Center",6,6,10,11,0,4).BackgroundColor3=icon.BackgroundColor3
  end
 end
 for i,item in {{"Shop","SHOP"},{"Mutations","MUTATE"},{"Collection","COLLECT"},{"Pets","PETS"},{"Quests","QUESTS"},{"Teleport","TRAVEL"},{"Settings","SETTINGS"}} do
  local tab,title=item[1],item[2]
  local b=button("Nav"..tab,nav,title,UDim2.fromOffset(132,34),UDim2.fromOffset(0,(i-1)*39),function() open(tab=="Collection" and "Foods" or tab) end)
- b.BackgroundColor3=Color3.fromHex(navColors[i]); b.TextColor3=Color3.fromHex("302F29"); b.TextXAlignment=Enum.TextXAlignment.Right; b.TextSize=12
+ b.BackgroundColor3=Color3.fromHex(navColors[i]); b.TextColor3=Color3.fromHex("F9E6BD"); b.TextXAlignment=Enum.TextXAlignment.Right; b.TextSize=12
  local pad=Instance.new("UIPadding"); pad.PaddingRight=UDim.new(0,8); pad.Parent=b
+ b.LayoutOrder=i-1
  drawNavIcon(b,tab)
- b.MouseEnter:Connect(function() if not (data and data.Settings.ReducedMotion) then Tween:Create(b,TweenInfo.new(.12),{Position=UDim2.fromOffset(4,(i-1)*39)}):Play() end end)
- b.MouseLeave:Connect(function() Tween:Create(b,TweenInfo.new(.12),{Position=UDim2.fromOffset(0,(i-1)*39)}):Play() end)
+ b.UIStroke.Color=Color3.fromHex("D3A655"); b.UIStroke.Thickness=1.5; b.ButtonShine.Visible=false
+ b.MouseEnter:Connect(function() if gui.AbsoluteSize.Y>480 and not (data and data.Settings.ReducedMotion) then Tween:Create(b,TweenInfo.new(.12),{Position=UDim2.fromOffset(4,(i-1)*39)}):Play() end end)
+ b.MouseLeave:Connect(function() if gui.AbsoluteSize.Y<=480 then return end; Tween:Create(b,TweenInfo.new(.12),{Position=UDim2.fromOffset(0,(i-1)*39)}):Play() end)
 end
 local navExpanded=false
+local combatScale=Instance.new("UIScale"); combatScale.Parent=combatBar
+local statusScale=Instance.new("UIScale"); statusScale.Parent=status
+local navScale=Instance.new("UIScale"); navScale.Parent=nav
+nav.ZIndex=6
 refreshNav=function()
  local compactView=gui.AbsoluteSize.Y<500 or UIS.PreferredInput==Enum.PreferredInput.Touch
+ local phone=gui.AbsoluteSize.Y<=480
+ if modal.Visible then navExpanded=false end
+ combatScale.Scale=phone and .74 or 1
+ statusScale.Scale=phone and .82 or 1
+ combatBar.Position=UDim2.new(.5,0,1,phone and -57 or -84)
+ navScale.Scale=phone and math.min(.96,gui.AbsoluteSize.X/610) or 1
+ navToggle.Position=UDim2.fromOffset(phone and 6 or 12,phone and 76 or 108)
+ nav.Position=phone and UDim2.new(.5,-263*navScale.Scale,0,88) or UDim2.fromOffset(12,111)
+ nav.Size=phone and UDim2.fromOffset(544,80) or UDim2.fromOffset(132,268)
+ for _,v in nav:GetChildren() do
+  if v:IsA("TextButton") then
+   local index=v.LayoutOrder
+   v.Position=phone and UDim2.fromOffset(index%4*136,math.floor(index/4)*40) or UDim2.fromOffset(0,index*39)
+  end
+ end
  navToggle.Visible=compactView and not modal.Visible
  nav.Visible=not modal.Visible and (not compactView or navExpanded)
 end
@@ -289,7 +318,7 @@ local function responsive(o,props)
  end
  rule("#"..o.Name,baseline); rule("@Compact >> #"..o.Name,props)
 end
-responsive(status,{Size=UDim2.new(.42,0,0,82)})
+responsive(status,{Position=UDim2.fromOffset(6,5),Size=UDim2.new(.38,0,0,78)})
 responsive(portrait,{Position=UDim2.fromOffset(6,7),Size=UDim2.fromOffset(56,56)})
 responsive(status.Logo,{Position=UDim2.fromOffset(68,4),Size=UDim2.new(1,-130,0,22),TextSize=18})
 responsive(levelPlate,{Position=UDim2.new(1,-60,0,4),Size=UDim2.fromOffset(53,22)})
@@ -298,23 +327,24 @@ responsive(mutationLabel,{Position=UDim2.fromOffset(68,27),Size=UDim2.new(1,-76,
 responsive(xpBack,{Position=UDim2.fromOffset(68,50),Size=UDim2.new(1,-77,0,6)})
 responsive(xpLabel,{Position=UDim2.fromOffset(68,59),Size=UDim2.new(1,-76,0,14),TextSize=9})
 responsive(xpGain,{Position=UDim2.new(1,-72,0,59),Size=UDim2.fromOffset(64,14),TextSize=10})
-responsive(currency,{Size=UDim2.new(.24,0,0,40)})
+responsive(currency,{Position=UDim2.new(1,-6,0,5),Size=UDim2.new(.18,0,0,36)})
 responsive(coinIcon,{Position=UDim2.fromOffset(8,7),Size=UDim2.fromOffset(24,24)})
 responsive(coinLabel,{Position=UDim2.fromOffset(38,0),Size=UDim2.new(1,-40,1,0),TextSize=13})
 responsive(menuRow,{Position=UDim2.new(1,-12,0,60),Size=UDim2.new(.24,0,0,35)})
-responsive(objective,{Position=UDim2.new(.5,0,0,104),Size=UDim2.new(.71,0,0,34)})
+responsive(objective,{Position=UDim2.new(.565,0,0,5),Size=UDim2.new(.445,0,0,34)})
 responsive(objectiveStripe,{Size=UDim2.fromOffset(4,22),Position=UDim2.fromOffset(7,6)})
 responsive(region,{Visible=false})
 responsive(hint,{Position=UDim2.fromOffset(17,3),Size=UDim2.new(1,-24,0,28),TextSize=11})
-responsive(bossPanel,{Position=UDim2.new(.5,0,0,104),Size=UDim2.new(.71,0,0,66)})
+responsive(join,{Position=UDim2.new(1,-6,0,47),Size=UDim2.new(.28,0,0,33)})
+responsive(bossPanel,{Position=UDim2.new(.20,6,0,5),Size=UDim2.new(.40,0,0,66)})
 responsive(bossTitle,{Size=UDim2.new(1,-12,0,17),Position=UDim2.fromOffset(6,2),TextSize=13})
 responsive(bossTrack,{Size=UDim2.new(1,-18,0,8),Position=UDim2.fromOffset(9,20)})
 responsive(bossDetail,{Size=UDim2.new(1,-12,0,15),Position=UDim2.fromOffset(6,30),TextSize=10})
 responsive(bossWarning,{Size=UDim2.new(1,-12,0,15),Position=UDim2.fromOffset(6,46),TextSize=10})
-responsive(footer,{Size=UDim2.new(.58,0,0,60),Position=UDim2.new(.5,0,1,-12)})
-responsive(feedButton,{Size=UDim2.new(.5,-5,0,43),Position=UDim2.fromOffset(0,0),TextSize=12})
-responsive(abilityButton,{Size=UDim2.new(.5,-5,0,43),Position=UDim2.new(.5,5,0,0),TextSize=12})
-responsive(targetLabel,{Position=UDim2.fromOffset(0,44),TextSize=10})
+responsive(footer,{Size=UDim2.new(.5,0,0,53),Position=UDim2.new(.5,0,1,-1)})
+responsive(feedButton,{Size=UDim2.new(.5,-5,0,38),Position=UDim2.fromOffset(0,0),TextSize=12})
+responsive(abilityButton,{Size=UDim2.new(.5,-5,0,38),Position=UDim2.new(.5,5,0,0),TextSize=12})
+responsive(targetLabel,{Position=UDim2.fromOffset(0,38),TextSize=10})
 responsive(modal,{Size=UDim2.new(.88,0,.90,0)})
 responsive(modalTitle,{TextSize=22})
 local function feed() if nearest and not modal.Visible then action:FireServer("Feed",nearest.Name) else notify("Find a snack along the path") end end
@@ -372,6 +402,7 @@ local function refreshCombat()
   local locked=not data or combatLevel<required or (slot~="M1" and data.Mutation=="Mochi")
   local charging=slot=="F" and ultimateCharge<100
   item.Title.Text=names[slot]
+  item.Title.ZIndex=3; item.Title.TextColor3=Color3.fromHex(locked and "D6C8B1" or "F9F2DD")
   item.Key.Text=touch and "" or pad and combatKeys[slot][2] or combatKeys[slot][1]
   item.Charge.Size=UDim2.fromScale(slot=="F" and ultimateCharge/100 or 0,1)
   item.Veil.Visible=locked or charging or remaining>0
@@ -406,9 +437,9 @@ remotes.State.OnClientEvent:Connect(function(snapshot)
  local seeds=0; for i=1,6 do if data.MeadowSeeds and data.MeadowSeeds["Meadow_"..i] then seeds+=1 end end
  if player:GetAttribute("CurrentStage")=="SunnyMeadow" then
   region.Text="SUNNY MEADOW  /  01"
-  hint.Text=data.MeadowComplete and "Sunny Meadow clear! Return to Evergrove and challenge the Bramble Golem." or "Collect meadow seeds "..seeds.."/6 • Defeat Bramblelings "..(data.MeadowDefeats or 0).."/2"
+  hint.Text=data.MeadowComplete and "Sunny Meadow clear! Return to Dragonhaven and challenge the Bramble Golem." or "Collect meadow seeds "..seeds.."/6 • Defeat Bramblelings "..(data.MeadowDefeats or 0).."/2"
  else
-  region.Text="EVERGROVE  /  AETHERWILD"
+  region.Text="DRAGONHAVEN  /  AETHERWILD"
   hint.Text=count==0 and "Feed four snacks from one family to discover a mutation." or count<2 and "Try a second food family to discover a new form." or "Cross east to Sunny Meadow at level 5. Then face the Bramble Golem."
  end
  if modal.Visible then refreshMenu() end
@@ -485,23 +516,72 @@ local function combatVisual(event)
  end
  if #targets==0 then burst(event.Position,color,event.Ultimate) end
 end
+-- Cosmetic arc follows the actual companion. The server already owns the claim.
+local function flyingBite(event)
+ if data and (data.Settings.ReducedMotion or data.Settings.ReducedEffects) then return end
+ local folder=workspace:FindFirstChild("Edibles")
+ local original=folder and event.Pickup and folder:FindFirstChild(event.Pickup)
+ if not original or not pets[player] then return end
+ local bite=original:Clone()
+ bite.Name="FlyingBite"
+ for _,piece in bite:GetDescendants() do
+  if piece:IsA("ProximityPrompt") then piece:Destroy()
+  elseif piece:IsA("BasePart") then
+   piece.CanCollide=false; piece.CanTouch=false; piece.CanQuery=false
+   piece.Anchored=true; piece.Transparency=0
+  end
+ end
+ local base=bite:GetScale()
+ bite.Parent=visuals
+ Debris:AddItem(bite,.65)
+ local start=os.clock()
+ task.spawn(function()
+  while bite.Parent do
+   local pet=pets[player]
+   local t=math.min(1,(os.clock()-start)/.34)
+   if not pet or not pet.Frame or t>=1 or (data and data.Settings.ReducedMotion) then break end
+   local mouth=pet.Frame.Position+pet.Frame.LookVector*.65+Vector3.new(0,.27,0)
+   local arc=event.Position:Lerp(mouth,t)+Vector3.new(0,2.6*math.sin(math.pi*t),0)
+   bite:ScaleTo(base*(1-.77*t*t))
+   bite:PivotTo(CFrame.new(arc)*CFrame.Angles(0,t*3,t*2))
+   Run.RenderStepped:Wait()
+  end
+  bite:Destroy()
+ end)
+end
 remotes.Effect.OnClientEvent:Connect(function(kind,event)
+ if kind=="ArenaArrival" then
+  if not (data and data.Settings.ReducedMotion) then
+   local cam=workspace.CurrentCamera
+   local subject=player.Character and player.Character:FindFirstChild("HumanoidRootPart")
+   if cam and subject and cam.CameraType==Enum.CameraType.Custom then
+    -- A RemoteEvent can beat replication of the server pivot. Wait for the
+    -- actual landing, then align once without taking over camera controls.
+    local deadline=os.clock()+.85
+    repeat Run.RenderStepped:Wait()
+    until not subject.Parent or (subject.Position-event.Landing).Magnitude<6 or os.clock()>=deadline
+    if not subject.Parent or (subject.Position-event.Landing).Magnitude>=6 then return end
+    local away=event.Landing-event.Focus
+    local back=Vector3.new(away.X,0,away.Z).Unit
+    local target=subject.Position+Vector3.new(0,1.7,0)
+    if cam.CameraType~=Enum.CameraType.Custom or workspace.CurrentCamera~=cam then return end
+    cam.CameraType=Enum.CameraType.Scriptable
+    cam.Focus=CFrame.new(target)
+    cam.CFrame=CFrame.lookAt(target+back*12+Vector3.new(0,4,0),target)
+    -- Reset the default controller yaw across two render ticks at teleport.
+    Run.RenderStepped:Wait(); Run.RenderStepped:Wait()
+    if cam.CameraType==Enum.CameraType.Scriptable then cam.CameraType=Enum.CameraType.Custom end
+   end
+  end
+  return
+ end
  if kind=="Combat" then combatVisual(event) else burst(event.Position,event.Color,kind~="Eat") end
  if kind=="Eat" and event.UserId==player.UserId then
   xpGain.Text="+"..(event.XP or 0).." XP"; xpGain.TextTransparency=0; xpGain.Visible=true
   local visibleText=xpGain.Text
   task.delay(.7,function() if xpGain.Text==visibleText then Tween:Create(xpGain,TweenInfo.new(.3),{TextTransparency=1}):Play(); task.delay(.3,function() if xpGain.Text==visibleText then xpGain.Visible=false end end) end end)
   floatingNumber(event.Position,"+"..(event.XP or 0).." XP",event.Color)
-  if not (data and data.Settings.ReducedEffects) then
-   local r=player.Character and player.Character:FindFirstChild("HumanoidRootPart")
-   if r then
-    local crumb=Instance.new("Part"); crumb.Name="FlyingBite"; crumb.Shape=Enum.PartType.Ball; crumb.Size=Vector3.one*.7
-    crumb.Color=event.Color; crumb.Material=Enum.Material.SmoothPlastic; crumb.Position=event.Position; crumb.Anchored=true
-    crumb.CanCollide=false; crumb.CanTouch=false; crumb.CanQuery=false; crumb.Parent=visuals
-    Tween:Create(crumb,TweenInfo.new(.38,Enum.EasingStyle.Quad,Enum.EasingDirection.In),{Position=r.Position+r.CFrame.RightVector*3+Vector3.new(0,-1,0),Size=Vector3.one*.08,Transparency=1}):Play()
-    Debris:AddItem(crumb,.42)
-   end
-  end
+  flyingBite(event)
  elseif kind=="BossHit" and event.Damage then floatingNumber(event.Position,"-"..event.Damage,event.Color) end
  if event.UserId==player.UserId then
   if data and not data.Settings.Muted and not Run:IsStudio() then audio:Play() end
@@ -578,14 +658,18 @@ Run.RenderStepped:Connect(function(dt)
   local moving=r.AssemblyLinearVelocity.Magnitude>2
   local reduced=data and data.Settings.ReducedMotion
   local bounce=not reduced and (moving and math.abs(math.sin(now*10))*.28 or math.sin(now*2)*.08) or 0
-  local target=r.CFrame*CFrame.new(3.2+scale*.5,-2.8+1.6*scale+bounce,1.5)
+  local target=r.CFrame*CFrame.new(4+scale*.5,-2.7+1.6*scale+bounce,.35)
   if not moving then
    local look=other==player and workspace.CurrentCamera.CFrame.Position or r.Position
    local flat=Vector3.new(look.X,target.Position.Y,look.Z)
    if (flat-target.Position).Magnitude>.1 then target=CFrame.lookAt(target.Position,flat) end
   end
   pet.Frame=pet.Frame and pet.Frame:Lerp(target,math.min(step*12,1)) or target
-  pet.Model:PivotTo(pet.Frame)
+  local age=workspace:GetServerTimeNow()-(other:GetAttribute("LastEat") or 0)
+  local bite=not reduced and age>=0 and age<.78 and math.sin(math.pi*age/.78) or 0
+  local chew=bite*math.sin((age-.34)*22)
+  local pose=pet.Frame*CFrame.new(0,.5*bite,-.19*bite)*CFrame.Angles(.29*bite-.15*chew,0,.1*bite)
+  pet.Model:PivotTo(pose)
   local showCompanion=other:GetAttribute("PetUnlocked") and not (data and data.Settings.ShowPets==false)
   if showCompanion then
    if not pet.Companion then pet.Companion=Creature.CreatePet(); pet.Companion:ScaleTo(1.12); pet.Companion.Parent=visuals end
@@ -614,7 +698,11 @@ Run.RenderStepped:Connect(function(dt)
   for p,size in pet.Parts do
    if p.Name=="Pupil" or p.Name=="Eye" then p.Size=Vector3.new(size.X,size.Y*((now+other.UserId%5)%4>.0 and (now+other.UserId%5)%4<.12 and .12 or 1),size.Z)
    elseif p.Name=="Mouth" then p.Size=Vector3.new(size.X,size.Y*(eatAge<.5 and 1+math.abs(math.sin(eatAge*20))*2 or 1),size.Z)
-   elseif (p.Name=="Body" or p.Name=="body_geom") and not reduced then p.Size=Vector3.new(size.X,size.Y*(1+.018*math.sin(now*3)),size.Z) end
+   elseif p.Name=="Body" or p.Name=="body_geom" then
+    if not reduced then
+     p.Size=Vector3.new(size.X*(1+.06*chew),size.Y*(1+.018*math.sin(now*3)-.09*chew),size.Z)
+    elseif p.Size~=size then p.Size=size end
+   end
   end
  end
  for other,pet in pets do if not other.Parent then pet.Model:Destroy(); if pet.Companion then pet.Companion:Destroy() end; if pet.Guardian then pet.Guardian:Destroy() end; pets[other]=nil end end
@@ -631,8 +719,19 @@ Run.RenderStepped:Connect(function(dt)
    end
   end
   local nearBoss=boss and boss.PrimaryPart and ownRoot and (boss.PrimaryPart.Position-ownRoot.Position).Magnitude<38 and not modal.Visible
+  local world=boss and boss:GetAttribute("WorldState")
+  local active=world=="Active"
+  local announced=world=="Announced" or world=="Preparing"
+  join.Visible=(active or announced) and not modal.Visible and not nearBoss
+  if join.Visible then
+   local remaining=math.max(0,math.ceil((boss:GetAttribute(active and "WorldEnd" or "NextWorld") or 0)-workspace:GetServerTimeNow()))
+   join.Interactable=active
+   join.BackgroundColor3=Color3.fromHex(active and "882E28" or "233D38")
+   join.Text=(active and "JOIN BATTLE" or "BRAMBLE AWAKENS").."  •  "..string.format("%d:%02d",math.floor(remaining/60),remaining%60)
+  end
   bossPanel.Visible=nearBoss and not modal.Visible or false
   objective.Visible=not nearBoss and not modal.Visible
+  status.Visible=not modal.Visible and not (nearBoss and gui.AbsoluteSize.Y<=480)
   if nearBoss then
    local health=boss:GetAttribute("Health") or 0; local maximum=boss:GetAttribute("MaxHealth") or 1
    bossFill.Size=UDim2.fromScale(health/maximum,1)
@@ -642,9 +741,9 @@ Run.RenderStepped:Connect(function(dt)
   if not inView then
    cue=screen.Z<=0 and " • BEHIND" or screen.X<0 and " ←" or screen.X>camera.ViewportSize.X and " →" or " • LOOK"
   end
-  bossTitle.Text="BRAMBLE GOLEM  •  PHASE "..(boss:GetAttribute("Phase") or 1)..cue
+  bossTitle.Text=(active and "WORLD • BRAMBLE" or "BRAMBLE GOLEM").."  •  PHASE "..(boss:GetAttribute("Phase") or 1)..cue
    bossDetail.Text=health.." HP  |  "..(boss:GetAttribute("TimeLeft") or 180).."s  |  Your damage: "..(boss:GetAttribute("Contribution_"..player.UserId) or 0)
-   bossWarning.Text=boss:GetAttribute("State")=="Telegraph" and "ROOT SLAM — MOVE!" or health==0 and "VICTORY!" or "Reward: 100 crumbs + 180 XP"
+   bossWarning.Text=boss:GetAttribute("State")=="Telegraph" and "ROOT SLAM — MOVE!" or boss:GetAttribute("State")=="Expired" and "EVENT ENDED" or health==0 and "VICTORY!" or "Reward: 100 crumbs + 180 XP"
   end
   local folder=workspace:FindFirstChild("Edibles")
   if folder and ownRoot then

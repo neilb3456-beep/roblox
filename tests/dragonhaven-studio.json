@@ -1,0 +1,187 @@
+{
+  "environment": "Local Studio, one client, isolated development data. Earlier revision before camera and compact layout fixes. WorldClock also repeated after those changes.",
+  "suites": {
+    "StudioGameplayChecks": {
+      "Passed": [
+        "Native input reached authoritative server",
+        "Three starter foods use saved sculpted meshes",
+        "Food DNA is visible in server-owned player attributes",
+        "Pure DNA rules reject invalid input and honor hybrid recipes",
+        "World regeneration preserves identity pivot",
+        "Out-of-range request grants nothing",
+        "Large food remains level gated",
+        "Atomic claim rejects duplicate and rapid consumption",
+        "Malformed and forged remote requests grant nothing",
+        "Locked and malformed travel cannot enter Meadow",
+        "All six mutations discovered by consuming foods",
+        "Upgrade charges once and enforces cap",
+        "Progression boundaries work through levels 15 and 100",
+        "Unlocked travel moves safely between stages",
+        "Six mutation abilities activate and cooldown is authoritative",
+        "Boss combo defeat pays once per contributor",
+        "Development adapter saves a detached snapshot",
+        "Failed-load profile cannot overwrite saved progress",
+        "Food respawns after server timer"
+      ],
+      "Level": 8,
+      "Failed": [],
+      "Metrics": {
+        "BossWins": 1,
+        "Rejected": 4,
+        "Feeds": 24,
+        "Mutations": 6
+      }
+    },
+    "MapValidation": {
+      "Passed": [
+        "Arrival and return portals land on solid meadow",
+        "All six seed pickups sit above reachable ground",
+        "Central walking route has no solid head-height blockage",
+        "Monster growth leaves free space at meadow spawn",
+        "Village and meadow share a safe walkable crossing",
+        "Crossing respects level gate and changes district"
+      ],
+      "Failed": []
+    },
+    "WorldClock": {
+      "Passed": [
+        "900s production interval and locked early join",
+        "Beginner fight promotes without losing credit",
+        "Authoritative join and repeated join cooldown",
+        "Hard expiry rejects late requests and never rewards",
+        "Cleanup restores beginner and clears all damage",
+        "Defeat does not advance, duplicate or reset next slot",
+        "Delayed tick skips expired windows without drift"
+      ],
+      "Failed": []
+    },
+    "BossGameplayChecks": {
+      "Stats": {
+        "Attacks": 2,
+        "Recoveries": 1,
+        "Hits": 1,
+        "Moves": 17
+      },
+      "Failed": [],
+      "Passed": [
+        "Boss pursues a living player in arena",
+        "Boss telegraphs before authoritative damage",
+        "Leaving the telegraph avoids damage",
+        "Half health activates larger second-phase attack",
+        "Leaving arena cancels warning and resets encounter",
+        "Encounter timeout resets without rewards",
+        "Falling below island recovers to spawn",
+        "Dead players cannot feed or use abilities",
+        "Death respawns safely with session progress"
+      ]
+    },
+    "CombatGameplayChecks": {
+      "Passed": [
+        "Invalid slot and dead player are rejected",
+        "Primary hit and cooldown are server authoritative",
+        "Level and mutation gates reject locked abilities",
+        "Nature, Fire and Electric abilities deal distinct damage",
+        "Ultimate charge, delayed impact and replay protection",
+        "Death during ultimate prevents delayed damage and reward"
+      ],
+      "Failed": []
+    },
+    "MeadowGameplayChecks": {
+      "Stage": {
+        "Defeats": 2,
+        "Seeds": 6,
+        "Wins": 1,
+        "Complete": true
+      },
+      "Failed": [],
+      "Passed": [
+        "Fresh profile cannot claim meadow food while locked",
+        "Level-five gate denies early entry",
+        "Level-five gate opens and teleports player to meadow",
+        "Meadow food discovery credits each unique seed once",
+        "Brambleling takes authoritative ability damage and resolves",
+        "Two enemy defeats grant exactly one stage reward",
+        "Thornheart grants server-owned damage and visibility toggles",
+        "Out-of-bounds recovery returns to meadow checkpoint",
+        "Returning to village removes stage access state"
+      ]
+    },
+    "DragonhavenTraversal": {
+      "Buried": [],
+      "FoodCount": 81,
+      "Passed": [
+        "Pickup centers clear solid terrain",
+        "Curved paths generated",
+        "Lacquer gate regenerated",
+        "Seven service areas retain original elevation"
+      ],
+      "Failed": []
+    },
+    "BramblePhaseThree": {
+      "Passed": [
+        "Phase three starts Ancient Rupture with longer warning",
+        "Generated arms articulate during anticipation",
+        "Generated head is bound for independent motion",
+        "No damage during extended anticipation",
+        "Slam applies damage and records impact after telegraph"
+      ],
+      "Failed": []
+    }
+  },
+  "finalGameplayRepeat": {
+    "Passed": [
+      "Three starter foods use saved sculpted meshes",
+      "Pure DNA rules reject invalid input and honor hybrid recipes",
+      "World regeneration preserves identity pivot",
+      "Out-of-range request grants nothing",
+      "Large food remains level gated",
+      "Atomic claim rejects duplicate and rapid consumption",
+      "Malformed and forged remote requests grant nothing",
+      "Locked and malformed travel cannot enter Meadow",
+      "All six mutations discovered by consuming foods",
+      "Upgrade charges once and enforces cap",
+      "Progression boundaries work through levels 15 and 100",
+      "Unlocked travel moves safely between stages",
+      "Six mutation abilities activate and cooldown is authoritative",
+      "Boss combo defeat pays once per contributor",
+      "Development adapter saves a detached snapshot",
+      "Failed-load profile cannot overwrite saved progress",
+      "Food respawns after server timer"
+    ],
+    "Level": 8,
+    "Failed": [
+      "Native input reached authoritative server: ServerScriptService.QA_StudioGameplayChecks:17: E key did not consume food",
+      "Food DNA is visible in server-owned player attributes: ServerScriptService.QA_StudioGameplayChecks:23: assertion failed!"
+    ],
+    "Metrics": {
+      "BossWins": 1,
+      "Rejected": 4,
+      "Feeds": 23,
+      "Mutations": 6
+    }
+  },
+  "finalWorldClock": {
+    "Passed": [
+      "900s production interval and locked early join",
+      "Beginner fight promotes without losing credit",
+      "Authoritative join and repeated join cooldown",
+      "Hard expiry rejects late requests and never rewards",
+      "Cleanup restores beginner and clears all damage",
+      "Defeat does not advance, duplicate or reset next slot",
+      "Delayed tick skips expired windows without drift"
+    ],
+    "Failed": []
+  },
+  "finalTerrain": {
+    "Buried": [],
+    "FoodCount": 81,
+    "Passed": [
+      "Pickup centers clear solid terrain",
+      "Curved paths generated",
+      "Lacquer gate regenerated",
+      "Seven service areas retain original elevation"
+    ],
+    "Failed": []
+  },
+  "repeatNote": "Native E not registered on repeat. Subsequent attempts reported a 1x1 viewport. Repeat with an active rendered viewport. Tests used server-relative deadlines with controlled advances rather than a real-time 900-second soak."
+}
