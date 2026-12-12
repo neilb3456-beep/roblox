@@ -272,27 +272,27 @@ gcLgc4RKxr21zq2UlJSM]]></BinaryString>
 		<Item class="Camera" referent="RBX6DD8E5C95B33410282CA87C38DEEE945">
 			<Properties>
 				<CoordinateFrame name="CFrame">
-					<X>251.286743</X>
-					<Y>152.184464</Y>
-					<Z>140.100708</Z>
-					<R00>0.541104198</R00>
-					<R01>0.000351707044</R01>
-					<R02>0.840955496</R02>
-					<R10>1.4551917e-11</R10>
-					<R11>1</R11>
-					<R12>-0.000418223062</R12>
-					<R20>-0.840955675</R20>
-					<R21>0.000226302276</R21>
-					<R22>0.541104078</R22>
+					<X>547.401123</X>
+					<Y>152.051315</Y>
+					<Z>263.551971</Z>
+					<R00>0.541123092</R00>
+					<R01>0.000352874282</R01>
+					<R02>0.840943396</R02>
+					<R10>-0</R10>
+					<R11>0.99999994</R11>
+					<R12>-0.000419617194</R12>
+					<R20>-0.840943336</R20>
+					<R21>0.000227064549</R21>
+					<R22>0.541123092</R22>
 				</CoordinateFrame>
 				<Ref name="CameraSubject">null</Ref>
 				<token name="CameraType">0</token>
 				<float name="FieldOfView">70</float>
 				<token name="FieldOfViewMode">0</token>
 				<CoordinateFrame name="Focus">
-					<X>-150.771515</X>
-					<Y>152.384415</Y>
-					<Z>-118.599525</Z>
+					<X>545.719238</X>
+					<Y>152.052155</Y>
+					<Z>262.469727</Z>
 					<R00>1</R00>
 					<R01>0</R01>
 					<R02>0</R02>
@@ -109855,12 +109855,12 @@ return G
 	<Item class="Lighting" referent="RBX15F9DFA0E4CB4B579B3F0DD37509618F">
 		<Properties>
 			<Color3 name="Ambient">
-				<R>0.286274523</R>
-				<G>0.325490206</G>
-				<B>0.403921574</B>
+				<R>0.235294119</R>
+				<G>0.258823544</G>
+				<B>0.313725501</B>
 			</Color3>
 			<float name="AmbientOcclusionIntensity">1</float>
-			<float name="Brightness">1.60000002</float>
+			<float name="Brightness">2.4000001</float>
 			<Color3 name="ColorShift_Bottom">
 				<R>0.427450985</R>
 				<G>0.470588237</G>
@@ -109868,12 +109868,12 @@ return G
 			</Color3>
 			<Color3 name="ColorShift_Top">
 				<R>1</R>
-				<G>0.862745106</G>
-				<B>0.709803939</B>
+				<G>0.839215696</G>
+				<B>0.666666687</B>
 			</Color3>
-			<float name="EnvironmentDiffuseScale">0.550000012</float>
-			<float name="EnvironmentSpecularScale">0.150000006</float>
-			<float name="ExposureCompensation">-0.219999999</float>
+			<float name="EnvironmentDiffuseScale">0.349999994</float>
+			<float name="EnvironmentSpecularScale">0.5</float>
+			<float name="ExposureCompensation">-0.25</float>
 			<token name="ExtendLightRangeTo120">0</token>
 			<Color3 name="FogColor">
 				<R>0.75</R>
@@ -109882,20 +109882,20 @@ return G
 			</Color3>
 			<float name="FogEnd">100000</float>
 			<float name="FogStart">0</float>
-			<float name="GeographicLatitude">35</float>
+			<float name="GeographicLatitude">25</float>
 			<bool name="GlobalShadows">true</bool>
 			<token name="LightAttenuationMode">0</token>
 			<token name="LightingStyle">0</token>
 			<Color3 name="OutdoorAmbient">
-				<R>0.435294122</R>
-				<G>0.517647088</G>
-				<B>0.592156887</B>
+				<R>0.372549027</R>
+				<G>0.392156869</G>
+				<B>0.43921569</B>
 			</Color3>
 			<bool name="Outlines">true</bool>
 			<bool name="PrioritizeLightingQuality">true</bool>
-			<float name="ShadowSoftness">0.419999987</float>
+			<float name="ShadowSoftness">0.349999994</float>
 			<token name="Technology">1</token>
-			<string name="TimeOfDay">16:12:00</string>
+			<string name="TimeOfDay">16:24:00</string>
 			<BinaryString name="AttributesSerialize"><![CDATA[BQAAABQAAABSQlhfQmFja3VwQnJpZ2h0bmVzcwUAACBAHgAAAFJCWF9CYWNrdXBFeHBvc3Vy
 ZUNvbXBlbnNhdGlvbgUAAAAAIQAAAFJCWF9MaWdodGluZ0NvbXBhdGliaWxpdHlNaWdyYXRl
 ZAMBJgAAAFJCWF9MaWdodGluZ1RlY2hub2xvZ3lVbmlmaWVkTWlncmF0aW9uAwEgAAAAUkJY
@@ -109912,18 +109912,18 @@ X09yaWdpbmFsVGVjaG5vbG9neU9uRmlsZUxvYWQEAQAAAA==]]></BinaryString>
 		<Item class="Atmosphere" referent="RBXE3ECE446BBBA471982D938FBDA28056C">
 			<Properties>
 				<Color3 name="Color">
-					<R>0.874509811</R>
-					<G>0.909803927</G>
-					<B>0.937254906</B>
+					<R>0.78039217</R>
+					<G>0.745098054</G>
+					<B>0.678431392</B>
 				</Color3>
 				<Color3 name="Decay">
-					<R>0.933333337</R>
-					<G>0.752941191</G>
-					<B>0.631372571</B>
+					<R>0.517647088</R>
+					<G>0.53725493</G>
+					<B>0.627451003</B>
 				</Color3>
-				<float name="Density">0.230000004</float>
-				<float name="Glare">0.0799999982</float>
-				<float name="Haze">0.280000001</float>
+				<float name="Density">0.340000004</float>
+				<float name="Glare">0.150000006</float>
+				<float name="Haze">1.60000002</float>
 				<float name="Offset">0.0799999982</float>
 				<float name="StartDistance">0</float>
 				<BinaryString name="AttributesSerialize"></BinaryString>
@@ -109945,11 +109945,11 @@ X09yaWdpbmFsVGVjaG5vbG9neU9uRmlsZUxvYWQEAQAAAA==]]></BinaryString>
 				</Content>
 				<float name="ColorLutIntensity">1</float>
 				<float name="Contrast">0.119999997</float>
-				<float name="Saturation">0.0199999996</float>
+				<float name="Saturation">-0.0599999987</float>
 				<Color3 name="TintColor">
 					<R>1</R>
-					<G>0.968627453</G>
-					<B>0.909803927</B>
+					<G>0.949019611</G>
+					<B>0.886274517</B>
 				</Color3>
 				<bool name="Enabled">true</bool>
 				<BinaryString name="AttributesSerialize"></BinaryString>
@@ -109980,9 +109980,9 @@ X09yaWdpbmFsVGVjaG5vbG9neU9uRmlsZUxvYWQEAQAAAA==]]></BinaryString>
 		</Item>
 		<Item class="BloomEffect" referent="RBX41229A7BA90B4BCE8E92388E0C9EE19A">
 			<Properties>
-				<float name="Intensity">0.0599999987</float>
-				<float name="Size">20</float>
-				<float name="Threshold">1.20000005</float>
+				<float name="Intensity">0.349999994</float>
+				<float name="Size">24</float>
+				<float name="Threshold">1.89999998</float>
 				<bool name="Enabled">true</bool>
 				<BinaryString name="AttributesSerialize"></BinaryString>
 				<SecurityCapabilities name="Capabilities">0</SecurityCapabilities>
@@ -109997,7 +109997,7 @@ X09yaWdpbmFsVGVjaG5vbG9neU9uRmlsZUxvYWQEAQAAAA==]]></BinaryString>
 		</Item>
 		<Item class="SunRaysEffect" referent="RBX49B807F3A395417E8CD5DD6D26E9EA89">
 			<Properties>
-				<float name="Intensity">0.0250000004</float>
+				<float name="Intensity">0.119999997</float>
 				<float name="Spread">0.779999971</float>
 				<bool name="Enabled">true</bool>
 				<BinaryString name="AttributesSerialize"></BinaryString>
