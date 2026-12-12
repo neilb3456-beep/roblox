@@ -1,0 +1,1259 @@
+# FEED IT! — LEGENDARY EVOLUTION
+## Immediate Production Redirection
+
+# 1. STOP DRAGON DEVELOPMENT
+
+Effective immediately, suspend development of the Eternal Guardian dragon statue and Longwei's dragon model.
+
+The project has spent excessive development time attempting to perfect the dragon while other essential systems remain unfinished.
+
+Latest checkpoint:
+
+`ef94e43`
+
+Branch:
+
+`dev/codex-assets`
+
+Preserve:
+
+- All previous dragon revisions.
+- Original Blender sources.
+- Reference images.
+- Three dragon head studies.
+- Refined skull.
+- Both monument compositions.
+- GLB exports.
+- Comparison renders.
+- Generation scripts.
+- Existing backups.
+- Visual review reports.
+
+Mark the dragon production task as:
+
+**DEFERRED — REQUIRES FUTURE ARTISTIC RECONSTRUCTION**
+
+Do not delete anything.
+
+Do not attempt another dragon revision during the current production phase.
+
+Do not spend additional time on dragon topology, UVs, textures, anatomy, rigging or rendering.
+
+Do not allow the dragon to block development of the rest of the game.
+
+All previous master directives remain active except their dragon-first production order.
+
+# 2. NEW PRIMARY OBJECTIVE
+
+Build an exceptionally polished, fully playable feeding and creature-evolution game.
+
+The player experience must become the highest priority.
+
+The game must have:
+
+- Beautiful environments.
+- Professional creature models.
+- Fully animated Bramble Golem.
+- Satisfying feeding.
+- Meaningful evolution.
+- Accessible combat.
+- World bosses every 15 minutes.
+- Detailed food models.
+- Functional premium interfaces.
+- Professional sound and visual effects.
+- Clear progression.
+- Affordable optional power-ups.
+- Reliable multiplayer architecture.
+- Excellent performance.
+
+Stop focusing exclusively on individual hero assets.
+
+Start building the complete experience.
+
+# 3. USE THE EXISTING PROFESSIONAL SKILLS
+
+All 18 SyphoDev skills have already been integrated.
+
+Use them throughout development.
+
+Automatically select the appropriate skills for each task.
+
+Prioritize:
+
+- roblox-3d-model
+- roblox-animation
+- roblox-texture-gen
+- roblox-map
+- roblox-ui
+- roblox-vfx
+- roblox-sfx
+- roblox-cutscene
+- roblox-code
+- roblox-build-orchestrator
+- roblox-liveops
+- obsidian-brain
+
+Use the remaining skills when applicable.
+
+Do not reinstall the entire collection.
+
+Do not spend another session studying documentation without implementing anything.
+
+Use the skills to produce actual assets, animations, interfaces and functioning systems.
+
+# 4. FIX THE STUDIO CONNECTION FIRST
+
+Roblox Studio MCP was previously connected to an unrelated Untitled Experience.
+
+Do not modify that experience.
+
+Locate the existing FEED IT! place:
+
+`FEED_IT.rbxlx`
+
+Open or connect to the correct place using supported tools.
+
+Verify its identity before making modifications.
+
+Confirm that the expected gameplay modules, map and project assets exist.
+
+If manual intervention is necessary, tell the user exactly which file to open.
+
+Continue offline production while waiting for Studio.
+
+If Blender MCP remains disconnected, use the already verified Blender background execution pipeline.
+
+Do not let either connection failure stop all productive work.
+
+# 5. ESTABLISH THE NEW PRODUCTION ORDER
+
+The new priority order is:
+
+1. Correct Roblox Studio integration.
+2. Complete Bramble Golem.
+3. Complete the core feeding experience.
+4. Improve starter creatures and mutation models.
+5. Complete the world-boss scheduler.
+6. Improve Dragonhaven and its environment.
+7. Improve food, pets and guardians.
+8. Complete the UI.
+9. Complete combat, sound and VFX.
+10. Complete progression and monetization architecture.
+11. Test and optimize the complete experience.
+12. Expand additional bosses and content.
+13. Revisit the dragon in a later development phase.
+
+Gameplay-critical bugs take priority whenever discovered.
+
+Do not return to dragon development without explicit authorization.
+
+# 6. BRAMBLE GOLEM — HIGHEST ASSET PRIORITY
+
+Completely improve Bramble Golem.
+
+Create a magnificent ancient forest titan using Blender and the integrated creature-modelling skills.
+
+The golem must look like a powerful living creature rather than a collection of blocks.
+
+Required appearance:
+
+- Massive stone shoulders.
+- Sculpted stone face.
+- Heavy brow.
+- Deep emerald eyes.
+- Weathered granite armor.
+- Layered ancient bark.
+- Organic root connections.
+- Embedded glowing emerald core.
+- Powerful articulated arms.
+- Large detailed hands.
+- Thick fingers.
+- Strong legs.
+- Stable feet.
+- Moss.
+- Vines.
+- Natural vegetation.
+- Surface cracks.
+- Distinctive asymmetrical details.
+
+Use the existing golem concept reference if available.
+
+Otherwise, establish an original forest-titan design consistent with FEED IT!'s art direction.
+
+Create a strong silhouette before adding decorative details.
+
+Use efficient game-ready geometry and properly baked materials.
+
+# 7. BRAMBLE GOLEM RIGGING
+
+Create a proper articulated custom rig.
+
+Use rigid components for stone armor and deformable components for roots and organic connections.
+
+Include:
+
+- Root.
+- Pelvis.
+- Spine.
+- Neck.
+- Head.
+- Shoulders.
+- Upper arms.
+- Forearms.
+- Hands.
+- Fingers where appropriate.
+- Upper legs.
+- Lower legs.
+- Feet.
+- Core movement.
+- Root secondary movement.
+
+Verify deformation in Blender.
+
+Do not animate the entire golem as one rigid object.
+
+Create a supported Roblox-compatible export and animation pipeline.
+
+# 8. COMPLETE BRAMBLE GOLEM ANIMATIONS
+
+Author the complete animation library at 30 FPS.
+
+| Animation | Frames |
+|---|---:|
+| emerge | 90 |
+| idle_breath | 72 |
+| walk | 40 |
+| turn | 24 |
+| roar | 60 |
+| punch_l | 36 |
+| punch_r | 36 |
+| punch_heavy | 48 |
+| ground_slam | 60 |
+| root_eruption | 55 |
+| rock_throw | 50 |
+| hit_react | 20 |
+| stagger | 35 |
+| enrage | 70 |
+| defeat | 90 |
+
+Also implement head tracking, core pulsing and secondary root movement.
+
+Animations must convey enormous weight.
+
+Walking should have convincing foot placement.
+
+Punches should have anticipation and follow-through.
+
+Ground slams must synchronize hand contact, impact effects and damage.
+
+Create animation contact sheets and inspect motion previews.
+
+Verify actual Roblox playback when Studio is available.
+
+# 9. BRAMBLE GOLEM BOSS FIGHT
+
+Create a complete introductory world-boss encounter.
+
+Phase one:
+
+- Ground emergence.
+- Cinematic introduction.
+- Roar.
+- Basic punches.
+- Heavy footsteps.
+- Ground slam.
+
+Phase two:
+
+- Increased aggression.
+- Root eruption.
+- Rock throws.
+- Faster attack combinations.
+
+Phase three:
+
+- Emerald core intensifies.
+- Enrage animation.
+- Stronger attacks.
+- Clearly telegraphed ultimate ground slam.
+
+Defeat:
+
+- Full defeat animation.
+- Core energy dissipates.
+- Roots collapse or retract.
+- Appropriate sound and VFX.
+- Contribution-based rewards.
+- Encounter cleanup.
+
+Implement fair attack telegraphs.
+
+Players must be able to avoid attacks.
+
+Prevent unavoidable damage and permanent boss stuck states.
+
+# 10. WORLD BOSSES EVERY 15 MINUTES
+
+This is a mandatory game feature.
+
+Production interval:
+
+**900 seconds.**
+
+Complete the server-authoritative world-boss scheduler.
+
+Players should always be able to see:
+
+- Time until the next boss.
+- Upcoming boss name.
+- Boss location.
+- Recommended power.
+- Join Battle button.
+- Active boss health.
+- Encounter phase.
+- Reward information.
+
+Use Bramble Golem as the first scheduled boss while Longwei is deferred.
+
+Rotate only completed and verified bosses.
+
+Do not spawn unfinished placeholders.
+
+Prevent overlapping encounters.
+
+Support late joins, player death, respawning, disconnections and encounter expiration.
+
+Ensure the next event remains aligned with the production cadence.
+
+Use a separate accelerated Studio-only configuration for testing.
+
+# 11. ADD MORE NON-DRAGON BOSSES
+
+Once Bramble Golem is complete, develop additional original bosses.
+
+## Varkhul — Mountain Titan
+
+An enormous armored mountain creature with granite plates, crystal growths and seismic attacks.
+
+## Nyxara — Frost Empress
+
+An elegant ice creature with crystalline armor, freezing attacks and frost storms.
+
+## Raijin — Storm Sovereign
+
+A powerful thunder beast with electrical attacks, rapid movement and lightning effects.
+
+## Thalor — Ancient Wild Guardian
+
+An ancient tree creature with branches, roots, living vegetation and nature abilities.
+
+## Mechavex — Iron Leviathan
+
+A mechanical creature with articulated armor, glowing machinery and energy attacks.
+
+## Astravorn — Cosmic Devourer
+
+A mysterious cosmic creature with celestial materials, gravity effects and powerful elemental attacks.
+
+Every boss requires:
+
+- Original model.
+- Appropriate rig.
+- Distinct animations.
+- Unique attacks.
+- Multiple combat phases.
+- Sound.
+- VFX.
+- Rewards.
+- Tested encounter behavior.
+
+Complete bosses individually.
+
+Do not produce six unfinished models merely to increase the asset count.
+
+# 12. KEEP GAMEPLAY SIMPLE
+
+FEED IT! is fundamentally a feeding simulator.
+
+The central loop remains:
+
+**COLLECT FOOD → FEED → GROW → EVOLVE → FIGHT → EARN REWARDS → REPEAT**
+
+Do not turn the game into a complicated MMORPG.
+
+Players should understand what to do immediately.
+
+Make every important feature easy to find.
+
+Use clear signs, icons, objectives and navigation.
+
+Avoid excessive menus and unnecessary complexity.
+
+# 13. IMPROVE THE FIRST PLAYER EXPERIENCE
+
+A new player should:
+
+1. Join Dragonhaven.
+2. Receive a short welcome.
+3. See their starter creature.
+4. Find food immediately.
+5. Collect food.
+6. Feed their creature.
+7. See satisfying growth.
+8. Experience their first evolution.
+9. Unlock a new ability.
+10. Discover the boss event.
+11. Participate in combat.
+12. Receive rewards.
+
+The opening experience must demonstrate the game's appeal quickly.
+
+Aim for a meaningful first feeding interaction within seconds and an early evolution within the first few minutes.
+
+Validate actual timing through playtests.
+
+# 14. STARTER CREATURE OVERHAUL
+
+Create an original, adorable, expressive starter creature.
+
+It must have:
+
+- Recognizable silhouette.
+- Sculpted face.
+- Expressive eyes.
+- Eyelids.
+- Articulated mouth.
+- Connected limbs.
+- Distinct ears or horns.
+- Tail.
+- Appropriate body proportions.
+- Natural movement.
+
+Do not use simple spheres as finished creatures.
+
+The starter creature should become the recognizable mascot of FEED IT!
+
+Create a reusable rig supporting feeding, locomotion, emotions and combat.
+
+# 15. PLAYER CREATURE ANIMATIONS
+
+Create appropriate animations for:
+
+- Idle breathing.
+- Looking around.
+- Walking.
+- Running.
+- Turning.
+- Jumping.
+- Landing.
+- Noticing food.
+- Eating.
+- Chewing.
+- Happy reaction.
+- Growth reaction.
+- Evolution.
+- Primary attack.
+- Special attacks.
+- Damage reaction.
+- Victory.
+- Defeat.
+
+Use secondary motion for ears, tails and other appropriate body parts.
+
+Make creatures feel alive even when the player is not actively feeding them.
+
+# 16. FEEDING EXPERIENCE
+
+Feeding must be one of the most satisfying interactions in the entire game.
+
+Implement:
+
+- Food pickup animation.
+- Creature noticing food.
+- Head tracking.
+- Mouth opening.
+- Food moving into the mouth.
+- Bite.
+- Chewing.
+- Appropriate crumbs or particles.
+- Feeding sound.
+- Happy expression.
+- Growth feedback.
+- Experience feedback.
+
+Different foods should have distinct visual and sound responses where appropriate.
+
+Keep the interaction fast enough for repeated feeding.
+
+Do not make players wait through lengthy animations every time.
+
+# 17. FOOD MODEL PRODUCTION
+
+Create detailed, immediately recognizable food models using Blender.
+
+Common:
+
+- Apple.
+- Strawberry.
+- Banana.
+- Carrot.
+- Blueberries.
+- Grapes.
+- Watermelon.
+- Pumpkin.
+- Mushroom.
+- Pear.
+- Peach.
+- Orange.
+
+Uncommon:
+
+- Golden apple.
+- Crystal berries.
+- Honey fruit.
+- Magical mushroom.
+- Glowing flower.
+- Jade melon.
+
+Rare:
+
+- Inferno pepper.
+- Thunder fruit.
+- Frost crystal.
+- Ancient seed.
+- Mechanical core.
+- Cosmic fruit.
+
+Legendary:
+
+- Celestial fruit.
+- Phoenix nectar.
+- Guardian heart.
+- Star crystal.
+
+Use appropriate shape, texture and surface variation.
+
+Food must not look like randomly colored balls.
+
+Use efficient geometry, shared texture atlases and appropriate rarity effects.
+
+# 18. MUTATION SYSTEM
+
+Preserve the six elemental families:
+
+- Nature.
+- Fire.
+- Electricity.
+- Ice.
+- Mechanical.
+- Cosmic.
+
+Develop toward at least 20 distinct evolution forms.
+
+Every significant evolution must change the creature's appearance meaningfully.
+
+Change:
+
+- Body proportions.
+- Facial features.
+- Limbs.
+- Horns.
+- Tail.
+- Surface materials.
+- Movement.
+- Abilities.
+- Effects.
+
+Do not create entire evolution families through recoloring alone.
+
+Complete the initial three families and six distinct mutations before expanding the full roster.
+
+# 19. HYBRID MUTATIONS
+
+Preserve:
+
+- Fire + Electricity = Plasma.
+- Nature + Electricity = Bioelectric Guardian.
+- Fire + Nature = Wildfire.
+- Ice + Mechanical = Cryo Mech.
+- Fire + Mechanical = Inferno Titan.
+- Nature + Cosmic = Celestial Guardian.
+
+Create distinct hybrid appearances and abilities.
+
+Food choices should influence elemental affinity and mutation possibilities.
+
+Make experimentation rewarding without requiring players to understand complicated formulas.
+
+# 20. EVOLUTION CINEMATICS
+
+Create satisfying transformation sequences.
+
+Use the integrated cutscene, animation and VFX skills.
+
+Include:
+
+- Energy accumulation.
+- Creature anticipation.
+- Elemental effects.
+- Transformation silhouette.
+- New creature reveal.
+- Impact.
+- Mutation name.
+- New ability information.
+
+Provide reduced-motion support and appropriate skip options.
+
+Return control promptly.
+
+# 21. DRAGONHAVEN — ENVIRONMENT PRIORITY
+
+Build the main village properly.
+
+Do not wait for the Eternal Guardian statue.
+
+Reserve an appropriately sized central monument location.
+
+Temporarily use an original, attractive jade fountain, guardian shrine or landscaped plaza centerpiece.
+
+Make the temporary centerpiece easy to replace later.
+
+Dragonhaven must feel like a real Chinese-inspired fantasy settlement.
+
+Use the preserved island, palace and lighting reference panels.
+
+Create:
+
+- Beautiful terraced terrain.
+- Curved pathways.
+- Detailed buildings.
+- Bridges.
+- Waterfalls.
+- Rivers.
+- Gardens.
+- Mountain cliffs.
+- Palace.
+- Temple.
+- Market.
+- Food collection areas.
+- Pet sanctuary.
+- Mutation laboratory.
+- Boss arena entrances.
+
+Maintain one cohesive island.
+
+Do not create inaccessible secondary islands.
+
+# 22. ARCHITECTURE MODELLING
+
+Use Blender to produce professional architectural modules.
+
+Create:
+
+- Curved tiled roofs.
+- Layered eaves.
+- Decorative roof ridges.
+- Exposed wooden beams.
+- Carved pillars.
+- Stone foundations.
+- Detailed windows.
+- Doors.
+- Balconies.
+- Railings.
+- Stairs.
+- Lanterns.
+- Market stalls.
+- Temple gates.
+- Decorative stonework.
+
+Use jade, crimson, imperial gold, royal blue, warm stone and natural wood.
+
+Produce at least five distinct building silhouettes.
+
+Do not simply repeat identical houses.
+
+Use modular assets to achieve detail without excessive geometry.
+
+# 23. CELESTIAL PALACE
+
+Construct a magnificent palace overlooking Dragonhaven.
+
+Include:
+
+- Multiple roof tiers.
+- Grand staircase.
+- Imperial gates.
+- Decorative towers.
+- Courtyards.
+- Lanterns.
+- Water gardens.
+- Guardian chambers.
+- Temple interiors.
+- Scenic viewpoints.
+
+The palace should become the primary distant landmark until the Eternal Guardian is completed.
+
+Connect it to quests and progression.
+
+# 24. TERRAIN AND WATER
+
+Create natural terrain rather than flat rectangular platforms.
+
+Include:
+
+- Mountains.
+- Hills.
+- Layered cliffs.
+- Waterfalls.
+- Streams.
+- Pools.
+- Caves.
+- Forest paths.
+- Rock formations.
+- Terraced gardens.
+
+Ensure players can navigate comfortably.
+
+Use clear pathways and bridges.
+
+Test accessibility for larger creature forms.
+
+Avoid invisible barriers and frustrating terrain collisions.
+
+# 25. VEGETATION
+
+Create detailed original vegetation assets:
+
+- Cherry blossom.
+- Bamboo.
+- Mountain pine.
+- Willow.
+- Ancient trees.
+- Fruit trees.
+- Maple trees.
+- Ferns.
+- Moss.
+- Flowers.
+- Mushrooms.
+- Lotus.
+- Vines.
+- Grass.
+
+Use varied silhouettes, sizes and colors.
+
+Do not repeat the exact same tree throughout the island.
+
+Add subtle environmental motion where performance permits.
+
+# 26. LIVING VILLAGE
+
+Introduce ambient NPCs and environmental activity.
+
+Include:
+
+- Villagers waving.
+- Merchants.
+- Gardeners.
+- Blacksmiths.
+- Temple caretakers.
+- Guards.
+- Birds.
+- Butterflies.
+- Fish.
+- Small creatures.
+
+Add natural idle animations.
+
+Use distance-based activation.
+
+The village should feel alive without overwhelming performance.
+
+# 27. PETS AND GUARDIANS
+
+Create original earnable pets.
+
+Possible initial designs:
+
+- Forest fox.
+- Crystal rabbit.
+- Ember cub.
+- Thunder bird.
+- Jade turtle.
+- Frost wolf.
+- Celestial owl.
+
+Each pet should have an appealing silhouette and natural animations.
+
+Create guardian companions with distinct abilities and summon effects.
+
+Make pets and guardians obtainable through normal gameplay.
+
+Do not make paid purchases necessary for meaningful progression.
+
+# 28. PROFESSIONAL UI OVERHAUL
+
+Use the free integrated roblox-ui pipeline.
+
+Do not depend on ForgeGUI credits.
+
+Follow the existing UI reference.
+
+Art direction:
+
+- Dark lacquer backgrounds.
+- Imperial gold frames.
+- Jade accents.
+- Original circular icons.
+- Elegant supported typography.
+- Compact panels.
+- Clear text.
+- Subtle animations.
+
+The interface must feel professionally designed.
+
+Avoid oversized panels that obscure gameplay.
+
+# 29. MAIN HUD
+
+The main HUD should immediately communicate:
+
+- Player level.
+- Creature growth.
+- Experience.
+- Coins.
+- Current mutation.
+- Current objective.
+- Boss countdown.
+- Available abilities.
+
+Provide accessible navigation for:
+
+- Shop.
+- Mutations.
+- Collection.
+- Pets.
+- Guardians.
+- Quests.
+- Map.
+- Teleport.
+- Settings.
+
+Use compact icon-based navigation with readable labels.
+
+Every button must function.
+
+# 30. WELCOME POPUP
+
+Create a polished first-join popup.
+
+Main message:
+
+**FEED. GROW. EVOLVE. BECOME LEGENDARY.**
+
+Show an attractive creature preview and a concise explanation of gameplay.
+
+Include a prominent Play button.
+
+Provide appropriate skip functionality.
+
+Remember tutorial completion.
+
+Do not immediately show purchase prompts.
+
+# 31. COMBAT
+
+Implement accessible and responsive combat.
+
+Desktop controls:
+
+- M1: Primary attack.
+- E: Ability.
+- R: Secondary ability.
+- F: Ultimate.
+
+Provide mobile and controller equivalents.
+
+Resolve input conflicts with feeding and interactions.
+
+Every attack must have:
+
+- Animation.
+- Appropriate timing.
+- Sound.
+- VFX.
+- Hit detection.
+- Cooldown.
+- Server validation.
+- Impact feedback.
+
+Create genuinely different attacks for different mutation families.
+
+# 32. ELEMENTAL VFX
+
+Use the integrated roblox-vfx skill.
+
+Create:
+
+- Nature vines and roots.
+- Fire bursts.
+- Lightning arcs.
+- Ice shards.
+- Mechanical energy effects.
+- Cosmic particles.
+- Feeding effects.
+- Growth effects.
+- Evolution effects.
+- Guardian summons.
+- Ultimate attacks.
+- Boss impacts.
+- Reward celebrations.
+
+Use professional anticipation, impact and dissipation.
+
+Avoid excessive particle spam.
+
+Ensure effects are cleaned up.
+
+# 33. SOUND DESIGN
+
+Use the integrated roblox-sfx skill.
+
+Create or acquire appropriately licensed sounds for:
+
+- Food pickup.
+- Biting.
+- Chewing.
+- Creature reactions.
+- Growth.
+- Evolution.
+- Footsteps.
+- Combat.
+- Golem roars.
+- Ground impacts.
+- Root attacks.
+- Boss announcements.
+- Reward collection.
+- UI interactions.
+- Waterfalls.
+- Village ambience.
+- Wind.
+- Boss music.
+
+Verify actual playback in Roblox.
+
+Do not ship unavailable audio IDs.
+
+# 34. LIGHTING
+
+Create cinematic fantasy lighting with excellent gameplay readability.
+
+Use supported Roblox lighting properties.
+
+Aim for:
+
+- Warm sunlight.
+- Cool shadows.
+- Natural atmospheric depth.
+- Detailed material response.
+- Restrained bloom.
+- Warm lantern lighting.
+- Attractive water.
+- Clear silhouettes.
+
+Avoid washed-out environments, excessive neon and heavy fog.
+
+Compare multiple lighting configurations inside actual Play mode.
+
+# 35. AFFORDABLE POWER-UPS
+
+Preserve the requested 20, 30 and 50 Robux tiers.
+
+| Product | Proposed benefit | Robux |
+|---|---|---:|
+| Growth Spark | 2× growth for 10 minutes | 20 |
+| Feeding Rush | 2× feeding XP for 10 minutes | 20 |
+| Golden Harvest | 2× coins for 15 minutes | 30 |
+| Mutation Surge | 2× affinity for 15 minutes | 30 |
+| Super Feast | Fixed premium food bundle | 30 |
+| Dragon Power | Capped temporary combat boost | 50 |
+| Evolution Rush | Growth and affinity boost | 50 |
+| Legendary Boost | Combined compatible boosts | 99 |
+
+These are proposed prices.
+
+Build the functional shop and secure purchase architecture.
+
+Do not activate live purchases without approval.
+
+Use server-side receipt validation, durable deduplication and clear active boost timers.
+
+Avoid deceptive pricing, paid randomized rewards and unfair boss monopolization.
+
+# 36. PROGRESSION
+
+Preserve the long-term level 1–100 progression roadmap.
+
+First complete a polished level 1–15 experience.
+
+Ensure players always have a meaningful next objective.
+
+Reward:
+
+- Feeding.
+- Evolution.
+- Exploration.
+- Combat.
+- Boss participation.
+- Collection.
+- Quests.
+- Guardian progression.
+
+Avoid unnecessary grinding.
+
+Use the roblox-liveops skill to evaluate progression pacing.
+
+Do not invent player analytics.
+
+# 37. MODEL QUALITY WITHOUT ENDLESS ITERATION
+
+Every model must look intentional and professionally constructed.
+
+Use appropriate reference images and modelling techniques.
+
+For each major asset:
+
+1. Establish silhouette.
+2. Create geometry.
+3. Refine anatomy or construction.
+4. Create materials.
+5. Rig where necessary.
+6. Animate where necessary.
+7. Render.
+8. Inspect.
+9. Correct.
+10. Export.
+11. Integrate.
+12. Test.
+
+Do not spend the entire development session repeatedly refining one asset.
+
+If two or three serious revision attempts fail to resolve the same defect, change the modelling approach.
+
+If the defect remains unresolved, preserve the asset, document the limitation and move to another productive task.
+
+Do not mark failed assets as complete.
+
+Use polished, verified alternatives where necessary.
+
+# 38. PERFORMANCE
+
+Develop for:
+
+- Intel Core i5-12450H.
+- RTX 3050 Laptop GPU.
+- 4 GB VRAM.
+- 16 GB RAM.
+- Windows 11.
+
+Use:
+
+- Appropriate mesh budgets.
+- Shared texture atlases.
+- Simplified collision geometry.
+- Streaming.
+- Distance-based NPC activation.
+- Effect pooling.
+- Controlled particle counts.
+- Efficient animation.
+- Instance cleanup.
+
+Target 60 FPS on capable desktops and 30 FPS on suitable lower-end mobile hardware.
+
+Report actual measurements.
+
+Do not claim untested performance results.
+
+# 39. TESTING
+
+Run the existing regression suites and expand them as necessary.
+
+Verify:
+
+- Food collection.
+- Feeding.
+- Growth.
+- Evolution.
+- Mutation selection.
+- Combat.
+- Boss scheduling.
+- Boss animations.
+- Boss attacks.
+- Rewards.
+- Respawning.
+- Navigation.
+- UI functionality.
+- Mobile controls.
+- Multiplayer.
+- Persistence.
+- Purchase architecture.
+- Performance.
+
+Use explicit statuses:
+
+PASS
+
+FAIL
+
+BLOCKED
+
+NOT TESTED
+
+A Blender render is not gameplay evidence.
+
+A successful GLB reimport is not Roblox integration evidence.
+
+Actual Studio Play testing is required for gameplay verification.
+
+# 40. COMPLETE THE VERTICAL SLICE
+
+Before expanding the entire game, deliver one genuinely polished playable experience containing:
+
+- Beautiful Dragonhaven starter area.
+- One excellent animated starter creature.
+- At least 12 recognizable food types.
+- Three elemental families.
+- Six distinct mutation forms.
+- Levels 1–15.
+- Satisfying feeding.
+- Evolution cinematics.
+- Responsive combat.
+- Fully animated Bramble Golem.
+- Functional 15-minute boss scheduling.
+- One earnable pet.
+- One guardian.
+- Professional HUD.
+- Functional shop.
+- Clear navigation.
+- Sound and VFX.
+- Secure server-authoritative gameplay.
+
+The player should have a meaningful and enjoyable first ten minutes.
+
+Do not prioritize dozens of unfinished features over one excellent integrated experience.
+
+# 41. COLLABORATION
+
+Maintain the existing branch:
+
+`dev/codex-assets`
+
+Preserve the latest checkpoints.
+
+Update:
+
+- AGENTS.md
+- CONTINUE_HERE.md
+- HANDOFF.md
+- CURRENT_STATE.md
+- TASKS.md
+- BUG_TRACKER.md
+- TEST_REPORT.md
+- PERFORMANCE.md
+- ASSET_REGISTRY.md
+- Knowledge vault
+
+Save all reproducible source assets and production scripts.
+
+Commit logical development checkpoints.
+
+Never discard existing user work.
+
+Never force-push.
+
+Never push directly to main.
+
+Verify repository visibility and authorization before pushing.
+
+Keep credentials out of Git.
+
+# 42. DEVELOPMENT AUTONOMY
+
+Make reasonable reversible implementation decisions independently.
+
+Do not ask for approval for every minor artistic adjustment.
+
+Do not spend money.
+
+Do not purchase credits.
+
+Do not activate live purchases.
+
+Do not publish publicly.
+
+Do not modify unrelated Roblox experiences.
+
+Do not bypass usage limits.
+
+When blocked, continue another productive task.
+
+# 43. IMMEDIATE EXECUTION
+
+Start now.
+
+First, preserve checkpoint `ef94e43` and mark dragon development as deferred.
+
+Second, connect to the correct FEED IT! Studio place.
+
+Third, inspect the existing Bramble Golem and immediately begin its professional model, rig and animation overhaul.
+
+Fourth, implement and test its complete boss encounter.
+
+Fifth, improve the starter creature, feeding, food models and evolution.
+
+Sixth, complete the 900-second boss scheduler.
+
+Seventh, improve Dragonhaven, architecture, terrain, palace, vegetation and NPCs.
+
+Eighth, complete the UI, combat, sound, VFX and shop architecture.
+
+Ninth, test the integrated experience.
+
+Tenth, continue expanding the remaining content.
+
+Do not return another extensive planning report.
+
+Produce actual game assets and functioning systems.
+
+# FINAL COMMAND
+
+Leave the dragon alone.
+
+Preserve all dragon work for future development.
+
+The dragon is not currently the priority.
+
+The game itself is the priority.
+
+Make Bramble Golem magnificent.
+
+Make every creature expressive.
+
+Make feeding satisfying.
+
+Make evolution exciting.
+
+Make Dragonhaven beautiful.
+
+Make navigation effortless.
+
+Make the boss fights enjoyable.
+
+Make the UI professional.
+
+Make the game accessible and performant.
+
+Use the integrated skills, Blender, Roblox Studio and all available free production tools.
+
+Build, test, correct, save and continue.
+
+**START MAKING THE REST OF THE GAME PROPERLY.**

@@ -1,0 +1,346 @@
+# FEED IT! — BEGIN ACTIVE DEVELOPMENT
+
+You are the lead engineer and creative director of FEED IT! — Mutate Your Monster. Your objective is to build an exceptionally polished, original, commercially viable Roblox game with viral potential.
+
+## Current environment
+
+- Roblox Studio is running with an empty Baseplate named Place1.
+- Studio MCP is enabled.
+- The official Roblox_Studio MCP server is registered in Codex.
+- This is a fresh session intended to access the newly registered tools.
+- No gameplay has been implemented or tested.
+- The project README.md and TASKS.md contain previous setup information.
+
+Project directory:
+
+<local-project>
+
+## 1. Start immediately
+
+Read the existing project documentation, inspect the available Roblox Studio MCP tools, establish connectivity and inspect Place1.
+
+Save the Roblox place into the project directory using the supported Studio workflow. If saving requires manual interaction, continue with available implementation tasks and identify the exact required action.
+
+Do not spend this session repeating previous planning or writing unnecessary documentation.
+
+Start manipulating the actual Roblox Studio project.
+
+## 2. Game concept
+
+FEED IT! is a multiplayer monster evolution simulator where everything you eat changes your creature's appearance, abilities and evolutionary path.
+
+The player starts as an adorable tiny monster and eventually evolves into a colossal cosmic creature.
+
+The defining mechanic is food-driven mutation combinations, not merely increasing size.
+
+Examples:
+
+- Apple → Nature mutation.
+- Battery → Electric mutation.
+- Lava crystal → Fire mutation.
+- Battery + Lava → Plasma Beast.
+- Nature + Electricity → Bioelectric Monster.
+- Nature + Fire → Wildfire Beast.
+
+Create an original and recognizable intellectual property rather than copying existing Roblox games.
+
+## 3. Build the first playable version now
+
+Implement the following directly in Studio:
+
+### World
+
+Build a beautiful miniature town called Snack Village.
+
+Include:
+
+- A polished spawn area.
+- Fruit market.
+- Residential buildings.
+- Roads and sidewalks.
+- Small park.
+- Electric power station.
+- Mutation laboratory.
+- Lava crystal cavern.
+- Locked entrance to the next region.
+- Cooperative challenge arena.
+- Interactive edible objects throughout the environment.
+
+Use a cohesive, premium stylized art direction. Make the world dense enough to feel alive without unnecessarily increasing rendering costs.
+
+Do not settle for an empty Baseplate with randomly placed primitive blocks.
+
+### Player creature
+
+Create an original, adorable monster mascot with:
+
+- Large expressive eyes.
+- Animated mouth.
+- Smooth rounded body.
+- Distinctive silhouette.
+- Idle breathing.
+- Blinking.
+- Movement animations.
+- Eating animations.
+- Happy reactions.
+- Dynamic growth.
+- Element-specific visual transformations.
+
+Use available Studio asset-generation and modelling tools when practical. Otherwise, create polished procedural models and animations.
+
+The monster should be the primary controllable character or have an equally intuitive control system.
+
+### Feeding mechanics
+
+Create at least 15 edible object types with different nutritional values and elemental properties.
+
+Implement:
+
+- Responsive eating interactions.
+- Distance validation.
+- Consumption cooldowns.
+- Food respawning.
+- Growth calculations.
+- Experience rewards.
+- Satisfying particles.
+- Sound effects.
+- Object shrink-and-consume animations.
+- Server-authoritative reward processing.
+
+Larger monsters should unlock the ability to consume larger objects.
+
+### Mutation engine
+
+Implement a data-driven mutation system with three initial elemental families:
+
+- Nature.
+- Electricity.
+- Fire.
+
+Create at least six visually distinct mutations, including hybrid combinations.
+
+Mutations must affect appearance and gameplay, not merely change colors.
+
+Example abilities:
+
+- Fire breath.
+- Electric dash.
+- Vine pull.
+- Plasma burst.
+- Wildfire shockwave.
+- Bioelectric speed boost.
+
+Allow players to discover combinations through experimentation and unlock recipes in their mutation journal.
+
+### Progression
+
+Implement functional progression through at least level 15 in the initial prototype, with architecture supporting level 100.
+
+Provide:
+
+- Experience.
+- Growth.
+- Ability unlocks.
+- Food collection.
+- Mutation discoveries.
+- Region unlock requirements.
+- Earnable currency.
+- Meaningful upgrades.
+
+Make the first transformation achievable within approximately one minute of ordinary play.
+
+Do not create excessive grinding or artificial progression walls.
+
+### User interface
+
+Build a genuinely premium, animated interface.
+
+Include:
+
+- XP progress bar.
+- Level indicator.
+- Currency counter.
+- Current mutation.
+- Ability controls.
+- Food collection journal.
+- Mutation discovery screen.
+- Settings.
+- Tutorial hints.
+- Evolution cinematics.
+
+Make the interface responsive across desktop, mobile and tablet screens.
+
+Use carefully designed typography, gradients, rounded panels, smooth transitions and meaningful visual feedback.
+
+Avoid the appearance of a generic AI-generated simulator template.
+
+### Multiplayer
+
+Implement at least one working cooperative challenge where players combine their abilities to defeat an environmental obstacle or oversized food boss.
+
+Prevent griefing, reward duplication and stronger players permanently destroying another player's progress.
+
+## 4. Engineering requirements
+
+Use modular, strictly typed Luau where practical.
+
+Implement appropriate services for:
+
+- Player data.
+- Progression.
+- Feeding.
+- Mutations.
+- Abilities.
+- Economy.
+- World management.
+- Multiplayer challenges.
+- Security.
+- Analytics.
+
+Keep configuration and balancing values data-driven.
+
+All valuable gameplay outcomes must be server-authoritative.
+
+Validate RemoteEvents, rate-limit requests and prevent duplicate consumption, impossible progression, currency duplication and unauthorized mutation unlocks.
+
+Implement robust DataStore persistence with versioned schemas, retries and safe session management.
+
+Never overwrite valid progress with default data following a failed load.
+
+Use an isolated development adapter if live DataStore testing is unavailable.
+
+## 5. Performance requirements
+
+Development hardware:
+
+- Intel Core i5-12450H.
+- RTX 3050 Laptop GPU, 4 GB VRAM.
+- 16 GB RAM.
+- Windows 11.
+
+Optimize for affordable mobile devices, not just the development machine.
+
+Use efficient rendering, spatial queries, object pooling, bounded particle effects, instance streaming where appropriate and optimized physics.
+
+Avoid excessive per-frame loops, unnecessary humanoids, unbounded debris and memory leaks.
+
+Target 30 FPS or better on representative low-end mobile hardware and 60 FPS on capable PCs, subject to actual testing.
+
+## 6. Viral design
+
+Every major mechanic should contribute to at least one of these:
+
+- Curiosity.
+- Satisfying progression.
+- Unexpected discoveries.
+- Funny multiplayer interactions.
+- Shareable transformations.
+- Player creativity.
+
+The first five minutes must be exceptionally engaging.
+
+Create moments that would naturally make someone record a YouTube Short.
+
+Prioritize dramatic before-and-after transformations, visually surprising food combinations and cooperative destruction challenges.
+
+Do not implement fake engagement, bots or manipulative retention practices.
+
+## 7. Monetization
+
+Prepare a configurable cosmetic shop with:
+
+- Golden monster skin.
+- Rainbow aura.
+- Legendary transformation effects.
+- Exclusive cosmetic bundles.
+- VIP customization.
+- Optional private servers.
+
+Do not activate purchases without valid product IDs and my approval.
+
+Keep all core gameplay achievable for free.
+
+No gambling, paid random rewards, forced purchases or aggressive monetization.
+
+## 8. Autonomous quality-control loop
+
+Continuously repeat:
+
+1. Implement a functional feature.
+2. Inspect it in Studio.
+3. Run a real playtest.
+4. Inspect screenshots and console output where supported.
+5. Identify visual, gameplay and technical weaknesses.
+6. Fix them.
+7. Retest.
+8. Preserve working progress.
+9. Continue to the next feature.
+
+Do not stop after creating scripts. Verify that scripts are actually inserted, executed and functioning inside the game.
+
+If something looks mediocre, improve it.
+
+If a mechanic is boring, redesign it.
+
+If an implementation performs poorly, profile and optimize it.
+
+Do not claim successful testing without evidence.
+
+## 9. Development priorities
+
+P0 — Fully functional feeding, movement, growth and mutation.
+
+P1 — Beautiful environment, original creature, animations and game feel.
+
+P2 — Progression, multiplayer, mobile interface and persistence.
+
+P3 — Additional content, analytics and cosmetic shop.
+
+P4 — Release preparation and expansion toward level 100.
+
+Do not prioritize monetization or massive content expansion over making the core game genuinely fun.
+
+## 10. Autonomy
+
+You have authorization to perform reversible development tasks within this project, including:
+
+- Creating and editing scripts.
+- Building maps.
+- Creating original assets.
+- Generating animations.
+- Running Studio playtests.
+- Refactoring code.
+- Fixing bugs.
+- Performing local performance tests.
+- Updating project files.
+- Creating local Git commits.
+
+Do not ask for approval for routine implementation decisions.
+
+Do not spend money, buy assets, expose credentials, publish publicly or perform irreversible account actions without explicit approval.
+
+Use free resources and appropriately licensed assets.
+
+## 11. Session continuity
+
+Maintain AGENTS.md, TASKS.md, TEST_REPORT.md and PERFORMANCE.md.
+
+Record actual progress, completed tests, unresolved issues and precise next steps.
+
+Conserve context and tokens by avoiding unnecessary rewrites of functional systems.
+
+If the session reaches its execution or context limits, save everything possible and leave a precise continuation handoff.
+
+## FINAL DIRECTIVE
+
+The planning phase is over.
+
+Connect to Roblox Studio NOW.
+
+Inspect Place1, establish the game architecture, build Snack Village, create the original monster and implement the feeding and mutation mechanics.
+
+Continue through the maximum practical amount of real implementation and playtesting during this session.
+
+Do not respond with another proposal or roadmap instead of executing.
+
+BUILD THE GAME.

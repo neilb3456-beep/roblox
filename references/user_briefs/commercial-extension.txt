@@ -1,0 +1,883 @@
+# FEED IT! — COMMERCIAL SUCCESS, GAME FEEL, DISCOVERY AND PRODUCTION EXCELLENCE
+
+## 45. Mandatory reference research
+
+Study the following additional videos:
+
+https://youtu.be/bPzJ4EZhqIQ
+
+https://youtu.be/KoGT6LokHBE
+
+Also retain the two previously supplied video references.
+
+Extract actionable lessons concerning:
+
+- Profitable Roblox niches.
+- Audience selection.
+- Strong player fantasies.
+- Competitor differentiation.
+- Incremental progression.
+- Professional UI design.
+- Custom icons.
+- Reference-driven asset creation.
+- Satisfying gameplay feedback.
+- Retention.
+- Monetization.
+- Thumbnail optimization.
+- Gameplay trailers.
+- Advertising efficiency.
+- AI development workflows.
+- Persistent development knowledge.
+- Common mistakes made by independent Roblox developers.
+
+Do not blindly accept every claim made in these videos.
+
+Verify platform-specific requirements against current official Roblox documentation.
+
+Treat creator revenue claims, advertising results and growth predictions as individual case studies, not guaranteed outcomes.
+
+Preserve all previous master-prompt requirements.
+
+## 46. Project mission
+
+We are not building a generic AI-generated Roblox simulator.
+
+We are building an original, commercially viable Roblox experience with the craftsmanship, reliability, visual presentation and gameplay depth of an experienced independent studio.
+
+Our objectives are:
+
+- Exceptional first impressions.
+- Satisfying gameplay.
+- Strong player retention.
+- Original intellectual property.
+- Organic discoverability.
+- Sustainable revenue.
+- Reliable multiplayer.
+- Excellent mobile performance.
+- Long-term expansion potential.
+
+Do not optimize for the amount of code produced.
+
+Optimize for the quality of the actual playable experience.
+
+## 47. Validate our niche before expanding
+
+Research current Roblox games across:
+
+- Eating simulators.
+- Monster evolution.
+- Incremental progression.
+- Elemental combat.
+- Creature collection.
+- Cooperative boss battles.
+- Physics-based destruction.
+- Adventure simulators.
+
+Identify at least 15 directly relevant competitors and several smaller successful games.
+
+Do not focus exclusively on games with hundreds of thousands of concurrent players.
+
+Investigate underserved niches and games with smaller but dedicated communities.
+
+For each relevant competitor, document:
+
+- Player fantasy.
+- Core gameplay loop.
+- Publicly available popularity statistics.
+- Visual identity.
+- Progression depth.
+- Unique mechanics.
+- Monetization.
+- Update frequency.
+- Common player complaints where available.
+- Opportunities for differentiation.
+
+Never invent unavailable competitor revenue or retention data.
+
+Answer these questions:
+
+1. Why would someone choose FEED IT! instead of an existing eating simulator?
+2. What can players do here that competing games do not offer?
+3. What would make someone return tomorrow?
+4. What would make someone voluntarily recommend the game?
+5. What would make a cosmetic purchase genuinely desirable?
+6. Can we communicate the entire fantasy through one thumbnail?
+
+Keep research focused. Do not restart the project or abandon working systems because another genre is temporarily trending.
+
+## 48. Strengthen the player fantasy
+
+The strongest fantasy is not simply eating objects.
+
+It is:
+
+**I can create my own extraordinary monster, discover powerful mutations and evolve into something nobody else has.**
+
+Every major system must reinforce that fantasy.
+
+Players should feel:
+
+- Ownership over their creature.
+- Curiosity about undiscovered mutations.
+- Pride in their progress.
+- Excitement when unlocking abilities.
+- Power during combat.
+- Satisfaction when completing collections.
+- A desire to showcase their creations.
+
+Make two players at the same level capable of having substantially different creatures, abilities and playstyles.
+
+Avoid progression where everyone ultimately becomes the same monster.
+
+## 49. Unique signature mechanics
+
+Retain every previously specified feature while introducing these additional systems through the existing milestone roadmap.
+
+### Mutation DNA
+
+Create a data-driven genetic system representing the monster's elemental composition.
+
+Food choices influence:
+
+- Elemental affinity.
+- Physical appearance.
+- Body components.
+- Abilities.
+- Movement characteristics.
+- Combat specialization.
+
+Make mutation recipes discoverable through gameplay.
+
+Use clear, deterministic rules rather than paid randomness.
+
+### Mutation laboratory
+
+Allow players to experiment with discovered food combinations.
+
+Include:
+
+- Recipe previews.
+- Creature previews.
+- Elemental compatibility.
+- Mutation discovery clues.
+- Transformation animations.
+- Saved creature configurations.
+- Earnable customization slots.
+
+Allow players to change their creature without permanently destroying previous progress.
+
+### Food chain reactions
+
+Introduce satisfying environmental interactions.
+
+Examples:
+
+- Electricity activates nearby generators.
+- Fire melts frozen objects.
+- Nature grows climbable vines.
+- Ice freezes water to create pathways.
+- Mechanical abilities activate machinery.
+- Cosmic abilities pull objects into orbit.
+
+These interactions must have real gameplay consequences.
+
+### Mutation showcase
+
+Create a social area where players can display their creatures, compare discoveries and demonstrate abilities.
+
+Include inspectable creature profiles and collection achievements.
+
+Do not implement popularity contests that encourage harassment or spam.
+
+### Cooperative combinations
+
+Allow different elemental abilities to interact during cooperative gameplay.
+
+Examples:
+
+- Ice and electricity create a conductive frozen field.
+- Nature and fire create a wildfire effect.
+- Mechanical and cosmic abilities create a gravity-powered machine.
+
+Implement these interactions only after individual abilities are reliable.
+
+### Monster mastery
+
+Each mutation should have its own mastery progression.
+
+Mastery can unlock:
+
+- Improved visual effects.
+- New animations.
+- Alternative ability behavior.
+- Guardian manifestations.
+- Cosmetic variations.
+- Achievement titles.
+
+Avoid endless numerical inflation without meaningful gameplay changes.
+
+## 50. Accessible gameplay with deeper progression
+
+Design for a broad Roblox audience without making the game childish or excessively complicated.
+
+The game must be immediately understandable to a casual player while offering meaningful depth to experienced players.
+
+Use:
+
+- Simple initial controls.
+- Increasingly sophisticated mutation combinations.
+- Build customization.
+- Ability synergies.
+- Optional challenge objectives.
+- Mastery progression.
+- Collection completion.
+- Cooperative strategies.
+
+Verify current Roblox publishing eligibility, audience restrictions, content maturity requirements and advertising rules.
+
+Do not assume the game can reach every age group immediately.
+
+Do not bypass platform restrictions.
+
+## 51. Authentic Roblox UI design system
+
+Create a consistent, handcrafted-looking design system.
+
+Use actual reference screenshots from the supplied videos and successful Roblox games where accessible.
+
+Do not use a generic website dashboard aesthetic.
+
+Establish:
+
+- Typography hierarchy.
+- Elemental color palettes.
+- Button shapes.
+- Outline thickness.
+- Icon proportions.
+- Panel borders.
+- Shadows.
+- Rarity treatments.
+- Animation timings.
+- Spacing rules.
+- Mobile layout rules.
+
+Create original icons for:
+
+- Shop.
+- Mutations.
+- Inventory.
+- Food journal.
+- Pets.
+- Guardians.
+- Quests.
+- Settings.
+- Teleportation.
+- Coins.
+- Growth.
+- Wins.
+- Every elemental family.
+- Every ability.
+
+Icons should resemble polished Roblox game assets, not emoji or generic business icons.
+
+Investigate Figma and Figma MCP if available and authorized.
+
+Use Figma for visual design, icon development and reference boards where supported.
+
+Convert designs into functional Roblox-native UI.
+
+A Figma mockup or generated image is not a completed interface.
+
+If Figma is unavailable, use original vector-style artwork, procedural assets and Roblox-native components.
+
+Do not require a paid design subscription.
+
+## 52. Game feel engineering
+
+Every meaningful action must provide coordinated visual, audio and mechanical feedback.
+
+### Eating
+
+Implement:
+
+- Anticipation animation.
+- Mouth movement.
+- Food movement toward the creature.
+- Object compression.
+- Consumption sound.
+- Small particles.
+- Growth feedback.
+- Floating reward text.
+- Subtle camera response.
+
+### Combat
+
+Implement:
+
+- Attack anticipation.
+- Clear impact timing.
+- Enemy hit flashes.
+- Controlled knockback.
+- Damage indicators.
+- Distinct impact sounds.
+- Ability-specific particles.
+- Appropriate camera shake.
+- Enemy reaction animations.
+
+### Progression
+
+Implement:
+
+- Animated XP increases.
+- Level-up celebrations.
+- Visible creature growth.
+- Mutation reveal sequences.
+- Collection discovery notifications.
+- Meaningful reward animations.
+
+### UI interactions
+
+Implement:
+
+- Button hover feedback.
+- Press compression.
+- Smooth panel transitions.
+- Clear selection states.
+- Appropriate sound feedback.
+- Responsive cooldown indicators.
+
+Use feedback to improve clarity and satisfaction, not to create overwhelming or manipulative stimulation.
+
+Provide reduced-motion and reduced-effects settings.
+
+## 53. Professional asset production
+
+Investigate the workflows demonstrated in the videos, including:
+
+- Roblox Studio MCP.
+- ForgeGUI and ForgeMCP.
+- Ropilot.
+- Figma MCP.
+- Native Roblox asset tools.
+- Procedural modelling.
+- Available animation tools.
+
+Use existing authorized tools before introducing additional dependencies.
+
+Determine compatibility, licensing, costs and installation requirements.
+
+Do not install unknown executables, unverified plugins or scripts from random repositories.
+
+Do not send project files, credentials or proprietary assets to external services without authorization.
+
+Do not purchase subscriptions or credits.
+
+If a tool is unavailable, use the previously specified fallback workflows.
+
+Prioritize quality over dependence on any specific AI service.
+
+## 54. Persistent project knowledge base
+
+Implement a durable development knowledge system inspired by the Obsidian workflow described in the second video.
+
+Use a local Markdown knowledge base inside the existing project.
+
+Do not require installing Obsidian.
+
+Suggested structure:
+
+knowledge/
+- Research/
+- Competitors/
+- Video_Lessons/
+- Game_Design/
+- UI_Design/
+- Modelling/
+- Animation/
+- VFX/
+- Audio/
+- Gameplay_Systems/
+- Security/
+- Performance/
+- Testing/
+- Monetization/
+- Marketing/
+- Decisions/
+- Known_Failures/
+- Reusable_Systems/
+
+Record:
+
+- Useful research findings.
+- Verified implementation techniques.
+- Successful design decisions.
+- Failed approaches.
+- Bug root causes.
+- Performance discoveries.
+- Reusable code patterns.
+- Asset workflows.
+- Reference sources.
+
+Maintain an index that future Codex sessions can read quickly.
+
+Store concise, actionable knowledge rather than unnecessarily duplicating entire transcripts.
+
+Never store passwords, API keys or authentication tokens.
+
+Before implementing a new system, check whether the knowledge base already contains a proven solution.
+
+## 55. Controlled multi-agent development
+
+If Codex supports parallel agents, use them selectively.
+
+Suggested responsibilities:
+
+- Gameplay engineering.
+- UI and visual design.
+- Environment and assets.
+- Testing and security.
+- Performance optimization.
+- Market research.
+
+The primary agent remains responsible for integration and verification.
+
+Avoid multiple agents modifying the same Studio instances or source files simultaneously.
+
+Use isolated branches, separate modules or clearly assigned ownership where supported.
+
+Review every integration.
+
+Do not introduce conflicting architectures.
+
+If parallel agents are unavailable, perform the same responsibilities sequentially.
+
+## 56. Retention engineering
+
+Build retention through genuine enjoyment and meaningful content.
+
+### First session
+
+Prioritize:
+
+- Immediate interaction.
+- Clear objectives.
+- Fast initial growth.
+- First mutation discovery.
+- First ability.
+- First meaningful challenge.
+- First memorable transformation.
+
+### Returning players
+
+Provide:
+
+- New mutation discoveries.
+- Mastery progression.
+- Optional quests.
+- Collection goals.
+- New adventure challenges.
+- Cooperative encounters.
+- Earnable cosmetics.
+- Regular content updates.
+
+Daily and playtime rewards may be implemented, but must not punish players for missing a day or encourage excessive sessions.
+
+Do not use forced waiting, misleading countdowns, artificial frustration or manipulative engagement mechanics.
+
+## 57. Analytics and experimentation
+
+Use official Roblox analytics capabilities.
+
+Track the following funnel:
+
+Game impression → Game page visit → Play → First food → First growth → First mutation → First ability → First adventure → First boss → Returning session.
+
+Measure where available:
+
+- Impression-to-play conversion.
+- Qualified play-through rate.
+- First-session bounce rate.
+- Average session duration.
+- D1 retention.
+- D7 retention.
+- D30 retention.
+- Play days per user.
+- Intentional friend co-play.
+- Mutation discovery rates.
+- Boss completion rates.
+- Technical failure rates.
+- Payer conversion.
+- Earned Robux.
+- Revenue by acquisition source.
+
+Use current Roblox-provided comparable-experience benchmarks when available.
+
+Do not invent universal success thresholds.
+
+Investigate the weakest funnel stage before adding unrelated features.
+
+If players leave before their first mutation, fix onboarding.
+
+If players leave after the first boss, improve progression depth.
+
+If players click but do not play, investigate the experience page, trailer, loading time and expectation mismatch.
+
+If players join but do not return, improve the actual game rather than spending more on advertising.
+
+## 58. Thumbnail engineering
+
+The thumbnail must communicate the game's fantasy instantly.
+
+Create an initial batch of at least 12 genuinely different thumbnail concepts after actual gameplay assets exist.
+
+Expand the candidate pool if necessary.
+
+Suggested concepts:
+
+1. Tiny monster versus enormous cosmic monster.
+2. A monster eating a battery and transforming.
+3. Fire mutation versus ice mutation.
+4. A giant guardian appearing behind a player.
+5. A monster swallowing an entire building.
+6. Three stages of creature evolution.
+7. A dramatic cooperative boss battle.
+8. A rare hybrid mutation reveal.
+9. A monster surrounded by floating food.
+10. A cosmic transformation.
+11. Two players with completely different mutations.
+12. A tiny creature facing an enormous challenge.
+
+Use original game models and actual gameplay-inspired compositions.
+
+Create thumbnails with:
+
+- One immediately understandable subject.
+- Strong silhouettes.
+- Clear focal points.
+- Attractive lighting.
+- Distinctive colors.
+- Minimal readable text.
+- Strong contrast.
+- Accurate representation of gameplay.
+
+Avoid generic AI artwork, visual artifacts, copied thumbnails and misleading scenes.
+
+Use Roblox's current thumbnail specifications. Verify dimensions and requirements before export.
+
+Create a comparison contact sheet and inspect every candidate at realistic discovery-page sizes.
+
+Shortlist the strongest three to five candidates.
+
+Use authorized platform testing features when available.
+
+Do not assume that an attractive thumbnail automatically produces high retention.
+
+## 59. Gameplay trailer
+
+Create a 20–30 second gameplay trailer using actual recorded Roblox gameplay.
+
+Suggested sequence:
+
+0–3 seconds: dramatic monster transformation.
+
+3–7 seconds: satisfying feeding and rapid growth.
+
+7–11 seconds: unique elemental mutations.
+
+11–16 seconds: combat and guardian manifestation.
+
+16–22 seconds: giant boss encounter.
+
+22–27 seconds: cosmic evolution and creature showcase.
+
+End with the FEED IT! title.
+
+Use real gameplay footage.
+
+Do not fabricate features that are not implemented.
+
+Avoid unnecessary cinematic footage that fails to communicate the actual game.
+
+The trailer must make the player immediately understand what they can experience.
+
+If video capture or editing tools are unavailable, prepare a precise recording shot list and capture instructions.
+
+Do not claim that a trailer has been produced unless an actual playable video exists.
+
+## 60. Sustainable monetization
+
+Concurrent player count alone is not a reliable measure of commercial success.
+
+Design a sustainable business model around players genuinely valuing the experience.
+
+Retain all previously specified cosmetic monetization features.
+
+Expand potential cosmetic offerings to include:
+
+- Monster skins.
+- Guardian skins.
+- Custom transformation effects.
+- Animated auras.
+- Alternative victory animations.
+- Cosmetic wings.
+- Cosmetic horns.
+- Cosmetic trails.
+- Profile decorations.
+- Creature showcase effects.
+- Cosmetic bundles.
+- Optional private servers.
+
+Research current comparable pricing.
+
+Do not make purchases necessary for enjoyable progression.
+
+Do not sell competitive dominance.
+
+Do not create artificial frustration to pressure purchases.
+
+Do not implement paid randomized rewards.
+
+Ensure purchase descriptions accurately explain what players receive.
+
+Keep actual purchase functionality disabled until valid product IDs are configured and approved.
+
+Verify purchase ownership and receipt handling on the server.
+
+## 61. Revenue modelling
+
+Build a transparent revenue model using configurable assumptions.
+
+Include:
+
+- Daily active users.
+- Monthly active users.
+- Average concurrent users.
+- Session duration.
+- Payer conversion.
+- Average Robux spent per payer.
+- Creator earnings.
+- Eligible Creator Rewards.
+- Advertising costs.
+- Tool and asset costs.
+- Applicable platform fees.
+- Current Developer Exchange requirements.
+
+Calculate conservative, moderate and optimistic scenarios.
+
+Distinguish:
+
+- Gross player spending.
+- Earned Robux.
+- Robux eligible for Developer Exchange.
+- Estimated cash proceeds.
+- Expenses.
+- Estimated profit.
+
+Do not treat two million Robux as an expected outcome.
+
+Do not promise specific earnings.
+
+Use current official Roblox policies and rates.
+
+## 62. Marketing and advertising strategy
+
+Prepare an organic marketing strategy before considering paid advertising.
+
+Create concepts for short gameplay clips showing:
+
+- Surprising food combinations.
+- Secret mutation discoveries.
+- Giant transformations.
+- Guardian manifestations.
+- Funny multiplayer interactions.
+- Boss battles.
+- Environmental chain reactions.
+
+Prepare accurate titles and descriptions.
+
+Use trackable Roblox share links where available.
+
+Do not create fake engagement, bot traffic, misleading reviews or spam.
+
+For paid advertising:
+
+- Research current Roblox Ads Manager requirements.
+- Verify account eligibility.
+- Determine actual minimum costs.
+- Prepare a limited-budget testing plan.
+- Define measurable campaign objectives.
+- Compare acquisition quality across creatives.
+- Monitor returning players, not just clicks.
+- Estimate acquisition cost against expected revenue.
+- Define explicit spending limits and stop conditions.
+
+Do not launch campaigns or spend any Robux or money without my approval.
+
+Do not scale advertising until gameplay and retention show credible evidence of quality.
+
+## 63. Prevent the most common AI development mistakes
+
+Explicitly avoid:
+
+- Building a generic clone.
+- Starting with an enormous map.
+- Creating beautiful UI with nonfunctional buttons.
+- Generating scripts without inserting them into Studio.
+- Using identical effects for different abilities.
+- Creating bosses that cannot move.
+- Ignoring mobile controls.
+- Allowing players to fall endlessly outside the map.
+- Creating an economy with uncontrolled inflation.
+- Adding monetization before gameplay is enjoyable.
+- Rewriting functional systems unnecessarily.
+- Losing progress between sessions.
+- Ignoring player data failures.
+- Trusting the client with rewards.
+- Using copyrighted assets without authorization.
+- Claiming tests passed when they were never executed.
+- Presenting generated images as actual gameplay.
+- Spending money on marketing before the game is ready.
+- Treating AI-generated output as finished without inspection.
+
+## 64. Strict integration and regression testing
+
+All previous testing requirements remain mandatory.
+
+For every new feature:
+
+1. Preserve a working checkpoint.
+2. Implement the smallest complete version.
+3. Run unit tests.
+4. Run integration tests.
+5. Enter actual Studio Play mode.
+6. Test the feature manually or through supported automation.
+7. Inspect console errors and warnings.
+8. Inspect actual gameplay screenshots where available.
+9. Test relevant edge cases.
+10. Fix discovered failures.
+11. Repeat the original failing tests.
+12. Run regression tests.
+13. Save the verified implementation.
+
+Run at least three complete fresh-player journeys before marking the first playable milestone internally verified.
+
+Where supported, test multiple clients interacting simultaneously.
+
+Test repeated joins, deaths, respawns, mutation changes, boss encounters and persistence operations.
+
+Conduct extended gameplay tests to identify memory leaks and performance degradation.
+
+Do not mark external mobile, live persistence or multiplayer verification complete unless the corresponding tests actually occurred.
+
+## 65. Continuous improvement cycle
+
+After each milestone, evaluate the project across:
+
+- Originality.
+- Gameplay enjoyment.
+- Visual craftsmanship.
+- UI usability.
+- Animation quality.
+- Sound design.
+- Progression.
+- Combat.
+- Performance.
+- Security.
+- Reliability.
+- Retention potential.
+- Commercial readiness.
+
+Identify the three weakest areas.
+
+Improve those areas before expanding unrelated content.
+
+Repeat:
+
+BUILD → PLAYTEST → MEASURE → DIAGNOSE → FIX → RETEST → COMPARE → IMPROVE.
+
+Do not stop simply because the game launches.
+
+Do not stop simply because the console contains no errors.
+
+A functioning but boring game is not a successful milestone.
+
+## 66. Development priority and conflict resolution
+
+The previous realistic phase scope and M1 milestone remain authoritative.
+
+All additional systems in this extension belong to the complete product roadmap, but must not delay the first playable vertical slice unnecessarily.
+
+If earlier instructions conflict:
+
+1. Safety, security, data integrity and platform compliance take priority.
+2. Preserve all previously requested features in the feature registry.
+3. Complete the current milestone before expanding.
+4. Prefer actual verified implementation over ambitious untested additions.
+5. Prefer polished gameplay over premature monetization.
+6. Prefer measured evidence over assumptions.
+
+Do not interpret this extension as permission to restart the project.
+
+Inspect and improve the existing implementation.
+
+## 67. Immediate execution
+
+Begin by reading the existing project state.
+
+Identify:
+
+- What has actually been implemented.
+- What is currently working.
+- What has been tested.
+- What is visually inadequate.
+- What is broken.
+- What remains incomplete.
+
+Then:
+
+- Connect to Roblox Studio.
+- Preserve a working backup.
+- Inspect the actual game.
+- Run a baseline playtest.
+- Fix critical failures.
+- Improve the first playable experience.
+- Upgrade weak UI and assets.
+- Strengthen the mutation mechanic.
+- Test every affected system.
+- Continue implementing the current milestone.
+
+Do not spend the entire session writing another roadmap.
+
+Do not request confirmation for routine, reversible development decisions.
+
+If a dependency fails, follow the existing fallback procedures.
+
+If the session reaches its limits, save all progress and leave a precise handoff.
+
+## FINAL DIRECTIVE
+
+Build FEED IT! as a serious commercial Roblox game.
+
+Learn from the successful techniques demonstrated in all four supplied videos without copying their games or blindly trusting their claims.
+
+Combine professional visual design, original mechanics, satisfying incremental progression, spectacular abilities, reliable engineering, strong retention and sustainable monetization.
+
+Every new feature must work.
+
+Every important system must be tested.
+
+Every discovered critical failure must be addressed.
+
+Every major visual improvement must be inspected in actual gameplay where tools permit.
+
+Preserve all previous requirements.
+
+Do not fake progress.
+
+Do not settle for generic AI-generated quality.
+
+Do not sacrifice the first playable milestone for unnecessary scope expansion.
+
+Continue developing, testing, debugging and improving until the current milestone passes its documented quality gates or a genuine blocker requires user action.
+
+START EXECUTING NOW.

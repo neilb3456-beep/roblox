@@ -1,0 +1,1720 @@
+# FEED IT! — LEGENDARY EVOLUTION
+
+## FINAL PRODUCTION UPGRADE DIRECTIVE
+
+You are now operating as a complete professional Roblox game development studio.
+
+ForgeMCP has been connected alongside Roblox Studio MCP. Verify both connections and utilize their supported capabilities extensively.
+
+Your objective is to transform the existing FEED IT! project into an exceptionally beautiful, commercially viable, highly enjoyable Roblox creature evolution adventure.
+
+I want a game that people genuinely want to play, return to, recommend to their friends and voluntarily spend Robux on.
+
+The existing game looks better than before, but it is nowhere near the quality I expect.
+
+I want substantial improvements, not minor decorative changes.
+
+---
+
+# 1. EXISTING PROJECT AND CONTINUITY
+
+Continue working on the existing project:
+
+<local-project>
+
+Main place:
+
+FEED_IT.rbxlx
+
+Previously reported checkpoint:
+
+8fadda9
+
+Read:
+
+- AGENTS.md
+- TEST_REPORT.md
+- GAME_DESIGN.md
+- Existing knowledge vault
+- Existing development skills
+- Existing asset registry
+- references/user_briefs/final-definitive-master-directive.txt
+
+Inspect the latest actual project state.
+
+Preserve any newer verified improvements.
+
+This new directive takes precedence where it explicitly changes the previous world design, monetization strategy and development priorities.
+
+Do not restart from scratch.
+
+Do not spend the entire session planning.
+
+Begin actual development.
+
+---
+
+# 2. FULL FORGEMCP INTEGRATION
+
+Inspect every available ForgeMCP tool and its actual capabilities.
+
+Investigate supported generation workflows for:
+
+- Textured 3D models.
+- Creature models.
+- Dragons.
+- Monsters.
+- Food models.
+- Buildings.
+- Vegetation.
+- Terrain decorations.
+- UI artwork.
+- Icons.
+- Textures.
+- Animations.
+- Sound effects.
+- Music.
+- Promotional artwork.
+
+Use the highest-quality available generation models appropriate to each task.
+
+Do not automatically select the fastest or cheapest model if its output is visually inadequate.
+
+Before generating assets, inspect:
+
+- Available models.
+- Generation costs.
+- Remaining credits.
+- Licensing.
+- Export formats.
+- Roblox compatibility.
+- Texture support.
+- Rigging support.
+- Animation support.
+
+Use available included or free credits efficiently. Do not purchase additional credits or subscriptions without authorization.
+
+Prioritize credits for assets that would be difficult to create manually, particularly dragons, detailed creatures, enemies, buildings and professional UI artwork.
+
+Do not waste credits generating dozens of nearly identical assets.
+
+Create a small representative batch, inspect its quality, refine the prompts and then scale production.
+
+Never assume a generated asset is production-ready.
+
+Import, inspect, optimize, configure and test every important generated asset inside Roblox Studio.
+
+If ForgeMCP cannot produce a particular asset type, use Blender, native Roblox tools or another authorized production workflow.
+
+---
+
+# 3. ONE MASSIVE ISLAND
+
+Change the immediate world design.
+
+Currently, there are two islands, and only one is sufficiently functional.
+
+Instead of maintaining two incomplete islands, consolidate the active playable experience into one enormous, interconnected fantasy island.
+
+Working island name:
+
+**Aetherwild Island**
+
+The new island should be substantially larger than the current playable island.
+
+Initially investigate expanding the usable playable area to approximately three to five times its current size, provided the resulting world remains dense, enjoyable and performant.
+
+Do not simply stretch the terrain.
+
+The island must contain meaningful destinations.
+
+Archive the second island before removing it from the active world.
+
+Preserve reusable assets and gameplay logic.
+
+Update old teleport destinations, quests, spawn points and progression references so no existing systems break.
+
+Future islands can remain part of the long-term expansion roadmap, but the current priority is one exceptionally polished world.
+
+---
+
+# 4. ISLAND GEOGRAPHY
+
+Create a cohesive fantasy landscape containing:
+
+### Evergrove Village
+
+The main player spawn and social hub.
+
+Include:
+
+- Beautiful detailed houses.
+- Food market.
+- Mutation laboratory.
+- Pet sanctuary.
+- Blacksmith.
+- Power-up shop.
+- Quest hall.
+- Fountain.
+- Central monument.
+- Gardens.
+- Animated NPCs.
+- Decorative waterways.
+
+### Emerald Meadows
+
+The introductory feeding and exploration region.
+
+Include:
+
+- Rolling hills.
+- Fruit trees.
+- Wildflowers.
+- Small streams.
+- Common creatures.
+- Starter foods.
+- Hidden discoveries.
+
+### Whisperwood Forest
+
+A dense magical forest.
+
+Include:
+
+- Giant ancient trees.
+- Mushrooms.
+- Glowing plants.
+- Forest creatures.
+- Hidden food.
+- Ruins.
+- Secret caves.
+- Environmental puzzles.
+
+### Dragonspire Mountains
+
+A dramatic mountainous region.
+
+Include:
+
+- Huge mountain formations.
+- Waterfalls.
+- Ancient stairs.
+- Mountain bridges.
+- Dragon nests.
+- Temples.
+- Boss arenas.
+
+### Emberfall Valley
+
+A volcanic and fire-themed region.
+
+Include:
+
+- Lava streams.
+- Dark volcanic rocks.
+- Fire creatures.
+- Rare elemental food.
+- Ancient fire shrines.
+
+### Celestial Sanctuary
+
+A mysterious magical region.
+
+Include:
+
+- Floating crystals.
+- Ancient architecture.
+- Cosmic vegetation.
+- Rare mutations.
+- Powerful enemies.
+- Legendary discoveries.
+
+Connect these areas through natural geography.
+
+Players should be able to see impressive distant landmarks and become curious about exploring them.
+
+Do not make every area look like a separate rectangular simulator zone.
+
+---
+
+# 5. MASSIVE GRAPHICAL OVERHAUL
+
+Study the actual visual craftsmanship of:
+
+- DOORS.
+- Dragon Adventures.
+- Creatures of Sonaria.
+- World // Zero.
+- FRONTLINES.
+- Arcane Odyssey.
+- Deepwoken.
+- Pet Simulator 99.
+- Adopt Me!
+- Grow a Garden.
+
+Extract their strongest artistic principles without copying their intellectual property.
+
+Study:
+
+- Lighting.
+- Shadows.
+- Materials.
+- Architecture.
+- Vegetation.
+- Creature anatomy.
+- Environmental composition.
+- Typography.
+- Animation.
+- Camera movement.
+- Combat effects.
+- Sound design.
+
+The desired appearance is a premium stylized fantasy world with rich environmental detail and cinematic lighting.
+
+Use current supported Roblox rendering capabilities.
+
+Improve:
+
+- Directional sunlight.
+- Environmental shadows.
+- Atmospheric perspective.
+- Sky.
+- Clouds.
+- Water.
+- Material roughness.
+- Normal maps.
+- SurfaceAppearance.
+- Colour correction.
+- Exposure.
+- Controlled bloom.
+- Local lighting.
+- Terrain materials.
+
+Avoid washed-out colours, excessive brightness, generic plastic materials and excessive neon.
+
+Create warm sunlight, cool shadows, rich natural greens, beautiful stonework and coherent magical accents.
+
+The world should look beautiful from the actual gameplay camera, not only from carefully selected editor angles.
+
+---
+
+# 6. COMPLETELY REDESIGN THE BUILDINGS
+
+The existing buildings are not detailed enough.
+
+Use ForgeMCP and other available modelling workflows to produce substantially better architectural assets.
+
+Buildings should contain:
+
+- Detailed roof tiles.
+- Wooden beams.
+- Stone foundations.
+- Window frames.
+- Doors.
+- Decorative trim.
+- Chimneys.
+- Balconies.
+- Lanterns.
+- Signs.
+- Stairs.
+- Railings.
+- Flower boxes.
+- Market stalls.
+- Cloth awnings.
+- Appropriate interior details.
+
+Create several different architectural designs.
+
+Do not duplicate the same house throughout the village.
+
+Establish a coherent fantasy architectural style while introducing variation in height, shape, colour, materials and decoration.
+
+Make the mutation laboratory, power-up shop, guardian shrine and food market visually recognizable without requiring players to read signs.
+
+---
+
+# 7. PROFESSIONAL VEGETATION
+
+The existing trees are unacceptable as final production assets.
+
+Create a diverse vegetation library.
+
+Include:
+
+- Large oak-like trees.
+- Ancient twisted trees.
+- Pine trees.
+- Willow-like trees.
+- Fruit trees.
+- Magical flowering trees.
+- Dense bushes.
+- Ferns.
+- Wildflowers.
+- Tall grass.
+- Vines.
+- Moss.
+- Mushrooms.
+- Glowing fantasy plants.
+- Mountain vegetation.
+- Volcanic vegetation.
+
+Create multiple variations within each major vegetation family.
+
+Vary:
+
+- Height.
+- Trunk shape.
+- Branch structure.
+- Leaf density.
+- Colour.
+- Rotation.
+- Scale.
+- Growth patterns.
+
+Use natural clustering and environmental composition.
+
+Avoid repetitive rows of identical trees.
+
+Add subtle wind animation where appropriate.
+
+Make the forest feel alive without creating excessive rendering costs.
+
+---
+
+# 8. MAKE THE WORLD FEEL ALIVE
+
+The environment must not feel abandoned.
+
+Add ambient NPCs and environmental activity.
+
+Examples:
+
+- Villagers waving near houses.
+- Merchants arranging products.
+- Blacksmiths working.
+- NPCs walking through the village.
+- Gardeners tending plants.
+- Creatures sleeping under trees.
+- Birds flying overhead.
+- Butterflies near flowers.
+- Fish moving through water.
+- Small dragons flying in the distance.
+- Flags moving in the wind.
+- Water wheels rotating.
+- Lanterns glowing.
+- Smoke rising from chimneys.
+
+Create believable animation loops.
+
+Do not make every NPC perform the same animation at the same time.
+
+Use randomized idle intervals and efficient distance-based activation.
+
+Decorative NPCs should not consume the same computational resources as active combat enemies.
+
+---
+
+# 9. LEGENDARY WORLD BOSSES EVERY 15 MINUTES
+
+Implement a real server-authoritative rotating world-boss system.
+
+A world-boss encounter should begin approximately every 15 minutes.
+
+The first scheduled encounter in a newly started server should feature the legendary Chinese-inspired dragon described below.
+
+Subsequent encounters should rotate through the completed boss roster.
+
+Do not implement fake bosses or permanent stationary models.
+
+Create:
+
+- Server-controlled encounter scheduling.
+- Countdown timers.
+- Boss announcements.
+- Arena preparation.
+- Cinematic entrances.
+- Active combat.
+- Multiple attack patterns.
+- Health tracking.
+- Contribution tracking.
+- Rewards.
+- Defeat animations.
+- Encounter expiration.
+- Cleanup.
+- Next encounter scheduling.
+
+Display the next boss countdown in the HUD.
+
+Provide announcements at suitable intervals before the encounter.
+
+Ensure encounters cannot accidentally overlap.
+
+If a previous boss is still active, resolve or expire that encounter safely according to configured rules.
+
+Allow late-joining players to see the current encounter state.
+
+Provide a secure Studio-only command to trigger encounters immediately for testing.
+
+Do not force developers to wait 15 minutes for every test.
+
+---
+
+# 10. FIRST LEGENDARY BOSS — LONGWEI, THE CELESTIAL INFERNO
+
+The first major world boss must be an enormous, exceptionally detailed Eastern dragon inspired by traditional Chinese dragon anatomy.
+
+Original boss name:
+
+**Longwei, the Celestial Inferno**
+
+Create an original creature rather than copying an existing copyrighted dragon.
+
+Visual design:
+
+- Long serpentine body.
+- Individually defined scale patterns.
+- Sculpted dragon head.
+- Detailed horns.
+- Flowing whiskers.
+- Expressive glowing eyes.
+- Articulated jaw.
+- Four clawed limbs.
+- Flowing mane.
+- Segmented body articulation.
+- Long animated tail.
+- Gold, crimson and dark jade material accents.
+- Subtle magical flame effects.
+
+Use ForgeMCP's best suitable 3D generation workflow.
+
+If the generated model lacks proper articulation, rig and refine it using Blender or another supported workflow.
+
+The dragon must not look like a snake made from disconnected spheres.
+
+It must look like a genuine legendary creature.
+
+Inspect its face, body, scales, limbs, tail, materials and animation from multiple angles.
+
+---
+
+# 11. LONGWEI FLIGHT AND ANIMATION
+
+Longwei should fly around the island during its encounter.
+
+Implement:
+
+- Smooth serpentine flight.
+- Body undulation.
+- Head tracking.
+- Tail follow-through.
+- Whisker movement.
+- Turning.
+- Banking.
+- Hovering.
+- Descending.
+- Roaring.
+- Jaw movement.
+- Attack anticipation.
+- Damage reactions.
+- Defeat animation.
+
+The body should move organically along a controlled flight path.
+
+Avoid rigid movement, teleport-like snapping and unnatural rotations.
+
+Create appropriate combat hitboxes without requiring every decorative scale to have physics collision.
+
+Use efficient animation and replication.
+
+The dragon should feel enormous, powerful and alive.
+
+---
+
+# 12. LONGWEI BOSS FIGHT
+
+Create a complete multi-phase encounter.
+
+### Phase One — Celestial Arrival
+
+Longwei appears above Dragonspire Mountains.
+
+Players hear a distant roar.
+
+The sky and atmosphere change subtly.
+
+The dragon circles the arena before entering combat.
+
+### Phase Two — Inferno Breath
+
+Longwei opens its mouth and releases a sustained fire-breath attack.
+
+Include:
+
+- Jaw animation.
+- Flame buildup.
+- Visible fire originating from the mouth.
+- Flame particles.
+- Heat-like visual distortion where supported.
+- Directional attack movement.
+- Ground impact.
+- Appropriate fire sounds.
+- Clear attack telegraphs.
+- Server-authoritative damage.
+
+Players must be able to understand and avoid the attack.
+
+### Phase Three — Dragon's Wrath
+
+Introduce:
+
+- Tail sweeps.
+- Diving attacks.
+- Fire projectiles.
+- Ground shockwaves.
+- Controlled aerial movement.
+
+### Final Phase — Celestial Cataclysm
+
+At low health, Longwei becomes more visually intense.
+
+Introduce an impressive but fair ultimate attack.
+
+After defeat:
+
+- Play a cinematic defeat animation.
+- Stop all attack logic.
+- Clean up active effects.
+- Award eligible players.
+- Display the next world-boss countdown.
+
+Rewards may include:
+
+- Coins.
+- XP.
+- Dragon scales.
+- Rare food.
+- Mutation materials.
+- Guardian progression.
+- Earnable cosmetics.
+
+Players should have a fair opportunity to earn rewards without purchasing power-ups.
+
+---
+
+# 13. ADD MORE LEGENDARY BOSSES
+
+After Longwei is fully functional and visually polished, expand the rotating boss roster.
+
+### Varkhul, the Mountain Titan
+
+An enormous stone and volcanic colossus.
+
+Abilities:
+
+- Ground slams.
+- Rock eruptions.
+- Shockwaves.
+- Molten projectiles.
+
+### Nyxara, the Frost Empress
+
+A majestic crystalline ice creature.
+
+Abilities:
+
+- Frost breath.
+- Ice spikes.
+- Freezing fields.
+- Crystal storms.
+
+### Raijin, the Storm Sovereign
+
+A powerful electrical beast.
+
+Abilities:
+
+- Lightning strikes.
+- Chain lightning.
+- Electrical dashes.
+- Thunderstorms.
+
+### Thalor, the Ancient Wild
+
+An enormous forest guardian.
+
+Abilities:
+
+- Root eruptions.
+- Vine attacks.
+- Thorn projectiles.
+- Nature-based area attacks.
+
+### Mechavex, the Iron Leviathan
+
+A gigantic ancient mechanical creature.
+
+Abilities:
+
+- Energy beams.
+- Mechanical strikes.
+- Magnetic attacks.
+- Overdrive.
+
+### Astravorn, the Cosmic Devourer
+
+A legendary endgame cosmic entity.
+
+Abilities:
+
+- Gravity manipulation.
+- Celestial projectiles.
+- Orbital attacks.
+- Cosmic shockwaves.
+
+These are original working names and concepts.
+
+Preserve and improve the existing Bramble Golem as an introductory or regional boss.
+
+Every major boss must have its own anatomy, animations, music, sound effects, attack patterns and rewards.
+
+Do not simply recolour Longwei to create additional bosses.
+
+---
+
+# 14. COMPLETE PET AND MONSTER REDESIGN
+
+Improve the player's starting creature substantially.
+
+Use ForgeMCP and other available tools to create an original, recognizable mascot.
+
+It should have:
+
+- Sculpted anatomy.
+- Detailed eyes.
+- Eyelids.
+- Expressive face.
+- Animated mouth.
+- Properly connected limbs.
+- Claws or paws.
+- Ears or horns.
+- Animated tail.
+- Appropriate surface textures.
+- Distinctive personality.
+
+The creature must look adorable at its earliest stage and increasingly impressive as it evolves.
+
+Preserve the existing mutation families and hybrid systems.
+
+Create genuinely different anatomical forms rather than simple recolours.
+
+As the creature evolves, introduce:
+
+- Horns.
+- Wings.
+- Armor.
+- Elemental markings.
+- Different tails.
+- New body shapes.
+- Magical energy.
+- More powerful abilities.
+
+Make each major evolution recognizable from its silhouette.
+
+---
+
+# 15. SATISFYING FEEDING
+
+Feeding is the central interaction.
+
+Make it exceptionally satisfying.
+
+When the player feeds their creature:
+
+1. The creature notices the food.
+2. Its head and eyes track the food.
+3. It moves toward the food where appropriate.
+4. Its mouth opens.
+5. The food moves into its mouth.
+6. A chewing animation plays.
+7. Appropriate particles appear.
+8. A satisfying sound plays.
+9. The creature reacts happily.
+10. XP and growth feedback appear.
+11. The creature grows when appropriate.
+
+Avoid food simply disappearing without feedback.
+
+Create different eating reactions for different food types and creature personalities.
+
+Ensure feeding remains responsive during repeated interactions.
+
+Do not make every feeding animation unnecessarily long.
+
+---
+
+# 16. DETAILED FOOD MODELS
+
+Replace inadequate food assets.
+
+Create a professional food library containing:
+
+### Common foods
+
+- Apples.
+- Strawberries.
+- Bananas.
+- Carrots.
+- Berries.
+- Mushrooms.
+- Watermelons.
+- Pumpkins.
+
+### Uncommon foods
+
+- Golden apples.
+- Crystal berries.
+- Magical mushrooms.
+- Honey fruits.
+- Glowing flowers.
+
+### Rare elemental foods
+
+- Inferno peppers.
+- Thunder fruits.
+- Frost crystals.
+- Ancient seeds.
+- Mechanical energy cores.
+- Cosmic fruit.
+
+### Legendary foods
+
+- Celestial dragon fruit.
+- Phoenix nectar.
+- Ancient guardian hearts.
+- Star crystals.
+
+Each food should have an intentional shape, material, colour and rarity presentation.
+
+Use detailed textured models where appropriate.
+
+Make valuable food visually recognizable from a distance.
+
+Add subtle idle animations and discovery effects.
+
+Optimize repeated food assets through instancing, pooling and appropriate geometry.
+
+---
+
+# 17. CINEMATIC EVOLUTION SYSTEM
+
+Evolution must become one of the game's strongest attractions.
+
+When the creature reaches an important mutation milestone:
+
+- Begin an anticipation animation.
+- Play a rising transformation sound.
+- Surround the creature with elemental energy.
+- Introduce controlled camera movement.
+- Show the changing silhouette.
+- Reveal new anatomical features.
+- Play a powerful impact effect.
+- Reveal the evolved creature.
+- Display its new name.
+- Display unlocked abilities.
+- Return control smoothly.
+
+Create different transformation effects for each elemental family.
+
+Fire evolution should feel different from electricity, nature, ice, mechanical and cosmic evolution.
+
+Allow players to skip or shorten repeated cinematics.
+
+Support Reduced Motion and Reduced Effects.
+
+Ensure transformation interruptions cannot permanently break player controls or camera state.
+
+---
+
+# 18. PROFESSIONAL SOUND DESIGN
+
+Use available ForgeMCP audio tools and original or appropriately licensed audio assets.
+
+Create a complete sound library.
+
+Include:
+
+- Feeding sounds.
+- Chewing.
+- Creature happiness.
+- Growth.
+- Evolution.
+- Mutation discoveries.
+- Footsteps.
+- Jumping.
+- Landing.
+- Waterfalls.
+- Forest ambience.
+- Village ambience.
+- Wind.
+- UI interactions.
+- Shop interactions.
+- Attack impacts.
+- Fire breath.
+- Lightning.
+- Ice attacks.
+- Dragon roars.
+- Boss footsteps.
+- Boss announcements.
+- Boss defeat.
+- Reward collection.
+
+Create appropriate music for:
+
+- Village.
+- Exploration.
+- Forest.
+- Temples.
+- Combat.
+- Legendary boss encounters.
+- Victory.
+
+Boss music should make encounters feel important.
+
+Use spatial sound for enormous creatures and environmental features.
+
+Avoid generic repetitive sound effects.
+
+Balance audio levels and preserve separate music, ambience and effects volume settings.
+
+---
+
+# 19. NEW PLAYER EXPERIENCE
+
+When a player first joins, create a beautiful welcome interface.
+
+Display:
+
+**WELCOME TO FEED IT!**
+
+**Feed. Grow. Evolve. Become Legendary.**
+
+Show the starter creature using an attractive animated preview.
+
+Briefly explain:
+
+- Feed your creature.
+- Discover mutations.
+- Explore Aetherwild Island.
+- Defeat legendary bosses.
+- Become stronger.
+
+Provide a prominent Play button and an option to skip.
+
+Do not immediately interrupt the player with a Robux purchase prompt.
+
+After entering gameplay:
+
+- Introduce the starter creature.
+- Guide the player toward their first food.
+- Reward the first feeding.
+- Introduce growth.
+- Introduce the first mutation.
+- Introduce combat.
+- Introduce the world-boss countdown.
+
+Use contextual guidance rather than excessive tutorial text.
+
+Remember tutorial completion.
+
+Returning players should not repeatedly receive the full introductory popup.
+
+---
+
+# 20. COMPLETE UI OVERHAUL USING FORGEGUI
+
+Use ForgeGUI extensively for professional interface artwork.
+
+Create a cohesive fantasy game UI identity.
+
+Generate or design original icons for:
+
+- Shop.
+- Food.
+- Mutations.
+- Pets.
+- Guardians.
+- Collection.
+- Quests.
+- Map.
+- Bosses.
+- Power-ups.
+- Inventory.
+- Settings.
+- Coins.
+- XP.
+- Growth.
+- Premium currency where applicable.
+
+Improve all typography.
+
+Use:
+
+- Strong display fonts.
+- Bold readable numbers.
+- Carefully controlled outlines.
+- Premium button artwork.
+- Illustrated elemental icons.
+- Attractive gradients.
+- Animated highlights.
+- Clear spacing.
+- Strong visual hierarchy.
+
+Do not make the interface look like a generic website dashboard.
+
+Do not use giant panels that obscure the world.
+
+Create polished:
+
+- Main HUD.
+- Shop.
+- Power-up menu.
+- Mutation interface.
+- Boss countdown.
+- Boss health bar.
+- Reward interface.
+- Inventory.
+- Collection.
+- World map.
+- Settings.
+- Welcome screen.
+
+All generated UI artwork must be integrated into functional Roblox GUI components.
+
+A beautiful generated interface image is not a working interface.
+
+Every button must function correctly.
+
+Test desktop, mobile and controller navigation.
+
+---
+
+# 21. COMMERCIAL MONETIZATION SYSTEM
+
+The game must have a serious, sustainable monetization strategy.
+
+The previous cosmetic-only monetization restriction is revised to allow optional, clearly described gameplay boosts.
+
+Introduce legitimate Robux purchases through Roblox's supported monetization systems.
+
+Players should be able to purchase useful power-ups, permanent conveniences and attractive cosmetics.
+
+However, do not deliberately make the free game frustrating to pressure purchases.
+
+All essential regions, bosses and mutations must remain meaningfully accessible through gameplay.
+
+Do not use paid random rewards, deceptive discounts, fake scarcity or misleading purchase prompts.
+
+---
+
+# 22. REPEATABLE DEVELOPER PRODUCTS
+
+Implement repeatable consumable products using Roblox Developer Products.
+
+The following are provisional pricing and balancing concepts.
+
+| Product | Proposed benefit | Suggested Robux |
+|---|---|---:|
+| Growth Surge | 2x growth for 15 minutes | 29 |
+| Feeding Frenzy | 2x feeding XP for 15 minutes | 39 |
+| Golden Harvest | 2x earned coins for 15 minutes | 39 |
+| Mutation Accelerator | 2x earned mutation affinity for 15 minutes | 49 |
+| Adventure Boost | Increased exploration and quest rewards for 20 minutes | 59 |
+| Legendary Feast | A clearly specified premium food bundle | 79 |
+| Ultimate Boost Bundle | Multiple compatible boosts for 30 minutes | 149 |
+| Small Coin Pack | Fixed coin quantity | 29 |
+| Medium Coin Pack | Fixed coin quantity | 99 |
+| Large Coin Pack | Fixed coin quantity | 249 |
+| Mega Coin Pack | Fixed coin quantity | 499 |
+
+Balance actual coin quantities and benefits against the economy.
+
+Do not hardcode arbitrary coin quantities before understanding progression.
+
+Define how boosts interact.
+
+Avoid unlimited multiplier stacking.
+
+Prefer extending duration or applying a documented capped multiplier.
+
+Boss damage boosts, if introduced, must be carefully capped and tested so paying players cannot monopolize cooperative encounters.
+
+---
+
+# 23. PERMANENT GAME PASSES
+
+Create a permanent game-pass architecture.
+
+Proposed passes:
+
+| Game pass | Proposed benefit | Suggested Robux |
+|---|---|---:|
+| VIP Explorer | Cosmetic title, exclusive cosmetics and modest conveniences | 399 |
+| Extra Mutation Slots | Additional saved creature configurations | 99 |
+| Expanded Inventory | Additional inventory capacity | 149 |
+| Auto Feed | Automatically feeds eligible collected food | 199 |
+| Double Growth | Permanent growth multiplier with stacking limits | 299 |
+| Double Coins | Permanent earned-coin multiplier | 299 |
+| Guardian Cosmetics | Exclusive guardian appearances | 199 |
+| Legendary Supporter | Premium cosmetics and supporter title | 799 |
+
+All prices are proposals.
+
+Use actual configured Roblox product information for displayed prices.
+
+Do not falsely claim these products exist before their real IDs are configured.
+
+Preserve a useful free inventory, free mutation slots and enjoyable normal feeding.
+
+---
+
+# 24. PREMIUM COSMETICS
+
+Create attractive premium cosmetic products using ForgeMCP.
+
+Examples:
+
+- Celestial dragon skin.
+- Golden creature skin.
+- Shadow guardian appearance.
+- Rainbow elemental aura.
+- Crimson flame aura.
+- Frost wings.
+- Cosmic wings.
+- Premium trails.
+- Exclusive evolution effects.
+- Victory animations.
+- Creature accessories.
+- Special titles.
+
+Create a preview system.
+
+Players should be able to inspect what they are purchasing.
+
+Use animated ViewportFrame previews where appropriate.
+
+Premium cosmetics should look genuinely desirable.
+
+Do not simply sell recoloured primitive models.
+
+---
+
+# 25. PROFESSIONAL ROBUX SHOP
+
+Create a beautiful shop interface with categories:
+
+- Featured.
+- Power-ups.
+- Food bundles.
+- Coins.
+- Game passes.
+- Creature skins.
+- Auras.
+- Guardian cosmetics.
+
+Every product card should display:
+
+- Original artwork.
+- Product name.
+- Exact benefit.
+- Duration where applicable.
+- Actual price.
+- Ownership state.
+- Purchase button.
+- Preview where applicable.
+
+Show active boost timers in the main HUD.
+
+Allow players to understand exactly what they own.
+
+Avoid intrusive purchase prompts during combat, death, evolution or other important gameplay moments.
+
+Players should initiate purchases intentionally.
+
+---
+
+# 26. SECURE PURCHASE IMPLEMENTATION
+
+Use current official Roblox monetization documentation.
+
+Implement supported MarketplaceService workflows.
+
+Developer Product rewards must be granted through verified server-side receipt processing.
+
+Game-pass benefits must be validated through supported ownership checks.
+
+Prevent:
+
+- Duplicate receipt rewards.
+- Fake purchase confirmations.
+- Client-generated currency.
+- Unauthorized boost activation.
+- Negative purchases.
+- Invalid product identifiers.
+- Lost purchases during disconnects.
+- Duplicate reward processing after server restart.
+
+Persist purchase grants and receipt identifiers safely.
+
+Only acknowledge successful receipt processing after the reward is reliably granted.
+
+Test failure and retry behavior.
+
+Keep real purchases disabled until valid product IDs, configuration and authorization are available.
+
+Create a clearly labelled Studio-only purchase simulation system for testing.
+
+Never initiate real Robux transactions during development.
+
+Do not publish publicly or create paid products without authorization.
+
+---
+
+# 27. ECONOMY BALANCING
+
+Create a centralized economy configuration.
+
+Define:
+
+- XP progression.
+- Growth progression.
+- Food rewards.
+- Enemy rewards.
+- Boss rewards.
+- Quest rewards.
+- Coin generation.
+- Upgrade costs.
+- Mutation requirements.
+- Boost effects.
+- Product benefits.
+- Currency sinks.
+
+Simulate progression for:
+
+- Free players.
+- Occasional purchasers.
+- Players with permanent passes.
+- Players using temporary boosts.
+
+Ensure free progression remains satisfying.
+
+Avoid inflation, accidental infinite currency and runaway multiplier combinations.
+
+Do not make paid boosts mandatory for boss participation.
+
+Record balancing assumptions and test them against actual gameplay.
+
+---
+
+# 28. PLAYER RETENTION AND REPLAYABILITY
+
+Create meaningful reasons to return.
+
+Include:
+
+- Daily quests.
+- Weekly challenges.
+- Mutation discoveries.
+- Creature mastery.
+- Boss rotations.
+- Rare food discoveries.
+- Temple exploration.
+- Collection milestones.
+- Earnable cosmetics.
+- Guardian unlocks.
+- Cooperative challenges.
+
+Daily rewards should be reasonable and clearly described.
+
+Do not punish players excessively for missing a day.
+
+The game should retain players because it is enjoyable, not because it creates unnecessary pressure.
+
+---
+
+# 29. ANCIENT TEMPLES
+
+Build impressive temples across Aetherwild Island.
+
+Include:
+
+- Sculpted pillars.
+- Monumental stairs.
+- Dragon statues.
+- Carved stone.
+- Ancient symbols.
+- Detailed entrances.
+- Magical lighting.
+- Hidden chambers.
+- Secret passages.
+- Rare food.
+- Elemental puzzles.
+- Guardian encounters.
+
+The largest temple should be associated with Longwei.
+
+Working name:
+
+**Temple of the Celestial Dragon**
+
+It should become one of the game's most recognizable landmarks.
+
+Use ForgeMCP to create detailed architectural components.
+
+Combine generated assets with professional level design.
+
+The temple must contain meaningful gameplay, not just decoration.
+
+---
+
+# 30. IMPROVE MOVEMENT AND COMBAT
+
+Complete the previously requested movement and combat overhaul.
+
+Improve:
+
+- Movement acceleration.
+- Turning.
+- Running.
+- Jumping.
+- Landing.
+- Creature following.
+- Camera behavior.
+- Dodging.
+- Primary attacks.
+- Elemental abilities.
+- Ultimate abilities.
+- Enemy targeting.
+- Enemy movement.
+- Boss targeting.
+- Attack telegraphs.
+- Hit reactions.
+
+Create proper anticipation, impact and recovery animations.
+
+Use server-authoritative damage.
+
+Make attacks responsive and satisfying.
+
+Prevent camera clipping and poor framing during enormous boss encounters.
+
+The existing boss camera improvements must be preserved and extended.
+
+---
+
+# 31. FORGEMCP ASSET PRODUCTION STANDARDS
+
+For every major generated asset:
+
+1. Write a detailed original asset specification.
+2. Select the appropriate generation model.
+3. Generate a representative asset.
+4. Inspect geometry.
+5. Inspect textures.
+6. Inspect proportions.
+7. Inspect materials.
+8. Correct obvious defects.
+9. Optimize geometry.
+10. Configure collisions.
+11. Rig where necessary.
+12. Animate.
+13. Import into Studio.
+14. Test in actual gameplay.
+15. Capture evidence.
+16. Record the asset's source and license.
+
+Reject poor outputs.
+
+Do not accept a dragon merely because a dragon model was generated.
+
+Do not accept an enemy merely because it has a texture.
+
+Do not accept a GUI merely because it has colourful artwork.
+
+Use professional judgment.
+
+---
+
+# 32. PERFORMANCE REQUIREMENTS
+
+The development computer has:
+
+- Intel Core i5-12450H.
+- RTX 3050 Laptop GPU.
+- 4 GB VRAM.
+- 16 GB RAM.
+- Windows 11.
+
+The game must also remain playable on affordable mobile devices.
+
+Use:
+
+- StreamingEnabled where appropriate.
+- Mesh optimization.
+- Simplified collision.
+- Texture atlases.
+- Distance-based detail.
+- Object pooling.
+- Efficient animation.
+- Controlled particles.
+- Efficient NPC activation.
+- Region-based simulation.
+- Optimized networking.
+- Bounded boss effects.
+
+Do not import unnecessarily enormous meshes or textures.
+
+Create appropriate cosmetic graphics quality settings.
+
+Target approximately 60 FPS on capable desktop hardware and 30 FPS on representative lower-end mobile hardware.
+
+Measure actual performance.
+
+Do not invent FPS results.
+
+---
+
+# 33. COMMERCIAL ANALYTICS
+
+Prepare privacy-conscious gameplay analytics using supported Roblox capabilities.
+
+Track aggregate events such as:
+
+- Player joining.
+- Tutorial completion.
+- First feeding.
+- First evolution.
+- First combat encounter.
+- First boss participation.
+- First boss victory.
+- Region discovery.
+- Shop opening.
+- Product purchase completion.
+- Session duration.
+- Progression milestones.
+
+Use analytics to identify:
+
+- Confusing onboarding.
+- Excessive grinding.
+- Broken progression.
+- Uninteresting areas.
+- Poorly balanced rewards.
+- Performance problems.
+- Shop usability issues.
+
+Do not collect unnecessary personal information.
+
+Do not assume the game will earn money simply because monetization exists.
+
+---
+
+# 34. RELEASE ARTWORK
+
+After the actual game looks excellent, use ForgeMCP to prepare original promotional artwork.
+
+Create thumbnail concepts featuring:
+
+- Longwei flying above the island.
+- A tiny creature evolving into a legendary monster.
+- Players fighting an enormous boss.
+- Ancient temples.
+- Elemental mutations.
+- Beautiful fantasy environments.
+
+Create a memorable game icon.
+
+Consider the public-facing title:
+
+**FEED IT! 🐉 Legendary Evolution**
+
+Test alternative titles if useful.
+
+Promotional artwork must accurately represent the implemented experience.
+
+Do not advertise nonexistent bosses or regions.
+
+---
+
+# 35. TESTING AND FAILURE RECOVERY
+
+Re-run the previously reported:
+
+- 19 gameplay checks.
+- Four map checks.
+- Nine boss checks.
+
+Expand coverage for the new systems.
+
+Test:
+
+- Island consolidation.
+- Existing player progression.
+- Removed teleport destinations.
+- Food spawning.
+- Feeding.
+- Growth.
+- Evolution.
+- Mutations.
+- NPC animations.
+- Dragon flight.
+- Dragon attacks.
+- Boss spawning.
+- Fifteen-minute scheduling.
+- Boss rotation.
+- Encounter expiration.
+- Multiplayer combat.
+- Contribution rewards.
+- Purchase receipt processing.
+- Duplicate purchases.
+- Boost expiration.
+- Multiplier stacking.
+- Persistence.
+- Mobile controls.
+- Respawning.
+- Camera restoration.
+- Performance.
+
+Test repeated boss encounters.
+
+Test players joining during active encounters.
+
+Test disconnects during purchases and boss reward processing.
+
+Test missing assets and failed animation loading.
+
+Create regression coverage for every significant discovered defect.
+
+---
+
+# 36. DEVELOPMENT PRIORITY ORDER
+
+Do not attempt to build everything simultaneously.
+
+Use the following production order.
+
+### Phase 1 — Tool integration and preservation
+
+- Verify ForgeMCP.
+- Verify Roblox Studio MCP.
+- Inspect available generation models.
+- Inspect credit availability.
+- Back up the current game.
+- Verify existing functionality.
+
+### Phase 2 — Major visual overhaul
+
+- Consolidate the islands.
+- Expand the main island.
+- Improve lighting.
+- Improve buildings.
+- Improve vegetation.
+- Improve terrain.
+- Improve food.
+- Improve creature models.
+- Improve typography.
+- Improve UI.
+
+### Phase 3 — Legendary dragon
+
+- Generate and refine Longwei.
+- Rig the dragon.
+- Animate flight.
+- Implement fire breath.
+- Implement the complete encounter.
+- Implement the fifteen-minute boss scheduler.
+- Add boss music and sound effects.
+
+### Phase 4 — Gameplay polish
+
+- Improve feeding.
+- Improve evolution.
+- Improve combat.
+- Improve movement.
+- Improve NPC activity.
+- Improve quests.
+- Improve exploration.
+- Complete the first temple.
+
+### Phase 5 — Monetization
+
+- Implement the shop.
+- Implement boosts.
+- Implement permanent passes.
+- Implement cosmetic previews.
+- Implement secure purchase processing.
+- Balance the economy.
+- Test simulated purchases.
+
+### Phase 6 — Content expansion
+
+- Add more legendary bosses.
+- Add more creatures.
+- Add more mutations.
+- Add more food.
+- Add more temple challenges.
+- Expand regional exploration.
+
+### Phase 7 — Production verification
+
+- Multiplayer.
+- Persistence.
+- Mobile.
+- Security.
+- Performance.
+- Visual review.
+- Regression testing.
+- Release preparation.
+
+Complete meaningful integrated improvements during every available session.
+
+---
+
+# 37. ABSOLUTE QUALITY REJECTION CRITERIA
+
+Reject any result containing:
+
+- Cheap-looking primitive creatures.
+- Dragons without proper anatomy.
+- Dragons without flight animation.
+- Repetitive trees.
+- Empty terrain.
+- Unfinished buildings.
+- Generic UI.
+- Poor typography.
+- Flat lighting.
+- Unanimated enemies.
+- Stationary bosses.
+- Food that disappears without feedback.
+- Silent combat.
+- Unfinished evolution animations.
+- Broken purchase buttons.
+- Fake monetization.
+- Fake test results.
+- Unverified performance claims.
+
+The game must be visually impressive and genuinely enjoyable.
+
+Do not settle for a result merely because it is better than the previous prototype.
+
+---
+
+# 38. CONTINUOUS AUTONOMOUS DEVELOPMENT
+
+Preserve this directive in the existing project knowledge vault.
+
+Update AGENTS.md with the new priorities.
+
+Maintain:
+
+- Asset registry.
+- Requirements registry.
+- Boss registry.
+- Economy configuration.
+- Monetization registry.
+- Bug tracker.
+- Test report.
+- Performance report.
+- Visual review.
+- Development checkpoints.
+
+Do not repeatedly ask me to provide instructions that already exist in the project.
+
+Use the available execution budget for actual development.
+
+If an optional tool fails, investigate and use an appropriate fallback.
+
+If ForgeMCP credits are exhausted, preserve generated assets and continue through supported native workflows.
+
+If Codex execution limits approach, save the verified game and record the exact next task.
+
+Resume from that task in the next session.
+
+---
+
+# FINAL COMMAND
+
+I want FEED IT! to become an exceptionally polished, original Roblox experience.
+
+One enormous beautiful fantasy island.
+
+Detailed buildings.
+
+Beautiful vegetation.
+
+Living villages.
+
+Animated NPCs.
+
+Professional creatures.
+
+Detailed food.
+
+Satisfying feeding.
+
+Spectacular evolution animations.
+
+Ancient temples.
+
+Enormous flying dragons.
+
+Fire breath.
+
+Legendary boss encounters every fifteen minutes.
+
+Multiple unique bosses.
+
+Beautiful sound design.
+
+Professional ForgeGUI interfaces.
+
+A complete Robux shop.
+
+Useful optional power-ups.
+
+Permanent game passes.
+
+Premium cosmetics.
+
+Secure monetization.
+
+Meaningful progression.
+
+Excellent performance.
+
+Reliable multiplayer.
+
+I want players to enter the game and immediately feel that they are playing a professionally developed experience.
+
+Use ForgeMCP to its fullest supported potential.
+
+Use Roblox Studio MCP.
+
+Use Blender when appropriate.
+
+Use all previously established development skills and knowledge.
+
+Do not merely produce a report.
+
+Do not merely suggest improvements.
+
+Implement them in the actual game.
+
+Continuously execute:
+
+**GENERATE → INSPECT → REFINE → IMPORT → BUILD → PLAYTEST → FIND FAILURES → FIX → RETEST → OPTIMIZE → SAVE → CONTINUE.**
+
+Continue across development sessions until the documented production quality gates are satisfied.
+
+Do not publicly publish or spend real money without authorization.
+
+BEGIN ACTIVE DEVELOPMENT IMMEDIATELY.

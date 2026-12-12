@@ -1,0 +1,16 @@
+*.lock
+backups/
+__pycache__/
+*.pyc
+*.log
+*.blend1
+.env
+.env.*
+*.zip
+*.bundle
+__pycache__/
+
+# Machine-local skill configuration and credentials
+**/LOCAL.md
+**/.env
+**/.env.*

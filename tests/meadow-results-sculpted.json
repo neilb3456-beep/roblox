@@ -1,0 +1,20 @@
+{
+  "Stage": {
+    "Defeats": 2,
+    "Seeds": 6,
+    "Wins": 1,
+    "Complete": true
+  },
+  "Failed": [],
+  "Passed": [
+    "Fresh profile cannot claim meadow food while locked",
+    "Level-five gate denies early entry",
+    "Level-five gate opens and teleports player to meadow",
+    "Meadow food discovery credits each unique seed once",
+    "Brambleling takes authoritative ability damage and resolves",
+    "Two enemy defeats grant exactly one stage reward",
+    "Thornheart grants server-owned damage and visibility toggles",
+    "Out-of-bounds recovery returns to meadow checkpoint",
+    "Returning to village removes stage access state"
+  ]
+}

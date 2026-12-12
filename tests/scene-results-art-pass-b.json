@@ -1,0 +1,30 @@
+{
+  "classes": {
+    "Part": 705,
+    "MeshPart": 82,
+    "Model": 217
+  },
+  "passes": {
+    "UI": {
+      "drawcalls": 11,
+      "triangles": 220
+    },
+    "Opaque": {
+      "drawcalls": 25,
+      "triangles": 127456
+    },
+    "Cloud": {
+      "drawcalls": 3,
+      "triangles": 3
+    },
+    "Transparent": {
+      "drawcalls": 1,
+      "triangles": 1
+    }
+  },
+  "environment": "Roblox Studio Play, one client, background desktop view; not mobile hardware",
+  "viewport": "1066.40002, 596",
+  "drawcalls": 40,
+  "triangles": 127680,
+  "instances": 1972
+}

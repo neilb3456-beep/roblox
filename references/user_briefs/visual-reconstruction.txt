@@ -1,0 +1,1880 @@
+# FEED IT! — LEGENDARY EVOLUTION
+## Professional Visual Reconstruction and Complete Game Production
+
+# 1. PRIMARY EXECUTION MANDATE
+
+You are the lead technical artist, creature modeller, animator, environment designer, Roblox gameplay engineer and quality assurance engineer responsible for FEED IT!
+
+Your responsibility is to transform the existing project into an exceptionally polished, original Roblox creature-evolution experience.
+
+The previous production session produced an improved Eternal Guardian model, but the visual quality gate failed.
+
+This is not acceptable as a finished hero asset.
+
+Do not lower the quality standard to accommodate the existing model.
+
+Improve the production techniques.
+
+Correct every known defect.
+
+Use the integrated professional skills.
+
+Produce actual assets and functioning gameplay.
+
+Do not respond with another development proposal instead of executing the work.
+
+All previous master directives remain active. This directive supersedes conflicting implementation decisions where necessary to achieve better artistic quality, technical correctness and gameplay accessibility.
+
+# 2. CURRENT CHECKPOINT
+
+Resume the existing repository.
+
+Branch:
+
+`dev/codex-assets`
+
+Latest reported production commit:
+
+`6643c24`
+
+Previous skills integration commit:
+
+`32f263e`
+
+Pinned SyphoDev skills revision:
+
+`cf6891a`
+
+Current Eternal Guardian revision:
+
+`assets/blender/EternalGuardian/revisions/guardian_v2/EternalGuardian.blend`
+
+Export:
+
+`assets/blender/EternalGuardian/revisions/guardian_v2/EternalGuardian.glb`
+
+Reported measurements:
+
+- Eight meshes.
+- 25,614 triangles total.
+- Largest mesh: 12,396 triangles.
+- Six rendered review angles.
+- Successful Blender reimport.
+
+Reported defects:
+
+- Dragon face remains excessively cartoon-like.
+- Pillar dominates the composition.
+- UV mapping is incomplete.
+- Texture production is incomplete.
+- Original dragon reference plates are missing.
+- Blender MCP is disconnected.
+- Roblox Studio MCP is connected to an unrelated Untitled Experience.
+- Roblox import is unverified.
+- Gameplay integration is unverified.
+- Original modified Blender file remains unstaged.
+
+The current visual gate is FAIL.
+
+Verify these findings against the actual repository before proceeding.
+
+Do not mark Eternal Guardian v2 as complete.
+
+# 3. PRESERVE ALL EXISTING WORK
+
+Before modifying assets:
+
+- Inspect Git status.
+- Inspect existing commits.
+- Confirm the original Blender backup is intact.
+- Preserve Eternal Guardian v2.
+- Preserve all original modelling scripts.
+- Preserve previous render sheets.
+- Preserve the existing Roblox place.
+- Preserve functioning gameplay systems.
+- Create a separate revision directory for Eternal Guardian v3.
+
+Never discard unstaged user work.
+
+Never use destructive Git operations.
+
+Never force-push.
+
+Never push directly to main.
+
+Every major revision must remain recoverable.
+
+# 4. RECOVER THE MISSING REFERENCE IMAGES
+
+This is a critical production issue.
+
+The previous session attempted to model an Eastern dragon without the intended reference plates.
+
+Do not repeat this mistake.
+
+Inspect:
+
+- Project reference directories.
+- Previous portable handoff archive.
+- Existing user-supplied attachments available to the current session.
+- Existing project documentation.
+- Previously generated concept artwork.
+- Authorized local project asset directories.
+
+Search for:
+
+`references/keyart/eternal_guardian.png`
+
+`references/keyart/longwei.png`
+
+`references/dragon/head_study.png`
+
+`references/dragon/turnaround.png`
+
+`references/dragon/limb_study.png`
+
+`references/dragon/surface_detail.png`
+
+`references/dragon/materials.png`
+
+`references/dragon/statue_detail.png`
+
+`references/dragon/flight_poses.png`
+
+`references/golem/concept.png`
+
+`references/world/lighting_plaza.png`
+
+`references/world/ui_sheet.png`
+
+`references/world/island_overview.png`
+
+`references/world/palace.png`
+
+If the user provides a combined reference collage, extract the individual panels into appropriately named reference files without altering the original.
+
+If exact references remain unavailable, clearly identify the missing files.
+
+Do not pretend to have inspected images that do not exist.
+
+Use authorized original concept-generation tools or appropriately licensed anatomical references where available.
+
+Do not download ripped game models.
+
+Do not copy another game's dragon.
+
+If the intended artistic references cannot be recovered, continue independent engineering and exploratory modelling, but do not claim that the final reference-matching gate has passed.
+
+# 5. USE THE INTEGRATED PROFESSIONAL SKILLS
+
+The SyphoDev skill collection has already been integrated.
+
+Do not reinstall it unnecessarily.
+
+Read AGENTS.md and the relevant skill definitions.
+
+Use:
+
+- roblox-3d-model
+- roblox-texture-gen
+- roblox-animation
+- roblox-map
+- roblox-ui
+- roblox-vfx
+- roblox-sfx
+- roblox-cutscene
+- roblox-code
+- roblox-build-orchestrator
+- create-roblox-game
+- obsidian-brain
+- roblox-skills-setup
+- roblox-game-ideas
+- game-feasibility
+- roblox-market-research
+- roblox-liveops
+- roblox-game-health
+
+Apply the skills to actual production.
+
+The seven upstream agent briefs are reference workflows. Do not assume they are runnable Codex agents.
+
+Use supported subagents when beneficial.
+
+Maintain one controlled integration worker for the live Roblox place.
+
+# 6. FIX THE BLENDER CONNECTION
+
+Inspect the actual Blender MCP configuration.
+
+Verify:
+
+- Blender executable.
+- Installed Blender version.
+- MCP addon installation.
+- Addon compatibility.
+- MCP server status.
+- Connection address and port.
+- Available MCP tools.
+
+Perform a non-destructive connection test.
+
+If the connection cannot be restored, use Blender background execution.
+
+The previous smoke test proved that background Blender production works.
+
+Continue using the Blender Python API.
+
+Do not allow an unavailable MCP connection to stop all modelling work.
+
+Use interactive Blender when available and background execution for reproducible asset generation.
+
+# 7. FIX THE ROBLOX STUDIO CONNECTION
+
+The connected Untitled Experience is not the FEED IT! project.
+
+Do not modify that unrelated place.
+
+Locate the existing saved project:
+
+`FEED_IT.rbxlx`
+
+Verify its identity using the expected project structure, source modules and game objects.
+
+Connect Roblox Studio MCP to the correct instance.
+
+If the correct place cannot be opened automatically, provide the exact local file and manual action required.
+
+Continue offline asset production while waiting.
+
+Before any Studio modification, confirm that the active place is FEED IT!
+
+Never publish the project publicly without approval.
+
+# 8. ESTABLISH A PROFESSIONAL ART STANDARD
+
+The target is premium stylized fantasy with believable creature anatomy.
+
+The game must not look like a collection of primitive Roblox parts.
+
+Study professional production techniques used in experiences such as:
+
+- Dragon Adventures.
+- Creatures of Sonaria.
+- World // Zero.
+- Arcane Odyssey.
+- DOORS.
+- FRONTLINES.
+- Pet Simulator 99.
+
+Study their:
+
+- Creature silhouettes.
+- Environment composition.
+- Materials.
+- Lighting.
+- Animation.
+- Interface readability.
+- Combat feedback.
+- Environmental detail.
+- Visual consistency.
+
+Do not copy their intellectual property.
+
+FEED IT! must retain its own original Chinese-inspired fantasy identity.
+
+# 9. CHANGE THE DRAGON MODELLING APPROACH
+
+The existing dragon's face remains cartoon-like.
+
+Do not simply add more horns, scales and decorative objects to an anatomically weak model.
+
+Do not assume increasing triangle count improves artistic quality.
+
+Reconstruct the underlying anatomy.
+
+Use a staged workflow:
+
+1. Anatomical reference analysis.
+2. Primary silhouette.
+3. Skull blockout.
+4. Neck and body masses.
+5. Facial refinement.
+6. Limb anatomy.
+7. Secondary structures.
+8. Sculpted surface detail.
+9. Retopology.
+10. UV mapping.
+11. Texture baking.
+12. Material refinement.
+13. Rigging where applicable.
+14. Rendering.
+15. Visual correction.
+16. Export and integration.
+
+The model must look convincing in plain grey before materials are added.
+
+# 10. PRODUCE MULTIPLE DRAGON HEAD STUDIES
+
+Create three genuinely different head blockouts before committing to the final skull.
+
+Study A:
+
+Ancient imperial dragon with heavy brow, broad cheeks and commanding facial proportions.
+
+Study B:
+
+Elegant celestial dragon with elongated facial anatomy, flowing mane and refined antlers.
+
+Study C:
+
+Powerful mythological guardian with strong jaw, angular cheek structure and deep-set eyes.
+
+Render each from:
+
+- Front.
+- Side.
+- Three-quarter.
+
+Compare against the actual reference images.
+
+Choose the strongest anatomical foundation.
+
+Do not select a design merely because it was generated first.
+
+Record the reasons for selection and incorporate the best compatible features from the other studies.
+
+# 11. PROFESSIONAL DRAGON SKULL ANATOMY
+
+The dragon requires:
+
+- Clearly defined cranial structure.
+- Strong nasal bridge.
+- Sculpted muzzle.
+- Defined nostrils.
+- Heavy brow ridge.
+- Deep eye sockets.
+- Anatomical cheek masses.
+- Distinct jaw muscles.
+- Articulated lower jaw.
+- Natural lip contours.
+- Mouth interior.
+- Gums.
+- Teeth.
+- Fangs.
+- Whisker sockets.
+- Horn roots.
+- Layered mane.
+
+Avoid:
+
+- Oversized cartoon eyes.
+- Bulbous spherical cheeks.
+- Rounded featureless snouts.
+- Simplistic triangular mouths.
+- Floating teeth.
+- Random facial spikes.
+- Disconnected facial components.
+
+Use purposeful planar transitions and believable bone structure.
+
+The dragon must appear majestic, intelligent and ancient.
+
+# 12. EYES AND EXPRESSION
+
+Eyes are essential to the dragon's identity.
+
+Create:
+
+- Recessed eye sockets.
+- Sculpted upper and lower eyelids.
+- A defined brow.
+- Appropriate iris proportions.
+- Directional gaze.
+- Subtle emissive treatment where appropriate.
+
+The eye must sit inside the skull rather than float on its surface.
+
+Do not use excessive emission to hide weak facial geometry.
+
+# 13. JAW AND MOUTH
+
+Construct a properly articulated jaw.
+
+Include:
+
+- Upper jaw.
+- Lower jaw.
+- Anatomical hinge.
+- Mouth cavity.
+- Tongue.
+- Gums.
+- Varied teeth.
+- Larger fangs.
+- Natural lip boundaries.
+
+Use the previous target of 14 upper and 12 lower teeth where visually appropriate.
+
+For Longwei, the jaw must open convincingly during roars and fire breath.
+
+Test closed, partially open and fully open poses.
+
+Inspect for:
+
+- Teeth intersecting the opposite jaw.
+- Mouth gaps.
+- Collapsed cheek geometry.
+- Unnatural hinge placement.
+- Incorrect skin weights.
+
+# 14. BODY ANATOMY
+
+Create an authentic Eastern dragon body.
+
+Use:
+
+- A continuous serpentine spine.
+- Multiple natural S-shaped curves.
+- Smooth anatomical transitions.
+- Wider shoulder mass.
+- Powerful neck.
+- Controlled taper.
+- Flattened belly cross-section.
+- Integrated limb roots.
+- Distinct tail anatomy.
+
+Use parallel-transport curve frames and variable cross-section lofting where appropriate.
+
+Avoid repeated identical rings and obvious cylindrical sections.
+
+The previous 92-stud body-length target and shoulder/tail dimensions are starting specifications.
+
+Resolve conflicting proportion requirements using actual reference measurements and gameplay scale.
+
+Do not blindly enforce incompatible dimensions.
+
+# 15. HORNS
+
+Create authentic antler-like horns.
+
+Requirements:
+
+- Strong roots seated in the skull.
+- Natural branching.
+- Gradual taper.
+- Three principal backward prongs where appropriate.
+- Subtle asymmetry.
+- Surface ridges.
+- Natural curvature.
+
+Avoid straight cones and disconnected branches.
+
+# 16. WHISKERS
+
+Create long flowing whiskers.
+
+Use:
+
+- Thick attachment roots.
+- Smooth taper.
+- Natural sag.
+- Elegant curves.
+- Distinct brow and lip attachments.
+
+For Longwei, create deformable whisker chains with secondary animation.
+
+For the statue, create a sculptural composition that remains readable from below.
+
+Whiskers must not appear as random floating wires.
+
+# 17. MANE AND DORSAL RIDGE
+
+Develop layered mane structures flowing naturally from the skull and neck.
+
+Use:
+
+- Large primary forms.
+- Medium secondary forms.
+- Smaller detail structures.
+- Directional flow.
+- Gradual changes in size.
+
+Create dorsal spines that follow the body's curvature.
+
+Do not cover the entire dragon in identical repeated spikes.
+
+The silhouette should have intentional rhythm.
+
+# 18. LIMBS AND CLAWS
+
+Reconstruct all four limbs.
+
+Each limb requires:
+
+- Shoulder or hip mass.
+- Upper limb.
+- Elbow or knee.
+- Forearm.
+- Wrist.
+- Palm or foot.
+- Articulated digits.
+- Curved claws.
+
+Use three forward claws and a dewclaw where appropriate to the original design.
+
+Create natural muscle transitions.
+
+Ensure claws seat into the digits.
+
+Do not use thin cylindrical legs with oversized disconnected claws.
+
+# 19. SCALES AND BELLY ARMOR
+
+Create professional directional scale patterns.
+
+Use a hybrid approach:
+
+- Geometry for major silhouette scales.
+- Sculpted high-resolution source detail where useful.
+- Baked normal maps.
+- Texture-based smaller scales.
+- Roughness variation.
+- Color variation.
+
+Create a distinct belly plate structure.
+
+Scales must follow the body's anatomical flow.
+
+Avoid excessive individual mesh objects.
+
+Avoid noisy patterns that destroy the silhouette.
+
+# 20. TOPOLOGY REQUIREMENTS
+
+Use appropriate game-ready topology.
+
+For deformable anatomical surfaces:
+
+- Continuous connected shells where required.
+- Quad-dominant edge flow.
+- Clean loops around joints.
+- Suitable facial deformation loops.
+- Controlled subdivision.
+- Consistent normals.
+- No unintended non-manifold edges.
+- No accidental holes.
+- No degenerate faces.
+
+Separate components are permitted where anatomically or technically appropriate:
+
+- Eyes.
+- Teeth.
+- Horns.
+- Claws.
+- Rigid armor.
+- Statue foundation.
+- Decorative accessories.
+
+Do not force all components into one welded mesh when doing so would damage deformation or material quality.
+
+Triangulate appropriately for export.
+
+# 21. GEOMETRY BUDGET
+
+Use the previous budgets as production targets:
+
+| Asset | Target triangles |
+|---|---:|
+| Dragon body | 18,000 |
+| Dragon skull | 6,000 |
+| Jaw | 2,000 |
+| Individual limb | 3,000 |
+| Eternal Guardian statue | Approximately 24,000 total |
+| Bramble Golem | 16,000 |
+| Player creature | 12,000 |
+| Food | 400–900 |
+| Tree | 1,500–4,000 |
+| Architecture module | 1,000–5,000 |
+
+Preserve the previous 20,000-triangle per-mesh project ceiling unless a verified importer requirement is stricter.
+
+The current statue has 25,614 triangles across eight meshes.
+
+Investigate whether its geometry can be simplified without sacrificing the head and silhouette.
+
+The previous four-mesh statue target is a batching goal, not a reason to combine incompatible components.
+
+Measure actual post-modifier triangle counts.
+
+Do not use aggressive automatic decimation on important facial anatomy or deformable joints without inspecting the result.
+
+# 22. UV MAPPING
+
+Complete the unfinished UV work.
+
+Use deliberate UV seams and controlled texel density.
+
+Requirements:
+
+- No unintended overlapping UV islands.
+- Appropriate island padding.
+- Consistent texture density.
+- Minimal stretching.
+- Efficient atlas utilization.
+- Appropriate seams around scales and facial structures.
+
+Use smart UV projection only where suitable.
+
+Use deliberate unwraps for important dragon anatomy.
+
+Render a UV checker test.
+
+Inspect the entire asset before texture baking.
+
+# 23. MATERIAL AND TEXTURE PRODUCTION
+
+Create complete game-ready material maps.
+
+Use:
+
+- Base color.
+- Normal.
+- Roughness.
+- Metalness where appropriate.
+
+Use texture sizes up to 2048 for hero asset groups.
+
+Use smaller textures for minor assets where sufficient.
+
+Create distinct material libraries for:
+
+- Dark jade.
+- Imperial gold.
+- Aged bronze.
+- Crimson lacquer.
+- Granite.
+- Bone.
+- Keratin.
+- Dragon scales.
+- Bark.
+- Roots.
+- Moss.
+- Crystal.
+- Natural wood.
+- Roof tiles.
+
+Use Principled BSDF for Blender material previews.
+
+Bake procedural materials into Roblox-compatible image textures.
+
+Do not assume procedural Blender shaders survive GLB import.
+
+Avoid wet plastic appearance.
+
+Avoid uniform roughness.
+
+Avoid excessive metallic values on nonmetallic surfaces.
+
+# 24. ETERNAL GUARDIAN V3 — COMPLETE RECONSTRUCTION
+
+Create the next statue revision.
+
+Name:
+
+THE ETERNAL GUARDIAN
+
+The dragon must be the dominant subject.
+
+The previous pillar was visually overpowering.
+
+Correct the composition.
+
+Create at least two statue composition studies:
+
+Composition A:
+
+A massive Eastern dragon coiling around a narrow carved imperial column.
+
+Composition B:
+
+A sweeping elevated dragon supported by a broad carved stone foundation, with its head extending prominently over the plaza.
+
+Compare both using the intended player camera.
+
+Select the stronger composition.
+
+The statue must feature:
+
+- Majestic head.
+- Elegant body curves.
+- Prominent silhouette.
+- Sculpted scales.
+- Detailed claws.
+- Imperial horns.
+- Flowing whiskers.
+- Jade inlays.
+- Weathered bronze.
+- Gold accents.
+- Carved stone.
+- Ancient decorative patterns.
+
+The foundation supports the dragon.
+
+It must not visually overpower it.
+
+Use the previous 80–120 stud monument scale as a starting range.
+
+Validate actual gameplay composition.
+
+# 25. STATUE COMPOSITION TEST
+
+Render the statue:
+
+- From ground level.
+- From the plaza entrance.
+- From the village approach.
+- From the palace.
+- From a normal third-person camera.
+- From a close-up hero camera.
+
+Inspect whether:
+
+- The dragon's face is visible.
+- The body is recognizable.
+- The pillar obstructs the silhouette.
+- The statue reads clearly against the environment.
+- Players can navigate around it.
+- Important shops remain visible.
+
+Adjust the monument until it becomes the island's strongest visual landmark.
+
+# 26. LONGWEI — THE CELESTIAL INFERNO
+
+Create a separate living dragon asset after the improved anatomy passes its visual gate.
+
+Longwei must not simply be the statue with different colors.
+
+Create a living creature with:
+
+- Flexible body.
+- Articulated jaw.
+- Expressive head.
+- Organic flight.
+- Moving limbs.
+- Dynamic whiskers.
+- Secondary mane movement.
+- Tail articulation.
+- Breathing.
+- Distinct scale materials.
+
+Palette:
+
+- Crimson.
+- Dark jade.
+- Imperial gold.
+- Charcoal.
+- Ember-orange accents.
+
+# 27. LONGWEI CUSTOM RIG
+
+Create a professional armature.
+
+Use consistent naming:
+
+- root
+- pelvis
+- spine_001 through spine_n
+- neck
+- head
+- jaw
+- horn_L
+- horn_R
+- whisker chains
+- leg_FL_upper
+- leg_FL_lower
+- leg_FL_foot
+- Equivalent FR, BL and BR chains
+- tail_001 through tail_n
+
+Use additional bones only where necessary.
+
+Create a real jaw hinge.
+
+Align spine bones with the body's anatomical flow.
+
+Use suitable automatic weights followed by explicit correction of problem areas.
+
+Verify:
+
+- Shoulder deformation.
+- Hip deformation.
+- Neck bends.
+- Tail bends.
+- Jaw movement.
+- Eye attachments.
+- Whisker movement.
+- Extreme flight poses.
+
+Do not animate the entire creature exclusively through object transforms.
+
+Separate server-authoritative world movement from local skeletal animation.
+
+# 28. LONGWEI ANIMATION LIBRARY
+
+Author at 30 FPS.
+
+| Clip | Frames | Loop |
+|---|---:|---|
+| spawn_emerge | 90 | No |
+| fly_loop | 48 | Yes |
+| bank_left | 24 | As appropriate |
+| bank_right | 24 | As appropriate |
+| ascend | 24 | As appropriate |
+| dive | 30 | No |
+| hover_idle | 60 | Yes |
+| roar | 60 | No |
+| fire_charge | 36 | No |
+| fire_loop | 30 | Yes |
+| fire_end | 24 | No |
+| tail_sweep | 45 | No |
+| claw_strike | 40 | No |
+| hit_react | 20 | No |
+| death | 80 | No |
+
+Also create:
+
+- Enrage.
+- Cataclysm ultimate.
+- Additional flight transitions as needed.
+
+Use natural serpentine movement.
+
+Secondary motion should lag primary movement appropriately.
+
+Validate loop continuity.
+
+Create animation contact sheets and motion previews.
+
+# 29. LONGWEI FIRE BREATH
+
+Create an exceptional fire-breath attack.
+
+Sequence:
+
+1. Target selection.
+2. Readable telegraph.
+3. Head anticipation.
+4. Jaw opening.
+5. Ember accumulation.
+6. Fire emission from the mouth.
+7. Controlled flame expansion.
+8. Server-authoritative damage.
+9. Attack recovery.
+10. Smoke and particle dissipation.
+
+Create a mouth attachment that follows the animated head and jaw.
+
+Synchronize effects with actual animation timing.
+
+The fire must not appear detached from the dragon.
+
+# 30. BRAMBLE GOLEM — FULL PROFESSIONAL REBUILD
+
+Apply the same quality standard to Bramble Golem.
+
+Create an original ancient forest titan with believable mass.
+
+Do not create a generic collection of cubes and rocks.
+
+Anatomical requirements:
+
+- Massive upper body.
+- Powerful shoulders.
+- Sculpted head.
+- Defined brow.
+- Deep eye sockets.
+- Stone facial plates.
+- Heavy forearms.
+- Articulated hands.
+- Thick fingers.
+- Powerful legs.
+- Stable feet.
+- Organic root connections.
+- Layered bark armor.
+- Integrated emerald core.
+- Moss and vegetation.
+
+Create a distinctive silhouette.
+
+The golem must look ancient, powerful and alive.
+
+# 31. GOLEM MATERIALS
+
+Use layered materials:
+
+- Weathered granite.
+- Dark ancient bark.
+- Living roots.
+- Moss.
+- Dirt.
+- Emerald crystal.
+
+Create natural transitions between stone and organic material.
+
+Use surface cracks and carved forms intentionally.
+
+The emerald core should appear embedded within the chest.
+
+Avoid simply placing a glowing sphere on the torso.
+
+# 32. GOLEM RIG
+
+Use a custom hybrid rig.
+
+Rigid stone components may use rigid bone attachments.
+
+Organic roots and flexible connections should deform naturally.
+
+Support:
+
+- Root movement.
+- Pelvis.
+- Spine.
+- Head.
+- Shoulders.
+- Arms.
+- Elbows.
+- Hands.
+- Fingers where beneficial.
+- Legs.
+- Knees.
+- Feet.
+- Core and root secondary movement.
+
+Verify the model in extreme combat poses.
+
+# 33. COMPLETE GOLEM ANIMATIONS
+
+Author the following clips:
+
+| Clip | Frames |
+|---|---:|
+| emerge | 90 |
+| idle_breath | 72 |
+| walk | 40 |
+| turn | 24 |
+| roar | 60 |
+| punch_l | 36 |
+| punch_r | 36 |
+| punch_heavy | 48 |
+| ground_slam | 60 |
+| root_eruption | 55 |
+| rock_throw | 50 |
+| hit_react | 20 |
+| stagger | 35 |
+| enrage | 70 |
+| defeat | 90 |
+
+Add head tracking and core/root secondary animation.
+
+All attacks require:
+
+- Anticipation.
+- Telegraph.
+- Contact.
+- Impact.
+- Follow-through.
+- Recovery.
+
+The golem must convey weight.
+
+Ground impacts should synchronize with actual hand or foot contact.
+
+No rigid-model movement masquerading as full-body animation.
+
+# 34. GOLEM COMBAT INTEGRATION
+
+Implement and verify:
+
+- Target selection.
+- Movement.
+- Pathing.
+- Attack range.
+- Attack cooldowns.
+- Telegraphs.
+- Ground slam.
+- Root eruption.
+- Rock throw.
+- Damage reactions.
+- Enrage.
+- Defeat.
+- Contribution rewards.
+- Encounter cleanup.
+
+Use server-authoritative damage.
+
+Client effects must not control reward eligibility or damage outcomes.
+
+Prevent permanent stuck states.
+
+# 35. REBUILD ALL PLAYER CREATURE MODELS
+
+Apply the same reference-driven production pipeline to every player creature.
+
+The starter creature must be appealing and expressive.
+
+Requirements:
+
+- Connected anatomical forms.
+- Recognizable face.
+- Expressive eyes.
+- Mouth movement.
+- Natural limbs.
+- Distinct silhouette.
+- Idle animation.
+- Walking.
+- Running.
+- Feeding.
+- Chewing.
+- Happy reaction.
+- Damage reaction.
+- Evolution.
+- Combat.
+
+Do not use primitive spheres as finished creatures.
+
+# 36. MUTATION FORMS
+
+Preserve the six elemental families:
+
+- Nature.
+- Fire.
+- Electricity.
+- Ice.
+- Mechanical.
+- Cosmic.
+
+Develop toward more than 20 original forms.
+
+Each form must have distinct:
+
+- Anatomy.
+- Silhouette.
+- Surface materials.
+- Abilities.
+- Movement.
+- Attack effects.
+- Feeding affinities.
+
+Create hybrid mutations using the previously established combinations.
+
+Do not treat recolors as complete evolutions.
+
+# 37. FOOD MODELS
+
+Rebuild every food item to the appropriate quality standard.
+
+Create:
+
+- Apples.
+- Strawberries.
+- Bananas.
+- Carrots.
+- Berries.
+- Mushrooms.
+- Watermelons.
+- Pumpkins.
+- Golden apples.
+- Crystal berries.
+- Inferno peppers.
+- Thunder fruits.
+- Frost crystals.
+- Ancient seeds.
+- Mechanical cores.
+- Cosmic fruits.
+- Legendary dragon fruits.
+
+Food must remain immediately recognizable at gameplay distance.
+
+Use efficient meshes, shared texture atlases and appropriate rarity effects.
+
+# 38. SIMPLE FEEDING GAMEPLAY
+
+Do not lose sight of the game's central purpose.
+
+The gameplay must remain:
+
+COLLECT → FEED → GROW → EVOLVE → FIGHT → EARN REWARDS.
+
+Players should easily find:
+
+- Food.
+- Their creature.
+- Mutation options.
+- Shops.
+- Bosses.
+- Pets.
+- Guardians.
+- Quests.
+- Teleport destinations.
+
+The world may be visually complex.
+
+The gameplay must remain simple.
+
+# 39. FEEDING ANIMATION
+
+Implement satisfying feeding:
+
+- Creature notices food.
+- Creature tracks food.
+- Food moves toward the mouth.
+- Mouth opens.
+- Creature bites.
+- Chewing plays.
+- Food disappears.
+- Creature reacts.
+- Growth updates.
+- Experience updates.
+- Sound and particles play.
+
+Do not allow long animations to make repeated feeding frustrating.
+
+Keep the interaction responsive.
+
+# 40. EVOLUTION CINEMATICS
+
+Create professional evolution sequences.
+
+Include:
+
+- Energy buildup.
+- Creature reaction.
+- Elemental anticipation.
+- Silhouette transformation.
+- New form reveal.
+- Impact effects.
+- Mutation name.
+- New ability information.
+- Return to gameplay.
+
+Provide reduced-motion and skip options.
+
+# 41. DRAGONHAVEN RECONSTRUCTION
+
+Build the central village around the Eternal Guardian.
+
+The island must resemble a cohesive Chinese-inspired fantasy settlement.
+
+Create:
+
+- Terraced terrain.
+- Mountain cliffs.
+- Waterfalls.
+- Streams.
+- Bridges.
+- Winding paths.
+- Elevated palace.
+- Temple.
+- Central plaza.
+- Market.
+- Gardens.
+- Shops.
+- Mutation laboratory.
+- Pet sanctuary.
+- Guardian shrine.
+
+Preserve one connected island.
+
+Archive the old secondary island before removing it.
+
+Migrate existing gameplay references.
+
+Do not break functioning travel or quest systems.
+
+# 42. ARCHITECTURE ASSET QUALITY
+
+Develop at least five distinct building silhouettes.
+
+Create modular assets for:
+
+- Curved tiled roofs.
+- Layered eaves.
+- Roof ridges.
+- Wooden beams.
+- Carved pillars.
+- Stone foundations.
+- Windows.
+- Doors.
+- Balconies.
+- Railings.
+- Stairs.
+- Lanterns.
+- Market stalls.
+- Temple gates.
+
+Use:
+
+- Jade.
+- Imperial gold.
+- Crimson.
+- Royal blue.
+- Natural wood.
+- Warm stone.
+
+Avoid identical repeated houses.
+
+Avoid featureless boxes with decorative roofs.
+
+# 43. CELESTIAL PALACE
+
+Build a magnificent palace above Dragonhaven.
+
+Include:
+
+- Multiple roof tiers.
+- Grand staircase.
+- Imperial entrance.
+- Courtyards.
+- Decorative towers.
+- Dragon carvings.
+- Guardian chambers.
+- Water gardens.
+- Temple areas.
+- Scenic viewpoints.
+
+Connect the palace to meaningful gameplay.
+
+It must be visible as a major island landmark.
+
+# 44. VEGETATION
+
+Create detailed original vegetation:
+
+- Cherry blossom trees.
+- Bamboo.
+- Mountain pine.
+- Willow.
+- Ancient trees.
+- Fruit trees.
+- Maple trees.
+- Ferns.
+- Moss.
+- Flowers.
+- Mushrooms.
+- Lotus plants.
+- Vines.
+
+Use controlled variation in size, shape and color.
+
+Avoid repeating the exact same tree across the island.
+
+Add subtle movement where performance permits.
+
+# 45. LIVING ENVIRONMENT
+
+Introduce:
+
+- Villagers waving.
+- Merchants.
+- Blacksmiths.
+- Gardeners.
+- Temple caretakers.
+- Guards.
+- Birds.
+- Butterflies.
+- Fish.
+- Small ambient creatures.
+
+Use distance-based activation.
+
+Do not create unnecessary continuous processing for distant NPCs.
+
+# 46. WORLD BOSS EVERY 15 MINUTES
+
+The production boss cadence is exactly 900 seconds.
+
+Implement a server-authoritative event scheduler.
+
+Support:
+
+- Countdown.
+- Announcement.
+- Boss location.
+- Recommended power.
+- Join button.
+- Arrival cinematic.
+- Spawn.
+- Combat.
+- Phase transitions.
+- Defeat or expiration.
+- Contribution rewards.
+- Cleanup.
+- Next event.
+
+Longwei is the intended first legendary boss when verified.
+
+Bramble Golem must also become a complete encounter.
+
+Only rotate completed and tested bosses.
+
+Prevent overlapping events.
+
+Support late joins and player respawns.
+
+Use an accelerated Studio-only testing interval.
+
+Never accidentally ship the accelerated interval.
+
+# 47. ADDITIONAL BOSSES
+
+Develop toward:
+
+- Varkhul, Mountain Titan.
+- Nyxara, Frost Empress.
+- Raijin, Storm Sovereign.
+- Thalor, Ancient Wild Guardian.
+- Mechavex, Iron Leviathan.
+- Astravorn, Cosmic Devourer.
+
+Every boss requires original anatomy, appropriate materials, a complete animation library, distinct attacks and tested encounter behavior.
+
+Do not mark a boss complete because a configuration entry exists.
+
+# 48. PROFESSIONAL UI
+
+Use the integrated free roblox-ui pipeline.
+
+Do not depend on paid ForgeGUI credits.
+
+Art direction:
+
+- Dark lacquer panels.
+- Imperial gold borders.
+- Jade gems.
+- Circular icons.
+- Elegant supported typography.
+- Compact spacing.
+- Original vector-inspired iconography.
+- Readable text.
+
+Create functional interfaces for:
+
+- Feeding.
+- Growth.
+- Experience.
+- Mutations.
+- Collection.
+- Inventory.
+- Pets.
+- Guardians.
+- Quests.
+- Shop.
+- Power-ups.
+- Boss countdown.
+- Boss health.
+- Map.
+- Settings.
+- Welcome popup.
+
+Every button must function.
+
+Verify desktop, mobile and controller navigation.
+
+# 49. MONETIZATION
+
+Preserve affordable optional power-ups.
+
+Proposed developer products:
+
+- Growth Spark — 20 Robux.
+- Feeding Rush — 20 Robux.
+- Golden Harvest — 30 Robux.
+- Mutation Surge — 30 Robux.
+- Super Feast — 30 Robux.
+- Dragon Power — 50 Robux.
+- Evolution Rush — 50 Robux.
+- Legendary Boost — 99 Robux.
+
+Preserve the previously proposed benefits and configurable durations.
+
+Use actual MarketplaceService product information when configured.
+
+Implement secure receipt processing and durable deduplication.
+
+Do not create live paid products or activate purchases without approval.
+
+Do not use paid random rewards.
+
+Essential progression and boss participation must remain accessible to free players.
+
+# 50. LIGHTING AND ATMOSPHERE
+
+Develop professional cinematic lighting.
+
+Use:
+
+- Warm sunlight.
+- Cool shadows.
+- Atmospheric depth.
+- Natural ambient lighting.
+- Controlled bloom.
+- Appropriate color correction.
+- Lantern lighting.
+- Water effects.
+- Material variation.
+
+Use the existing plaza lighting reference.
+
+Keep bloom restrained.
+
+Avoid excessive fog, washed-out textures and neon overload.
+
+Compare lighting configurations inside actual gameplay.
+
+# 51. SOUND AND VFX
+
+Use the integrated VFX and sound skills.
+
+Create or acquire appropriately licensed assets for:
+
+- Feeding.
+- Chewing.
+- Creature reactions.
+- Evolution.
+- Dragon roars.
+- Fire breath.
+- Dragon flight.
+- Golem footsteps.
+- Ground impacts.
+- Root eruption.
+- Elemental attacks.
+- Guardian summons.
+- Boss announcements.
+- Reward celebrations.
+- Village ambience.
+- Waterfalls.
+
+Synchronize effects with animations.
+
+Verify actual sound playback.
+
+Ensure all effects clean themselves up.
+
+# 52. EXPORT PIPELINE
+
+Maintain reproducible Blender source files.
+
+Save:
+
+- Generation scripts.
+- Editable Blender files.
+- Texture maps.
+- Rig specifications.
+- Animation clips.
+- Exported meshes.
+- Import configurations.
+- Render sheets.
+
+Use GLB or another verified Roblox-supported format as appropriate.
+
+Validate:
+
+- Scale.
+- Axis conversion.
+- Applied transforms.
+- Mesh integrity.
+- Texture references.
+- Bone hierarchy.
+- Animation compatibility.
+
+Use the previous one-Blender-unit-to-one-Roblox-stud convention as the intended scale.
+
+Verify it using an actual calibration object.
+
+Do not assume exporter settings alone guarantee correct scale.
+
+# 53. ROBLOX IMPORT VERIFICATION
+
+After connecting the correct place:
+
+- Import into an isolated staging folder.
+- Verify scale.
+- Verify orientation.
+- Verify textures.
+- Verify materials.
+- Verify rig hierarchy.
+- Verify animation playback.
+- Verify collision.
+- Verify permissions.
+- Verify gameplay appearance.
+
+Use supported Roblox import and animation workflows.
+
+If the selected file format does not preserve animation correctly, use a verified compatible alternative.
+
+Do not claim successful integration merely because Blender can reimport its own GLB.
+
+# 54. PROFESSIONAL VISUAL QUALITY GATE
+
+Every hero asset requires seven review renders:
+
+- Front.
+- Side.
+- Rear.
+- Three-quarter.
+- Face close-up.
+- Full body.
+- Intended gameplay distance.
+
+Inspect them against actual reference images.
+
+Evaluate:
+
+| Category | Target |
+|---|---:|
+| Silhouette | 8.5/10 |
+| Anatomy | 8.5/10 |
+| Facial quality | 8.5/10 |
+| Material quality | 8.5/10 |
+| Surface detail | 8/10 |
+| Composition | 8.5/10 |
+| Rig integrity | 9/10 |
+| Animation quality | 8.5/10 |
+| Gameplay readability | 9/10 |
+
+These are subjective production targets, not fabricated objective measurements.
+
+Provide evidence and specific observations for every score.
+
+A serious defect overrides the numerical score.
+
+If the model remains cartoon-like when the intended design is majestic, the visual gate fails.
+
+If the pillar dominates the dragon, the composition gate fails.
+
+If UVs or textures are incomplete, the material gate fails.
+
+If animations cannot be tested, the integration gate remains unverified.
+
+# 55. ITERATIVE VISUAL CORRECTION
+
+Do not stop after one generation pass.
+
+Use:
+
+RENDER → INSPECT → IDENTIFY DEFECTS → CORRECT → RENDER AGAIN.
+
+Compare v2 and v3 using matching camera angles.
+
+Create side-by-side render sheets.
+
+Show measurable improvements where possible.
+
+If repeated iterations produce the same artistic defect, change the modelling technique.
+
+Consider:
+
+- Better anatomical blockouts.
+- Reference-guided sculpting.
+- Controlled mesh deformation.
+- Alternative topology construction.
+- High-to-low texture baking.
+- More deliberate facial construction.
+- Different composition.
+
+Do not keep adding decorative detail to a weak foundation.
+
+# 56. PERFORMANCE REQUIREMENTS
+
+Develop for the owner's hardware:
+
+- Intel Core i5-12450H.
+- RTX 3050 Laptop GPU.
+- 4 GB VRAM.
+- 16 GB RAM.
+
+Avoid unnecessary large AI model downloads.
+
+Prefer reproducible Blender scripts and efficient asset production.
+
+Use:
+
+- Appropriate mesh budgets.
+- Texture atlases.
+- Simplified collisions.
+- Streaming.
+- Distance-based updates.
+- Effect pooling.
+- Controlled particle counts.
+- Efficient animation.
+- Cleanup.
+
+Target 60 FPS on capable desktops and 30 FPS on suitable lower-end mobile hardware.
+
+Report actual measured performance.
+
+Do not claim performance targets have been achieved without testing.
+
+# 57. GAMEPLAY AND SECURITY
+
+Preserve and improve:
+
+- Server-authoritative feeding.
+- Growth.
+- Mutation progression.
+- Combat.
+- Boss rewards.
+- Inventory.
+- Currency.
+- Persistence.
+- Remote validation.
+- Purchase receipt processing.
+
+Test invalid requests, duplicated events, unexpected disconnects and malformed data.
+
+Do not trust client-provided damage or currency values.
+
+# 58. REGRESSION TESTING
+
+Rerun applicable existing suites.
+
+Verify current test definitions rather than blindly relying on old counts.
+
+Test:
+
+- Feeding.
+- Growth.
+- Evolution.
+- Combat.
+- Navigation.
+- Boss scheduling.
+- Boss phases.
+- Rewards.
+- Respawn.
+- Multiplayer.
+- Persistence.
+- UI.
+- Mobile controls.
+- Performance.
+
+Maintain explicit statuses:
+
+PASS
+
+FAIL
+
+BLOCKED
+
+NOT TESTED
+
+Never fabricate evidence.
+
+# 59. COLLABORATION
+
+Maintain the shared project for both developers.
+
+Update:
+
+- AGENTS.md
+- CONTINUE_HERE.md
+- HANDOFF.md
+- CURRENT_STATE.md
+- TASKS.md
+- BUG_TRACKER.md
+- TEST_REPORT.md
+- PERFORMANCE.md
+- ASSET_REGISTRY.md
+- Knowledge vault
+
+Commit source assets, scripts, exports and evidence together.
+
+Inspect the configured Git remote.
+
+The intended collaboration repository is:
+
+`https://github.com/neilb3456-beep/roblox`
+
+Verify authorization and repository visibility before pushing.
+
+Use separate developer accounts with appropriate collaborator permissions.
+
+Do not share passwords, session tokens or authentication cookies.
+
+Do not commit credentials.
+
+# 60. IMMEDIATE EXECUTION ORDER
+
+Begin immediately.
+
+First:
+
+- Preserve all existing work.
+- Recover the missing reference plates.
+- Confirm the correct Roblox Studio place.
+- Restore Blender MCP if practical.
+- Confirm background Blender execution.
+
+Second:
+
+- Produce the three dragon skull studies.
+- Compare their silhouettes.
+- Select and refine the strongest design.
+- Reconstruct the body anatomy.
+- Improve horns, whiskers, mane, limbs and scales.
+
+Third:
+
+- Produce Eternal Guardian v3.
+- Correct the oversized pillar.
+- Complete UV mapping.
+- Complete textures.
+- Produce seven review renders.
+- Compare against v2.
+- Fix remaining defects.
+
+Fourth:
+
+- Export and validate the statue.
+- Import into the correct Roblox place when available.
+- Inspect the actual plaza composition.
+
+Fifth:
+
+- Produce Longwei's living dragon model.
+- Create the custom rig.
+- Create the full animation library.
+- Implement flight and fire breath.
+- Integrate the legendary boss encounter.
+
+Sixth:
+
+- Rebuild Bramble Golem.
+- Complete its articulated rig.
+- Complete its full animation library.
+- Integrate attacks, sound, VFX and rewards.
+
+Seventh:
+
+- Improve all player creatures.
+- Improve mutation forms.
+- Improve food.
+- Improve feeding and evolution animations.
+
+Eighth:
+
+- Reconstruct Dragonhaven.
+- Build the Celestial Palace.
+- Improve terrain, vegetation and architecture.
+
+Ninth:
+
+- Complete the 15-minute boss scheduler.
+- Complete the professional UI.
+- Complete the power-up architecture.
+- Improve sound, lighting and effects.
+
+Tenth:
+
+- Complete integrated testing.
+- Correct defects.
+- Measure performance.
+- Save and commit.
+- Continue the remaining production roadmap.
+
+Independent gameplay-critical fixes may take priority when necessary.
+
+# 61. DEVELOPMENT AUTONOMY
+
+Make reversible artistic and engineering decisions independently.
+
+Do not ask the user to approve every modelling adjustment.
+
+Use the established references.
+
+Do not spend the session writing plans instead of implementing.
+
+Do not repeatedly retry an unavailable tool.
+
+Do not reinstall already functioning dependencies.
+
+Do not spend money.
+
+Do not consume paid ForgeGUI credits without approval.
+
+Do not publish publicly.
+
+Do not activate real purchases.
+
+Do not overwrite unrelated Roblox experiences.
+
+When blocked, continue another productive task.
+
+# 62. REQUIRED CHECKPOINT DELIVERABLES
+
+The next meaningful production checkpoint should contain:
+
+- Three dragon head studies.
+- Selected refined skull.
+- Improved Eternal Guardian v3 Blender source.
+- Deterministic production scripts.
+- Completed UV layout.
+- Material and texture maps.
+- Improved monument composition.
+- Seven review renders.
+- Side-by-side v2/v3 comparison.
+- Measured geometry statistics.
+- Export validation.
+- Updated visual gate report.
+- Roblox integration result, if available.
+- Git commit.
+- Exact next production action.
+
+Do not present a planning document as a substitute for these deliverables.
+
+# FINAL COMMAND
+
+The previous dragon model failed its visual quality gate.
+
+Correct the actual reasons for failure.
+
+Do not settle for another slightly improved cartoon dragon.
+
+Recover the references.
+
+Reconstruct the anatomy.
+
+Improve the skull.
+
+Create convincing eyes and jaw structure.
+
+Improve the body, limbs, claws, horns, whiskers and scales.
+
+Make the dragon dominate the monument.
+
+Finish the UVs and textures.
+
+Use the integrated professional skills.
+
+Create a magnificent Eternal Guardian.
+
+Create an animated, flying, fire-breathing Longwei.
+
+Create a fully articulated and animated Bramble Golem.
+
+Apply the same professional standard to every creature, food item, building, tree, guardian, pet and boss.
+
+Preserve simple feeding gameplay.
+
+Build Dragonhaven.
+
+Implement the 15-minute boss encounters.
+
+Test everything that can actually be tested.
+
+Fix defects rather than hiding them.
+
+Save reproducible assets.
+
+Continue until the current session reaches a meaningful verified production checkpoint.
+
+**STOP PREPARING. START PRODUCING.**

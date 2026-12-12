@@ -1,0 +1,17 @@
+{
+  "results": [
+    {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"Passed\":[\"Arrival and return portals land on solid meadow\",\"All six seed pickups sit above reachable ground\",\"Central walking route has no solid head-height blockage\",\"Monster growth leaves free space at meadow spawn\"],\"Failed\":[]}"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

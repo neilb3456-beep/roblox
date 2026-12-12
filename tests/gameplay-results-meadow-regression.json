@@ -1,0 +1,17 @@
+{
+  "results": [
+    {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"Passed\":[\"Native input reached authoritative server\",\"World regeneration preserves identity pivot\",\"Out-of-range request grants nothing\",\"Large food remains level gated\",\"Atomic claim rejects duplicate and rapid consumption\",\"Malformed and forged remote requests grant nothing\",\"All six mutations discovered by consuming foods\",\"Upgrade charges once and enforces cap\",\"Progression boundaries work through levels 15 and 100\",\"Six mutation abilities activate and cooldown is authoritative\",\"Boss combo defeat pays once per contributor\",\"Development adapter saves a detached snapshot\",\"Failed-load profile cannot overwrite saved progress\",\"Food respawns after server timer\"],\"Level\":8,\"Failed\":[],\"Metrics\":{\"BossWins\":1,\"Rejected\":4,\"Feeds\":25,\"Mutations\":6}}"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

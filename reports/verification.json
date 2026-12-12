@@ -1,0 +1,35 @@
+{
+  "checks": [
+    {
+      "name": "Project mapping",
+      "status": "PASS",
+      "detail": "9 mapped scripts exist; JSON parses"
+    },
+    {
+      "name": "Saved place source",
+      "status": "PASS",
+      "detail": "all 9 mapped sources match FEED_IT.rbxlx"
+    },
+    {
+      "name": "Rojo project build",
+      "status": "BLOCKED",
+      "detail": "Rojo CLI not installed; saved Studio place is checked above"
+    },
+    {
+      "name": "Selene lint",
+      "status": "BLOCKED",
+      "detail": "Selene not installed"
+    },
+    {
+      "name": "StyLua format",
+      "status": "BLOCKED",
+      "detail": "StyLua not installed"
+    },
+    {
+      "name": "Studio gameplay tests",
+      "status": "BLOCKED",
+      "detail": "10 readable recorded result(s); run current Play-mode suites separately"
+    }
+  ],
+  "failed": 0
+}

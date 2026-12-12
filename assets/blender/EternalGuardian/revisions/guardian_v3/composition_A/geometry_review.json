@@ -1,0 +1,47 @@
+{
+  "mesh_count": 8,
+  "triangles_total": 30626,
+  "max_mesh_triangles": 16592,
+  "submeshes": [
+    {
+      "name": "The Eternal Guardian - Aged ivory fangs",
+      "triangles": 2392,
+      "uv_layers": 1
+    },
+    {
+      "name": "The Eternal Guardian - Emerald eye glass",
+      "triangles": 448,
+      "uv_layers": 1
+    },
+    {
+      "name": "The Eternal Guardian - Gilded carved trim",
+      "triangles": 4488,
+      "uv_layers": 1
+    },
+    {
+      "name": "The Eternal Guardian - Jade crest highlights",
+      "triangles": 1602,
+      "uv_layers": 0
+    },
+    {
+      "name": "The Eternal Guardian - Mouth and nostril shadow",
+      "triangles": 1136,
+      "uv_layers": 1
+    },
+    {
+      "name": "The Eternal Guardian - Polished deep jade",
+      "triangles": 16592,
+      "uv_layers": 1
+    },
+    {
+      "name": "The Eternal Guardian - Warm basalt plinth",
+      "triangles": 784,
+      "uv_layers": 1
+    },
+    {
+      "name": "The Eternal Guardian - Weathered ceremonial bronze",
+      "triangles": 3184,
+      "uv_layers": 1
+    }
+  ]
+}

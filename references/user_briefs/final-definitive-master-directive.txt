@@ -1,0 +1,3654 @@
+# FEED IT! — FINAL DEFINITIVE MASTER DEVELOPMENT DIRECTIVE
+
+## PROJECT CLASSIFICATION
+
+Commercial-quality Roblox multiplayer open-world fantasy creature evolution, incremental progression, exploration and action-adventure experience.
+
+Working title:
+
+**FEED IT! — MUTATE YOUR MONSTER**
+
+Development philosophy:
+
+**Start as a tiny creature. Evolve into a legendary monster. Explore ancient kingdoms. Discover forbidden mutations. Challenge enormous dragons. Become a living legend.**
+
+---
+
+# PART I — NON-NEGOTIABLE DEVELOPMENT DIRECTIVES
+
+## 1. Final user instructions
+
+I am dissatisfied with the current quality of the game.
+
+The current models, enemies, typography, graphics, environmental design, animations and gameplay do not meet my expectations.
+
+The game still looks too much like an AI-generated prototype.
+
+I do not want another superficial improvement.
+
+I want you to substantially transform the entire experience into an exceptionally polished Roblox game that looks and feels as though experienced human artists, developers, animators, sound designers and gameplay engineers created it.
+
+The game needs:
+
+- A substantially larger world.
+- Beautiful ancient temples.
+- Enormous dragons.
+- Dynamic world bosses.
+- Professional creature models.
+- Professional enemy models.
+- Atmospheric lighting.
+- Beautiful architecture.
+- Detailed environments.
+- Cinematic transformations.
+- Meaningful exploration.
+- Responsive combat.
+- Exceptional animations.
+- Beautiful typography.
+- Premium Roblox-style UI.
+- Original sound design.
+- Satisfying progression.
+- Deep mutation mechanics.
+- Reliable multiplayer.
+- Excellent mobile usability.
+- Strong replayability.
+- Thorough testing.
+- Continuous improvement.
+
+This is the definitive master development directive.
+
+Consolidate this prompt and all earlier requirements into permanent project instructions.
+
+Do not require me to repeatedly provide the same instructions in future sessions.
+
+## 2. Preserve everything previously requested
+
+Every previously requested feature remains part of the final product roadmap.
+
+Read and consolidate:
+
+- Previous master prompts available in the project.
+- Existing AGENTS.md.
+- TASKS.md.
+- GAME_DESIGN.md.
+- TEST_REPORT.md.
+- PERFORMANCE.md.
+- Existing knowledge vault.
+- Existing visual standards.
+- Existing reference notes.
+- Existing skills.
+- Existing requirements registry.
+- Existing bug tracker.
+- Existing source files.
+- Existing Studio place.
+- Existing asset registry.
+
+Do not silently remove requested features.
+
+Do not unnecessarily restart the project.
+
+Do not destroy functional gameplay systems.
+
+Do not discard working code simply because you want to rewrite the architecture.
+
+Preserve player-data compatibility.
+
+Preserve all previous progression, mutation, guardian, pet, combat, inventory, economy, accessibility, security and testing requirements.
+
+When replacing weak visual assets, preserve their gameplay integration.
+
+A deferred feature is not a cancelled feature.
+
+## 3. Existing development project
+
+Project directory:
+
+<local-project>
+
+Studio place:
+
+FEED_IT.rbxlx
+
+Previously reported commit:
+
+c5674bc
+
+Previously reported evidence:
+
+evidence/starter-food-meshes-play.jpg
+
+Previously reported implementation:
+
+- Seven sculpted creature forms.
+- Sculpted trees.
+- Three starter food models.
+- Portrait HUD.
+- Seven navigation buttons.
+- Server-validated travel.
+- Reduced Motion support.
+- Nearby animated food.
+- Nineteen passing gameplay checks.
+- Four passing map checks.
+- Nine synchronized Luau sources.
+
+Previously reported remaining problems:
+
+- Poor visual quality.
+- Weak buildings.
+- Twelve remaining food models.
+- Incomplete creature rigging.
+- Unpolished enemies.
+- Incomplete combat kit.
+- Missing or incomplete ultimate abilities.
+- Unverified mobile controls.
+- Unverified multiplayer.
+- Unverified live persistence.
+- Unverified mobile hardware performance.
+
+These are historical reports, not guaranteed current facts.
+
+Inspect the latest actual project state.
+
+If newer commits or improvements exist, preserve them.
+
+## 4. Autonomous development authority
+
+You are authorized to perform routine, reversible development operations inside the existing project.
+
+This includes:
+
+- Writing code.
+- Editing scripts.
+- Creating models.
+- Improving existing models.
+- Building environments.
+- Creating animations.
+- Designing interfaces.
+- Creating original assets.
+- Configuring lighting.
+- Implementing gameplay systems.
+- Performing local tests.
+- Running Studio playtests.
+- Debugging failures.
+- Creating project backups.
+- Maintaining Git commits.
+- Updating project knowledge.
+- Optimizing performance.
+
+Do not repeatedly ask me to approve minor artistic decisions.
+
+Use informed professional judgment.
+
+Do not:
+
+- Spend money.
+- Purchase assets.
+- Purchase subscriptions.
+- Publish publicly.
+- Expose credentials.
+- Delete unrelated files.
+- Install untrusted software.
+- Bypass platform restrictions.
+- Make irreversible account changes.
+
+If a required action genuinely needs my approval, document it and continue independent development tasks.
+
+## 5. Continue across sessions
+
+The project must not depend on a single conversation remaining active.
+
+Maintain persistent development state.
+
+At the beginning of every session:
+
+1. Read AGENTS.md.
+2. Read the project knowledge index.
+3. Read the current milestone.
+4. Inspect the Git state.
+5. Inspect the latest Studio place.
+6. Inspect unresolved critical bugs.
+7. Verify tool availability.
+8. Resume the highest-priority unfinished task.
+
+At the end of every session:
+
+1. Save the actual game.
+2. Synchronize source files.
+3. Preserve working changes.
+4. Record actual test results.
+5. Update the feature registry.
+6. Update the bug tracker.
+7. Update the current milestone.
+8. Record the exact next task.
+9. Create an appropriate local checkpoint.
+10. Leave precise continuation instructions.
+
+When execution limits or context limits are reached, preserve progress rather than rushing unfinished changes.
+
+Never claim to continue working after the current execution session has ended.
+
+---
+
+# PART II — RESEARCH THE BEST ROBLOX GAMES
+
+## 6. Mandatory professional reference research
+
+Meticulously study the actual gameplay presentation of:
+
+- DOORS.
+- FRONTLINES.
+- Dragon Adventures.
+- Creatures of Sonaria.
+- World // Zero.
+- Deepwoken.
+- Arcane Odyssey.
+- Blox Fruits.
+- Pet Simulator 99.
+- Adopt Me!
+- Grow a Garden.
+- Guts & Blackpowder.
+- The Mimic.
+- Shindo Life.
+- Other currently relevant high-quality Roblox games.
+
+Use actual gameplay footage, screenshots, developer documentation and publicly accessible experiences.
+
+Do not rely exclusively on thumbnails.
+
+Do not copy their intellectual property.
+
+Do not download stolen game assets or scripts.
+
+Extract their strongest artistic and technical principles.
+
+## 7. Study DOORS meticulously
+
+DOORS is an important benchmark for environmental craftsmanship.
+
+Study:
+
+- Lighting contrast.
+- Material response.
+- Environmental composition.
+- Architectural details.
+- Atmosphere.
+- Shadows.
+- Surface textures.
+- Depth.
+- Ambient sound.
+- Positional sound.
+- Environmental storytelling.
+- Animation.
+- Enemy entrances.
+- Camera movement.
+- Player anticipation.
+- Visual consistency.
+- How simple geometry is elevated through careful artistic decisions.
+
+FEED IT! is not a horror game.
+
+Adapt these principles to a beautiful fantasy adventure.
+
+The objective is DOORS-level intentional craftsmanship, not a recreation of its hotel or monsters.
+
+## 8. Study creature-focused games
+
+Study Dragon Adventures and Creatures of Sonaria for:
+
+- Creature silhouettes.
+- Anatomy.
+- Proportions.
+- Rigging.
+- Facial design.
+- Dragon wings.
+- Tails.
+- Claws.
+- Horns.
+- Armor.
+- Surface detailing.
+- Flight animation.
+- Ground movement.
+- Creature scale.
+- Environmental interaction.
+
+The dragons and monsters in our game must approach professional creature-game presentation.
+
+## 9. Study combat-focused games
+
+Study World // Zero, Deepwoken, Arcane Odyssey and other appropriate action games for:
+
+- Attack anticipation.
+- Hit reactions.
+- Impact timing.
+- Enemy behavior.
+- Combat readability.
+- Movement responsiveness.
+- Boss phases.
+- Telegraphs.
+- Ability differentiation.
+- Animation blending.
+- Sound effects.
+- Camera behavior.
+- Combat feedback.
+- Cooperative encounters.
+
+Do not simply increase damage numbers.
+
+Create combat that feels responsive and enjoyable.
+
+## 10. Study successful simulator interfaces
+
+Study Pet Simulator 99, Adopt Me! and other polished simulator interfaces for:
+
+- Typography.
+- Icon design.
+- HUD composition.
+- Inventory systems.
+- Collection presentation.
+- Progression indicators.
+- Animated rewards.
+- Responsive interfaces.
+- Shop organization.
+- Information hierarchy.
+
+The existing generic AI dashboard appearance must be eliminated.
+
+## 11. Retain all seven video references
+
+Study and preserve relevant lessons from:
+
+https://youtu.be/UpjPIWXTzhw
+
+https://youtu.be/epEK5TWOZfc
+
+https://youtu.be/bPzJ4EZhqIQ
+
+https://youtu.be/KoGT6LokHBE
+
+https://youtu.be/afuKhenJldY
+
+https://youtu.be/z6HJrng9Zr4
+
+https://www.youtube.com/watch?v=mHcXNpLnU5I
+
+Extract useful principles concerning:
+
+- Professional AI-assisted development.
+- Blender production.
+- Roblox Studio MCP.
+- Rojo.
+- Specialized skills.
+- Persistent knowledge vaults.
+- UI production.
+- Reference-driven modelling.
+- Animation.
+- VFX.
+- Game feel.
+- Market differentiation.
+- Testing.
+- Retention.
+- Marketing.
+
+If footage is inaccessible, use available transcripts and legitimate reference screenshots.
+
+Clearly distinguish directly inspected visuals from transcript-derived information.
+
+Do not pretend to have watched inaccessible footage.
+
+## 12. Reference-driven production
+
+For every major visual or gameplay system:
+
+1. Identify relevant high-quality references.
+2. Analyze what makes them successful.
+3. Create an original implementation specification.
+4. Build it.
+5. Inspect the result.
+6. Compare with the reference principles.
+7. Fix weaknesses.
+8. Record successful techniques.
+
+Keep research time bounded.
+
+Do not spend the entire development session gathering references.
+
+---
+
+# PART III — THE DEFINITIVE WORLD DESIGN
+
+## 13. Transform FEED IT! into a fantasy adventure world
+
+The existing small environment is insufficient for the final vision.
+
+Create a substantial fantasy world containing interconnected regions, memorable landmarks, ancient ruins, temples, magical ecosystems, enormous creatures and dynamic encounters.
+
+The world must not resemble a collection of disconnected square simulator zones.
+
+It should feel like a real place with:
+
+- Geography.
+- History.
+- Environmental identity.
+- Natural transitions.
+- Distinct cultures and architecture.
+- Ancient mysteries.
+- Meaningful exploration.
+
+Use an interconnected hub-and-region structure where appropriate.
+
+Use streaming and region-based loading to keep performance manageable.
+
+Do not create a huge empty map merely to increase its dimensions.
+
+World density and craftsmanship matter more than raw size.
+
+## 14. Final world regions
+
+Preserve all previously specified stages and organize them into the expanded world.
+
+### Region 1 — Snack Village
+
+A beautiful fantasy village serving as the social and progression hub.
+
+Include:
+
+- Central plaza.
+- Creature monument.
+- Food market.
+- Mutation laboratory.
+- Pet sanctuary.
+- Guardian shrine.
+- Quest hall.
+- Upgrade stations.
+- Shops.
+- Training area.
+- Ancient gateway.
+- Gardens.
+- Fountains.
+- Detailed buildings.
+- Bridges.
+- Decorative waterways.
+
+### Region 2 — Sunny Meadow
+
+A lush introductory exploration area.
+
+Include:
+
+- Rolling hills.
+- Flower fields.
+- Small forests.
+- Streams.
+- Hidden caves.
+- Fruit trees.
+- Ruined stone structures.
+- Introductory enemies.
+- Bramble Golem arena.
+
+### Region 3 — Emerald Wilderness
+
+A dense ancient forest containing:
+
+- Enormous trees.
+- Moss-covered ruins.
+- Magical waterfalls.
+- Overgrown temples.
+- Giant roots.
+- Hidden pathways.
+- Living nature creatures.
+- Ancient forest guardians.
+
+### Region 4 — Thunder Highlands
+
+A mountainous electrical region containing:
+
+- Floating rocks.
+- Storm clouds.
+- Lightning towers.
+- Mountain bridges.
+- Ancient electrical machinery.
+- Glowing crystals.
+- Electric creatures.
+- Thunder dragons.
+
+### Region 5 — Frozen Kingdom
+
+A beautiful icy wilderness containing:
+
+- Frozen lakes.
+- Ice caves.
+- Snow-covered temples.
+- Crystal formations.
+- Frozen waterfalls.
+- Snow-covered mountains.
+- Frost creatures.
+- Ancient ice dragons.
+
+### Region 6 — Molten Mountain
+
+A volcanic region containing:
+
+- Lava rivers.
+- Basalt formations.
+- Ancient volcanic temples.
+- Obsidian bridges.
+- Ash effects.
+- Burning ruins.
+- Fire creatures.
+- Enormous magma dragons.
+
+### Region 7 — Mechanical Empire
+
+An ancient technological civilization containing:
+
+- Giant machinery.
+- Mechanical temples.
+- Moving platforms.
+- Energy generators.
+- Ancient factories.
+- Robotic creatures.
+- Mechanical colossi.
+
+### Region 8 — Sky Kingdom
+
+A floating kingdom containing:
+
+- Floating islands.
+- Cloud bridges.
+- Air temples.
+- Dragon nests.
+- Floating waterfalls.
+- Ancient celestial structures.
+- Flying creatures.
+- Legendary sky dragons.
+
+### Region 9 — Cosmic Frontier
+
+An extraordinary cosmic environment containing:
+
+- Alien landscapes.
+- Floating planets.
+- Ancient cosmic structures.
+- Gravity anomalies.
+- Celestial crystals.
+- Cosmic creatures.
+- Interstellar portals.
+
+### Region 10 — The Devourer's Realm
+
+The final legendary environment.
+
+Include:
+
+- Monumental architecture.
+- Ancient cosmic temples.
+- Dramatic environmental effects.
+- Powerful endgame enemies.
+- Legendary dragons.
+- Final boss encounters.
+- Ultimate mutation discoveries.
+
+These regions represent the complete roadmap.
+
+Do not build ten unfinished environments simultaneously.
+
+Finish the first polished regions before expanding.
+
+## 15. World-scale planning
+
+Create an intentional world layout.
+
+Use:
+
+- Central landmarks.
+- Distinct paths.
+- Natural terrain.
+- Region transitions.
+- Travel routes.
+- Vertical exploration.
+- Hidden caves.
+- Mountain peaks.
+- Rivers.
+- Bridges.
+- Temple entrances.
+- Secret areas.
+
+Establish sensible map dimensions based on actual character movement speed and desired travel times.
+
+Design for meaningful exploration rather than excessive travel.
+
+The first expanded playable area should be substantially richer than the current lobby while remaining dense and understandable.
+
+Introduce fast travel between discovered locations.
+
+Preserve server-side travel validation.
+
+## 16. Environmental storytelling
+
+Every major region should suggest that it existed before the player arrived.
+
+Include:
+
+- Ancient statues.
+- Weathered architecture.
+- Broken bridges.
+- Abandoned shrines.
+- Carved symbols.
+- Overgrown pathways.
+- Mysterious inscriptions.
+- Fossilized creatures.
+- Dragon remains where appropriate.
+- Lost artifacts.
+- Environmental clues.
+
+Use original lore.
+
+Do not overwhelm players with lengthy written explanations.
+
+Allow environmental design to communicate the world's history.
+
+---
+
+# PART IV — ANCIENT TEMPLES AND MONUMENTAL ARCHITECTURE
+
+## 17. Build spectacular ancient temples
+
+Temples are a major new feature.
+
+They should become memorable landmarks that players can see from significant distances.
+
+Create original elemental temples for:
+
+- Nature.
+- Fire.
+- Electricity.
+- Ice.
+- Mechanical energy.
+- Cosmic energy.
+- Sky and dragon guardians.
+
+Each temple needs a distinct architectural identity.
+
+Do not create generic pyramids made from stacked blocks.
+
+Use professional modular modelling and intentional architectural composition.
+
+## 18. Temple craftsmanship
+
+Include:
+
+- Monumental entrances.
+- Sculpted pillars.
+- Detailed stairs.
+- Carved stone.
+- Ancient symbols.
+- Decorative borders.
+- Statues.
+- Layered roofs.
+- Interior chambers.
+- Magical lighting.
+- Crystals.
+- Hanging vegetation.
+- Environmental particles.
+- Secret rooms.
+- Boss arenas.
+- Treasure chambers.
+
+Use weathering and material variation.
+
+Design temples at an impressive scale while ensuring player movement and camera behavior remain comfortable.
+
+## 19. Temple gameplay
+
+Every major temple must have meaningful gameplay.
+
+Possible activities:
+
+- Elemental puzzles.
+- Mutation-specific interactions.
+- Hidden food discoveries.
+- Guardian challenges.
+- Enemy encounters.
+- Platforming.
+- Ancient artifact collection.
+- Mini-bosses.
+- Dragon encounters.
+- Mutation unlocks.
+- Mastery challenges.
+
+Do not create decorative temples that contain nothing to do.
+
+Players should feel rewarded for exploring them.
+
+## 20. First major temple
+
+Prioritize one fully polished ancient nature temple in the early-game region.
+
+Working name:
+
+**Temple of the First Guardian**
+
+Include:
+
+- Monumental exterior.
+- Overgrown entrance.
+- Ancient guardian statues.
+- Atmospheric interior.
+- Environmental puzzle.
+- Enemy encounter.
+- Hidden discovery.
+- Guardian chamber.
+- Reward sequence.
+
+Use this temple as the quality benchmark for all future temples.
+
+Do not expand into multiple temples until the first is genuinely impressive and functional.
+
+---
+
+# PART V — DRAGONS, COLOSSI AND LEGENDARY CREATURES
+
+## 21. Professional dragon production
+
+Create enormous, beautiful original dragons.
+
+They must not resemble primitive spheres, cylinders, disconnected blocks or generic recoloured pets.
+
+Use proper:
+
+- Anatomical structure.
+- Sculpted heads.
+- Connected necks.
+- Body proportions.
+- Wings.
+- Legs.
+- Claws.
+- Horns.
+- Tails.
+- Armor.
+- Scales.
+- Eyes.
+- Jaw movement.
+- Rigging.
+- Surface materials.
+- Animation.
+
+Use Blender and other authorized modelling workflows.
+
+Inspect every dragon from multiple angles.
+
+Use optimized geometry appropriate for Roblox.
+
+The dragons should become a major attraction of FEED IT!.
+
+## 22. Legendary dragon roster
+
+Preserve all previously planned guardians and create additional original dragon designs.
+
+### Verdant Ancient
+
+An enormous forest dragon.
+
+Visual features:
+
+- Bark armor.
+- Moss.
+- Living vines.
+- Branch-like horns.
+- Leaf-shaped wings.
+- Glowing emerald eyes.
+- Natural stone elements.
+
+### Inferno Sovereign
+
+A gigantic volcanic dragon.
+
+Visual features:
+
+- Black volcanic scales.
+- Glowing magma seams.
+- Massive horns.
+- Flame breath.
+- Burning wings.
+- Molten tail.
+
+### Storm Emperor
+
+A majestic electrical dragon.
+
+Visual features:
+
+- Lightning-shaped horns.
+- Conductive scales.
+- Glowing energy veins.
+- Electrical arcs.
+- Storm effects.
+- Powerful wings.
+
+### Frost Monarch
+
+An ancient ice dragon.
+
+Visual features:
+
+- Crystalline armor.
+- Frost-covered scales.
+- Translucent wing details.
+- Ice breath.
+- Frozen horns.
+- Blue-white atmospheric effects.
+
+### Iron Leviathan
+
+An enormous mechanical dragon.
+
+Visual features:
+
+- Articulated mechanical armor.
+- Energy cores.
+- Animated mechanical joints.
+- Metallic materials.
+- Powerful energy effects.
+
+### Astral Devourer
+
+A legendary cosmic dragon.
+
+Visual features:
+
+- Extraordinary celestial silhouette.
+- Glowing cosmic patterns.
+- Orbiting fragments.
+- Star-like eyes.
+- Celestial wings.
+- Gravitational effects.
+
+These are original working concepts.
+
+Refine their designs through reference-driven production.
+
+Do not copy existing copyrighted dragons.
+
+## 23. Dragon animation
+
+Every important dragon needs a professional animation set.
+
+Include:
+
+- Idle breathing.
+- Blinking.
+- Head movement.
+- Jaw movement.
+- Roaring.
+- Walking.
+- Running where appropriate.
+- Turning.
+- Wing folding.
+- Wing spreading.
+- Takeoff.
+- Flight.
+- Hovering.
+- Banking.
+- Landing.
+- Tail movement.
+- Breath attacks.
+- Melee attacks.
+- Damage reactions.
+- Defeat.
+
+Make dragons feel massive.
+
+Use appropriate weight, acceleration, anticipation and follow-through.
+
+Do not make gigantic dragons move like weightless toys.
+
+## 24. Dragons in the environment
+
+Dragons should appear naturally throughout the world.
+
+Implement controlled encounters such as:
+
+- Dragons flying above distant mountains.
+- Dragons resting near temples.
+- Dragons landing near world events.
+- Ancient dragon statues.
+- Dragon nests.
+- Dragon-related discoveries.
+- Guardian manifestations.
+- Legendary dragon boss encounters.
+
+Use distance-based detail and efficient animation.
+
+Do not simulate expensive full combat AI for every decorative distant dragon.
+
+## 25. Dragon companions and guardians
+
+Preserve the previous guardian and pet systems.
+
+Introduce earnable dragon guardians through meaningful progression.
+
+Players may unlock miniature companions, guardian manifestations or other appropriately balanced dragon-related abilities.
+
+Do not immediately give every new player an enormous overpowered dragon.
+
+Make legendary creatures feel earned.
+
+Do not make their essential gameplay benefits exclusive to paid purchases.
+
+---
+
+# PART VI — DYNAMIC WORLD BOSSES
+
+## 26. Real world-boss spawning system
+
+Bosses must actually spawn during gameplay.
+
+Do not leave stationary boss models permanently sitting inside arenas.
+
+Implement a server-authoritative world-event system.
+
+Support:
+
+- Scheduled encounter windows.
+- Player-triggered temple challenges.
+- Region-specific bosses.
+- Controlled spawn conditions.
+- Encounter announcements.
+- Safe spawning.
+- Active encounter state.
+- Boss health tracking.
+- Contribution tracking.
+- Encounter expiration.
+- Defeat.
+- Rewards.
+- Cleanup.
+- Respawn scheduling.
+
+Use configurable encounter rules.
+
+Do not hardcode complicated timing throughout unrelated scripts.
+
+## 27. World-boss lifecycle
+
+Implement a reliable state machine:
+
+INACTIVE
+
+ANNOUNCED
+
+PREPARING
+
+SPAWNING
+
+ACTIVE
+
+PHASE_TRANSITION
+
+DEFEATED or EXPIRED
+
+REWARD_PROCESSING
+
+CLEANUP
+
+COOLDOWN
+
+Prevent multiple copies of a boss from spawning accidentally.
+
+Prevent players from repeatedly claiming the same encounter reward.
+
+Ensure boss encounters recover gracefully after unexpected failures.
+
+## 28. Cinematic boss entrances
+
+Make world bosses spectacular.
+
+Examples:
+
+- A dragon appears above a mountain and descends into the arena.
+- Lightning strikes an ancient temple before the Storm Emperor arrives.
+- The ground cracks before a volcanic dragon emerges.
+- Ancient statues awaken as the forest guardian appears.
+- A cosmic portal opens before the Astral Devourer enters.
+
+Use:
+
+- Camera framing.
+- Controlled animations.
+- Lighting changes.
+- Environmental effects.
+- Sound.
+- Roars.
+- Music transitions.
+- Boss introduction UI.
+
+Keep cinematics short and gameplay-friendly.
+
+Players must retain or regain control reliably.
+
+Support Reduced Motion and Reduced Effects.
+
+## 29. Boss announcements
+
+Create attractive world-event announcements.
+
+Show:
+
+- Boss name.
+- Location.
+- Recommended level.
+- Encounter status.
+- Available participation information.
+
+Provide fast travel where appropriate and safe.
+
+Do not interrupt players with excessive notifications.
+
+## 30. Boss combat design
+
+Bosses must have:
+
+- Movement.
+- Target selection.
+- Turning.
+- Attack animations.
+- Telegraphs.
+- Attack recovery.
+- Distinct abilities.
+- Multiple phases where appropriate.
+- Stuck detection.
+- Recovery behavior.
+- Defeat sequences.
+
+Create genuine combat encounters.
+
+Do not create giant targets that merely stand still while losing health.
+
+Boss attacks should be avoidable, understandable and fair.
+
+Scale encounters appropriately for solo and cooperative play.
+
+Avoid unavoidable damage unless clearly justified by gameplay design.
+
+## 31. First boss benchmark
+
+Complete the Bramble Golem before expanding the entire dragon boss roster.
+
+The Bramble Golem must have:
+
+- A properly sculpted body.
+- Bark and stone armor.
+- Root-covered limbs.
+- Glowing core.
+- Recognizable face.
+- Heavy animations.
+- Movement.
+- Target tracking.
+- Ground slam.
+- Root eruption.
+- Melee attacks.
+- Attack telegraphs.
+- Damage reactions.
+- Defeat animation.
+- Contribution-based rewards.
+
+Use this encounter to validate the boss framework.
+
+Then implement the first legendary dragon encounter.
+
+## 32. Boss stress testing
+
+Test:
+
+- Boss spawning.
+- Repeated spawn cycles.
+- Duplicate spawn requests.
+- Missing spawn locations.
+- Player disconnects.
+- All players dying.
+- Boss becoming stuck.
+- Boss losing its target.
+- Boss leaving its arena.
+- Boss defeat during phase transition.
+- Multiple players dealing final damage.
+- Interrupted reward processing.
+- Encounter expiration.
+- Server shutdown.
+
+Create regression tests for discovered failures.
+
+---
+
+# PART VII — PROFESSIONAL GRAPHICS AND RENDERING
+
+## 33. Lighting overhaul
+
+Lighting must become one of the strongest aspects of FEED IT!.
+
+Research current official Roblox rendering documentation.
+
+Inspect supported lighting capabilities.
+
+Evaluate:
+
+- LightingStyle.
+- PrioritizeLightingQuality.
+- GlobalShadows.
+- EnvironmentDiffuseScale.
+- EnvironmentSpecularScale.
+- ExposureCompensation.
+- Ambient.
+- OutdoorAmbient.
+- Atmosphere.
+- Sky.
+- Clouds.
+- Bloom.
+- Color correction.
+- Sun rays.
+- Local lights.
+- SurfaceAppearance.
+
+Use current supported features.
+
+Do not rely blindly on obsolete rendering tutorials.
+
+Create multiple lighting configurations.
+
+Compare actual gameplay screenshots.
+
+Select the configuration that best supports the visual direction.
+
+## 34. Desired lighting appearance
+
+Create:
+
+- Beautiful directional sunlight.
+- Rich natural colours.
+- Cool shadow tones.
+- Warm sunlight.
+- Atmospheric perspective.
+- Strong environmental depth.
+- Attractive cloud formations.
+- Balanced highlights.
+- Soft environmental illumination.
+- Dramatic temple interiors.
+- Magical local lighting.
+- Impressive boss arenas.
+
+Avoid:
+
+- Washed-out grass.
+- Flat lighting.
+- Excessive brightness.
+- Excessive bloom.
+- Excessive fog.
+- Neon everywhere.
+- Plastic-like materials.
+- Poor shadow contrast.
+
+Lighting must be intentional.
+
+Do not simply maximize every graphics setting.
+
+## 35. Distinct regional lighting
+
+Each region should have a coherent atmospheric identity.
+
+Nature:
+
+- Warm forest sunlight.
+- Green environmental reflections.
+- Soft atmospheric depth.
+
+Electricity:
+
+- Cool storm tones.
+- Controlled lightning illumination.
+- Dramatic cloud formations.
+
+Fire:
+
+- Warm volcanic lighting.
+- Glowing lava.
+- Ash and atmospheric contrast.
+
+Ice:
+
+- Cool illumination.
+- Crystalline highlights.
+- Subtle frost atmosphere.
+
+Mechanical:
+
+- Industrial lighting.
+- Controlled energy illumination.
+- Metallic material response.
+
+Cosmic:
+
+- Dramatic celestial skies.
+- Controlled luminous effects.
+- Strong depth and silhouettes.
+
+Ensure transitions are smooth.
+
+## 36. Professional materials
+
+Create a cohesive material library.
+
+Include:
+
+- Grass.
+- Dirt.
+- Stone.
+- Ancient stonework.
+- Wood.
+- Bark.
+- Roof tiles.
+- Metal.
+- Gold.
+- Bronze.
+- Crystal.
+- Water.
+- Lava.
+- Ice.
+- Creature scales.
+- Creature skin.
+- Creature armor.
+- Magical energy.
+
+Use appropriate:
+
+- Colour maps.
+- Roughness maps.
+- Normal maps.
+- Metalness maps.
+- Texture baking.
+- SurfaceAppearance.
+- Texture atlases.
+
+Use PBR selectively.
+
+Avoid making every object excessively shiny.
+
+## 37. Environmental density
+
+Create beautiful scenery without overwhelming performance.
+
+Include:
+
+- Detailed foreground objects.
+- Interesting middle-ground composition.
+- Distant mountains.
+- Terrain variation.
+- Trees.
+- Flowers.
+- Bushes.
+- Rocks.
+- Water.
+- Atmospheric elements.
+- Decorative architecture.
+- Environmental motion.
+
+Create reusable modular asset kits.
+
+Avoid repetitive rows of identical assets.
+
+Do not use huge empty fields to simulate a large world.
+
+## 38. Water and natural environments
+
+Improve rivers, lakes, streams and waterfalls.
+
+Use suitable Roblox terrain, materials, meshes and effects.
+
+Water should have coherent:
+
+- Colour.
+- Surface appearance.
+- Movement.
+- Reflections where supported.
+- Shoreline composition.
+- Waterfall effects.
+- Environmental audio.
+
+Avoid generic bright cyan rectangles.
+
+Create natural-looking transitions between terrain and water.
+
+## 39. Day-night and weather systems
+
+Investigate whether these systems improve the experience.
+
+Potential weather:
+
+- Sunny conditions.
+- Rain.
+- Gentle storms.
+- Snow.
+- Volcanic ash.
+- Magical cosmic events.
+
+Implement only after the core lighting configuration is stable.
+
+Weather must not obscure gameplay or unnecessarily increase rendering cost.
+
+Use bounded effects.
+
+Do not make performance-sensitive systems depend on expensive constant weather simulation.
+
+---
+
+# PART VIII — COMPLETE CHARACTER AND ENEMY OVERHAUL
+
+## 40. Starter monster
+
+Create an original mascot with a memorable silhouette.
+
+It should have:
+
+- Sculpted body.
+- Expressive face.
+- Distinctive anatomy.
+- Large attractive eyes.
+- Eyelids.
+- Animated mouth.
+- Properly connected limbs.
+- Ears or horns.
+- Animated tail.
+- Subtle surface detailing.
+
+The mascot must look good in:
+
+- Normal gameplay.
+- Close-up portraits.
+- Inventory previews.
+- Game icon.
+- Promotional material.
+
+Avoid a plain sphere with attached eyes.
+
+## 41. Creature facial animation
+
+Implement:
+
+- Blinking.
+- Eye tracking.
+- Mouth opening.
+- Chewing.
+- Happiness.
+- Hunger.
+- Curiosity.
+- Surprise.
+- Determination.
+- Combat expressions.
+- Damage reactions.
+- Transformation reactions.
+- Idle personality.
+
+Use a cohesive stylized appearance.
+
+Make the creature feel alive.
+
+## 42. Mutation diversity
+
+Preserve all previously specified mutations.
+
+Expand toward twenty or more distinct forms over the full roadmap.
+
+Each important mutation should possess:
+
+- Unique silhouette.
+- Distinct anatomy.
+- Elemental characteristics.
+- Appropriate materials.
+- Different animation personality.
+- Unique abilities.
+- Distinct visual effects.
+- Meaningful gameplay specialization.
+
+Do not merely recolour the same body.
+
+Implement original hybrid creatures.
+
+## 43. Enemy redesign
+
+All enemies require professional visual review.
+
+Create enemy families appropriate to each region.
+
+Examples:
+
+- Forest spirits.
+- Thorn beasts.
+- Stone guardians.
+- Crystal creatures.
+- Storm beasts.
+- Frost creatures.
+- Lava creatures.
+- Ancient machines.
+- Cosmic entities.
+
+Every enemy needs:
+
+- Intentional anatomy.
+- Readable silhouette.
+- Proper movement.
+- Idle animation.
+- Attack animation.
+- Damage reaction.
+- Defeat animation.
+- Appropriate materials.
+
+Reject generic spheres, cubes and unfinished placeholder models.
+
+## 44. Asset production validation
+
+Every important asset must pass:
+
+- Front-view inspection.
+- Side-view inspection.
+- Rear-view inspection.
+- Three-quarter-view inspection.
+- Silhouette inspection.
+- Geometry inspection.
+- Material inspection.
+- Rigging inspection.
+- Animation inspection.
+- Gameplay readability.
+- Collision validation.
+- Performance validation.
+
+Create reusable asset inspection tools where practical.
+
+---
+
+# PART IX — ANIMATION AND MOVEMENT
+
+## 45. Professional movement systems
+
+Movement should feel responsive and satisfying.
+
+Inspect and improve:
+
+- Acceleration.
+- Deceleration.
+- Turning.
+- Jumping.
+- Landing.
+- Running.
+- Dash behavior.
+- Creature following behavior.
+- Camera response.
+- Large-monster movement.
+- Collision.
+
+Avoid:
+
+- Stiff movement.
+- Unnatural sliding.
+- Sudden arbitrary rotations.
+- Floating feet.
+- Clipping.
+- Awkward snapping.
+- Excessive input delay.
+
+## 46. Animation principles
+
+Apply:
+
+- Anticipation.
+- Weight.
+- Timing.
+- Follow-through.
+- Secondary movement.
+- Smooth transitions.
+- Readable silhouettes.
+- Appropriate acceleration.
+- Clear impact frames.
+
+Use these principles consistently across creatures, enemies and bosses.
+
+## 47. Required animation sets
+
+Create appropriate animations for:
+
+- Idle.
+- Breathing.
+- Blinking.
+- Walking.
+- Running.
+- Turning.
+- Jumping.
+- Landing.
+- Eating.
+- Chewing.
+- Happy reactions.
+- Primary attacks.
+- Elemental attacks.
+- Dodging.
+- Damage reactions.
+- Transformation.
+- Guardian summoning.
+- Victory.
+- Defeat.
+
+Preserve compatibility with different creature sizes and rigs.
+
+## 48. Animation inspection
+
+Use:
+
+- Actual Studio previews.
+- Key-pose inspection.
+- Contact sheets.
+- Frame sequences.
+- Recorded gameplay where supported.
+
+Inspect motion, not just a static screenshot.
+
+Verify animations during:
+
+- Movement.
+- Feeding.
+- Combat.
+- Transformation.
+- Death.
+- Respawning.
+- Teleporting.
+- Mutation changes.
+
+Correct animation blending and interruption problems.
+
+---
+
+# PART X — THE CORE GAMEPLAY EXPERIENCE
+
+## 49. Strengthen the central fantasy
+
+The game is not simply about eating objects.
+
+The central fantasy is:
+
+**Create your own extraordinary monster, discover powerful mutations, explore a mysterious world and challenge legendary creatures.**
+
+Every major system must reinforce this fantasy.
+
+## 50. Feeding mechanics
+
+Feeding should be extremely satisfying.
+
+Implement or improve:
+
+- Interaction responsiveness.
+- Food movement.
+- Mouth animation.
+- Chewing.
+- Consumption sound.
+- Food particles.
+- Growth animation.
+- XP feedback.
+- Mutation feedback.
+- Discovery notifications.
+
+Use the appropriate creature-specific animations.
+
+Prevent duplicated consumption.
+
+Validate interactions on the server.
+
+## 51. Growth mechanics
+
+Growth must be visually meaningful.
+
+As players progress:
+
+- Creature size changes.
+- Anatomy evolves.
+- New body features appear.
+- Abilities improve.
+- Environmental interactions expand.
+- New food becomes accessible.
+- New regions become available.
+
+Avoid progression consisting only of larger numbers.
+
+Maintain gameplay readability as creatures become enormous.
+
+## 52. Mutation DNA system
+
+Preserve and develop the branching mutation system.
+
+Food choices should influence:
+
+- Elemental affinity.
+- Creature appearance.
+- Physical components.
+- Abilities.
+- Combat specialization.
+- Environmental interaction.
+
+Create deterministic discoverable recipes.
+
+Allow experimentation without permanently destroying previous progress.
+
+Implement saved creature configurations where appropriate.
+
+Do not make essential mutation outcomes dependent on paid random rewards.
+
+## 53. Mutation laboratory
+
+Create a beautiful interactive laboratory.
+
+Support:
+
+- Food experimentation.
+- Mutation previews.
+- Recipe discoveries.
+- Creature previews.
+- Elemental compatibility.
+- Mutation mastery.
+- Saved configurations.
+- Transformation animations.
+
+Make it feel like a genuine magical laboratory rather than a generic menu.
+
+## 54. Exploration
+
+Reward players for curiosity.
+
+Include:
+
+- Hidden food.
+- Secret caves.
+- Ancient temples.
+- Rare creatures.
+- Discoverable landmarks.
+- Environmental puzzles.
+- Hidden artifacts.
+- Optional challenges.
+- Rare mutation recipes.
+- Guardian encounters.
+
+Create a meaningful discovery journal.
+
+Do not rely entirely on obvious quest markers.
+
+## 55. Environmental elemental interactions
+
+Preserve and expand the previously planned elemental interactions.
+
+Examples:
+
+- Fire melts frozen barriers.
+- Electricity activates ancient machinery.
+- Nature creates climbable vines.
+- Ice freezes water pathways.
+- Mechanical abilities activate devices.
+- Cosmic abilities manipulate gravity.
+
+Ensure every interaction has reliable server-side gameplay logic.
+
+Use these mechanics to create alternate exploration opportunities.
+
+## 56. Quest system
+
+Create meaningful quests.
+
+Avoid overwhelming players with repetitive instructions.
+
+Include:
+
+- Introductory quests.
+- Exploration quests.
+- Mutation discoveries.
+- Temple challenges.
+- Enemy encounters.
+- Boss encounters.
+- Collection objectives.
+- Optional mastery challenges.
+
+Make quests readable and rewarding.
+
+## 57. Progression
+
+Preserve level 1–100 progression.
+
+Support:
+
+- XP.
+- Growth.
+- Coins.
+- Wins where appropriate.
+- Mutation mastery.
+- Region unlocks.
+- Ability unlocks.
+- Creature collection.
+- Guardian progression.
+- Pet progression.
+- Optional prestige.
+
+Balance progression through centralized configuration.
+
+Avoid excessive grinding and arbitrary waiting.
+
+---
+
+# PART XI — PROFESSIONAL COMBAT
+
+## 58. Combat foundation
+
+Complete the previously requested combat kit.
+
+Support:
+
+- Primary attack.
+- Two or more elemental abilities where appropriate.
+- Ultimate ability.
+- Dodge or defensive mechanics.
+- Cooldowns.
+- Targeting.
+- Movement.
+- Damage feedback.
+
+Combat must be responsive and mechanically understandable.
+
+## 59. Attack production
+
+Every important attack needs:
+
+- Anticipation.
+- Animation.
+- Correct hit timing.
+- Server-authoritative damage.
+- Appropriate range.
+- Clear impact.
+- Sound.
+- Elemental identity.
+- Recovery behavior.
+
+Do not merely attach particles to an attack.
+
+Make the complete attack feel polished.
+
+## 60. Distinct elemental combat
+
+Fire:
+
+- Fireballs.
+- Flame waves.
+- Explosive attacks.
+- Burning effects.
+- Volcanic impacts.
+
+Electricity:
+
+- Lightning strikes.
+- Chain attacks.
+- Electrical dashes.
+- Energy discharges.
+
+Nature:
+
+- Vines.
+- Root eruptions.
+- Thorn projectiles.
+- Area control.
+
+Ice:
+
+- Frost projectiles.
+- Ice formations.
+- Freezing fields.
+- Defensive barriers.
+
+Mechanical:
+
+- Energy beams.
+- Mechanical strikes.
+- Magnetic effects.
+- Technological abilities.
+
+Cosmic:
+
+- Gravity effects.
+- Celestial attacks.
+- Orbital projectiles.
+- Cosmic shockwaves.
+
+Every element must feel mechanically and visually different.
+
+## 61. Combat feedback
+
+Implement:
+
+- Controlled hit flashes.
+- Appropriate damage indicators.
+- Impact sounds.
+- Enemy reactions.
+- Subtle camera effects.
+- Hit confirmation.
+- Meaningful knockback.
+- Clear cooldown feedback.
+
+Avoid overwhelming particles and excessive camera shake.
+
+Preserve accessibility settings.
+
+## 62. Enemy intelligence
+
+Implement reliable enemy state machines.
+
+Support:
+
+- Idle.
+- Patrol.
+- Alert.
+- Approach.
+- Attack preparation.
+- Attack.
+- Recovery.
+- Retreat.
+- Stunned.
+- Defeated.
+
+Add:
+
+- Target selection.
+- Navigation.
+- Stuck detection.
+- Recovery.
+- Appropriate combat distances.
+- Attack telegraphs.
+- Encounter resets.
+
+Avoid expensive constant server loops for inactive enemies.
+
+## 63. Cooperative gameplay
+
+Allow players to cooperate naturally.
+
+Include:
+
+- Shared boss encounters.
+- Contribution-based rewards.
+- Elemental ability synergies.
+- Cooperative temple challenges.
+- Guardian combinations where appropriate.
+
+Prevent griefing and reward monopolization.
+
+Test multiplayer interactions rigorously.
+
+---
+
+# PART XII — CINEMATICS AND ULTIMATE ABILITIES
+
+## 64. Transformation cinematics
+
+Make important evolutions memorable.
+
+Use:
+
+- Anticipation.
+- Energy buildup.
+- Character animation.
+- Elemental effects.
+- Controlled camera movement.
+- Creature reveal.
+- Impact audio.
+- Smooth return to gameplay.
+
+Do not make every minor mutation interrupt gameplay with a long cutscene.
+
+Reserve elaborate cinematics for meaningful milestones.
+
+## 65. Ultimate abilities
+
+Complete at least one polished cinematic ultimate for the first playable milestone.
+
+Expand toward unique ultimates for each elemental family.
+
+Examples:
+
+- Inferno Apocalypse.
+- Storm Emperor Awakening.
+- Ancient Forest Ascension.
+- Glacial Cataclysm.
+- Mechanical Overdrive.
+- Cosmic Devourer.
+
+Every ultimate must include actual gameplay effects.
+
+Do not confuse visual effects with implemented damage logic.
+
+## 66. Cinematic safety
+
+Test:
+
+- Player death during cinematic.
+- Disconnect.
+- Mutation switching.
+- Teleporting.
+- Ability interruption.
+- Camera reset.
+- Movement restoration.
+- Effect cleanup.
+
+Players must never become permanently immobilized or lose camera control.
+
+Reduced Motion must provide a safe alternative.
+
+---
+
+# PART XIII — PREMIUM USER INTERFACE
+
+## 67. Complete UI rejection of previous visual style
+
+The previous generic pastel dashboard appearance is not acceptable.
+
+Do not merely recolour existing panels.
+
+Create authentic, professionally crafted Roblox game interfaces.
+
+## 68. Typography
+
+Create a coherent typography system.
+
+Use:
+
+- Bold display fonts.
+- Readable interface fonts.
+- Clear number presentation.
+- Strong visual hierarchy.
+- Consistent weights.
+- Appropriate outlines.
+- Carefully controlled shadows.
+- Proper spacing.
+- Strong contrast.
+
+Important values must feel substantial.
+
+Avoid tiny grey text and generic website styling.
+
+Test long names and large numbers.
+
+## 69. UI visual language
+
+Use:
+
+- Custom illustrated icons.
+- Dimensional buttons.
+- Consistent outlines.
+- Subtle highlights.
+- Controlled gradients.
+- Layered panels.
+- Elemental colours.
+- Clear interactions.
+- Smooth animations.
+
+Do not use generic emojis as final icons.
+
+Do not make every component an oversized rounded rectangle.
+
+## 70. Main HUD
+
+Create a compact and beautiful gameplay HUD.
+
+Include:
+
+- Creature portrait.
+- Current creature name.
+- Level.
+- XP bar.
+- Growth power.
+- Current mutation.
+- Coins.
+- Current objective.
+- Context-sensitive interaction prompt.
+
+Keep the world visible.
+
+The player should not feel as though they are looking at a dashboard instead of playing a game.
+
+## 71. Navigation
+
+Preserve functional navigation.
+
+Create original icons for:
+
+- Shop.
+- Mutations.
+- Collection.
+- Pets.
+- Guardians.
+- Quests.
+- Teleport.
+- Settings.
+
+Each button needs:
+
+- Correct action.
+- Readable icon.
+- Appropriate label.
+- Hover animation.
+- Press animation.
+- Sound feedback.
+- Selection state.
+
+Do not present unfinished functionality as complete.
+
+## 72. Combat interface
+
+Create an attractive compact ability hotbar.
+
+Include:
+
+- Feeding interaction.
+- Primary attack.
+- Elemental abilities.
+- Ultimate.
+- Cooldown overlays.
+- Binding indicators.
+- Locked states.
+- Charge meters.
+- Ready-state feedback.
+
+Support:
+
+- Keyboard.
+- Mouse.
+- Controller.
+- Mobile touch.
+
+## 73. Inventory and collection
+
+Create premium collection interfaces.
+
+Include:
+
+- Creature previews.
+- ViewportFrames where appropriate.
+- Rarity.
+- Element.
+- Mastery.
+- Discovery progress.
+- Unlock requirements.
+- Ability descriptions.
+- Equip controls.
+
+Undiscovered creatures can use mysterious silhouettes.
+
+Maintain readable information hierarchy.
+
+## 74. World map
+
+Create a functional world map as the world expands.
+
+Show:
+
+- Discovered regions.
+- Important landmarks.
+- Temples.
+- Current location.
+- Available quests.
+- Active world events.
+- Unlocked fast-travel locations.
+
+Avoid revealing every secret automatically.
+
+Keep the map responsive and readable.
+
+## 75. Boss interface
+
+Create impressive boss UI.
+
+Include:
+
+- Boss name.
+- Health.
+- Encounter phase.
+- Elemental identity.
+- Attack warnings.
+- Contribution information.
+- Appropriate reward information.
+
+Do not obscure combat.
+
+## 76. Responsive UI verification
+
+Test:
+
+- Full HD desktop.
+- Smaller laptop resolutions.
+- Mobile landscape.
+- Tablets.
+- Controller navigation.
+- Safe areas.
+- Roblox interface insets.
+- Long text.
+- Large numbers.
+- Multiple simultaneous notifications.
+
+Investigate unexpected screen borders or strips.
+
+Correct game-generated layout problems.
+
+---
+
+# PART XIV — VFX AND SOUND
+
+## 77. Professional VFX library
+
+Create a reusable library of original or licensed effects.
+
+Include:
+
+- Sparks.
+- Flames.
+- Smoke.
+- Lightning.
+- Shockwaves.
+- Beams.
+- Trails.
+- Crystals.
+- Leaves.
+- Vines.
+- Cosmic particles.
+- Transformation effects.
+- Healing effects.
+- Environmental destruction.
+
+Organize effects by purpose.
+
+Avoid importing untrusted executable scripts.
+
+## 78. Animated auras
+
+Auras must look dynamic and intentional.
+
+Support:
+
+- Rotating elemental rings.
+- Orbiting crystals.
+- Moving energy ribbons.
+- Animated ground symbols.
+- Lightning arcs.
+- Flame trails.
+- Frost effects.
+- Natural growth effects.
+- Cosmic stars.
+- Guardian manifestations.
+
+Do not use static collections of random particles.
+
+## 79. VFX quality inspection
+
+Inspect:
+
+- Anticipation.
+- Initial emission.
+- Main effect.
+- Impact.
+- Dissipation.
+
+Use deterministic preview timing where practical.
+
+Capture multiple phases.
+
+Verify effect cleanup.
+
+Prevent abandoned particles, sounds and connections.
+
+## 80. Professional sound direction
+
+Study how successful Roblox experiences use sound to create atmosphere and anticipation.
+
+Create a consistent original audio identity.
+
+Implement:
+
+- Village ambience.
+- Forest ambience.
+- Temple ambience.
+- Water sounds.
+- Wind.
+- Footsteps.
+- Creature vocalizations.
+- Dragon roars.
+- Enemy sounds.
+- Feeding.
+- Chewing.
+- Growth.
+- Mutation transformations.
+- UI interactions.
+- Combat impacts.
+- Elemental abilities.
+- Boss attacks.
+- Boss entrances.
+- Victory.
+- Defeat.
+
+Use original or appropriately licensed assets.
+
+## 81. Music
+
+Create or obtain appropriately licensed music suitable for:
+
+- Village.
+- Exploration.
+- Temple interiors.
+- Combat.
+- Boss encounters.
+- Legendary transformations.
+- Cosmic regions.
+
+Use controlled transitions.
+
+Avoid repetitive loud music.
+
+Maintain separate volume settings.
+
+## 82. Spatial sound
+
+Use appropriate positional audio for:
+
+- Waterfalls.
+- Large creatures.
+- Temple mechanisms.
+- Nearby combat.
+- Boss attacks.
+- Environmental activity.
+
+Sound should help players understand their surroundings.
+
+Do not overload the audio system with unnecessary simultaneous sounds.
+
+---
+
+# PART XV — PROFESSIONAL DEVELOPMENT PIPELINE
+
+## 83. Roblox Studio MCP
+
+Use the existing official Roblox Studio MCP connection.
+
+Inspect actual tool availability.
+
+Use supported operations for:
+
+- Instance inspection.
+- Editing.
+- Scripting.
+- Asset creation.
+- Playtesting.
+- Console inspection.
+- Screenshots.
+- Supported asset operations.
+
+Never invent tool capabilities.
+
+## 84. Rojo and source synchronization
+
+Inspect the current source mapping.
+
+Maintain an authoritative source strategy.
+
+Use Rojo where compatible and already configured or appropriately approved.
+
+Do not accidentally overwrite manually created Studio assets.
+
+Verify synchronization after significant changes.
+
+Preserve the saved place and source files.
+
+## 85. Blender production
+
+Use Blender where available.
+
+Investigate supported Blender MCP workflows if beneficial.
+
+Use Blender for:
+
+- Dragons.
+- Monsters.
+- Enemies.
+- Buildings.
+- Temples.
+- Trees.
+- Food.
+- Rigging.
+- Animation.
+- UV mapping.
+- Texture baking.
+- Mesh optimization.
+
+Do not require Blender for every simple asset.
+
+Use the best supported workflow for each task.
+
+## 86. Optional production tools
+
+Investigate previously discussed tools only where beneficial:
+
+- ForgeGUI.
+- ForgeMCP.
+- Ropilot.
+- Figma.
+- Figma MCP.
+- Native Roblox mesh generation.
+- Cloud-based image-to-3D generation.
+- Kaggle.
+- Cloudflare Workers AI.
+
+Verify:
+
+- Availability.
+- Compatibility.
+- Costs.
+- Licensing.
+- Security.
+- Resource requirements.
+
+Do not purchase anything.
+
+Do not download massive models unnecessarily.
+
+Use existing free resources first.
+
+## 87. Specialized Codex skills
+
+Maintain reusable project skills for:
+
+- Game direction.
+- Reference analysis.
+- Lighting.
+- Environment design.
+- Temple production.
+- Creature modelling.
+- Dragon modelling.
+- Enemy modelling.
+- Rigging.
+- Animation.
+- UI.
+- Typography.
+- VFX.
+- Audio.
+- Combat.
+- Boss engineering.
+- Gameplay engineering.
+- Security.
+- Persistence.
+- Multiplayer.
+- Performance.
+- Testing.
+- Release engineering.
+
+Use the currently supported Codex skill format.
+
+Load relevant skills on demand.
+
+Do not create meaningless documentation that does not improve actual results.
+
+## 88. Persistent knowledge vault
+
+Maintain an Obsidian-compatible Markdown vault.
+
+Record:
+
+- User feedback.
+- Approved visual direction.
+- Rejected visual approaches.
+- Reference findings.
+- Successful workflows.
+- Failed workflows.
+- Bug root causes.
+- Verified solutions.
+- Asset standards.
+- Performance measurements.
+- Current milestone.
+- Remaining requirements.
+- Session handoffs.
+
+Future sessions must reuse proven solutions.
+
+Do not repeatedly make the same mistakes.
+
+## 89. Parallel development
+
+If supported, use isolated agents for:
+
+- Art direction.
+- Environment.
+- Lighting.
+- Creatures.
+- Dragons.
+- Enemies.
+- Animation.
+- UI.
+- Combat.
+- VFX.
+- Sound.
+- Testing.
+- Performance.
+
+Assign clear ownership.
+
+Do not allow simultaneous conflicting edits to the same Studio objects or files.
+
+The lead agent remains responsible for integration.
+
+---
+
+# PART XVI — SECURITY AND RELIABILITY
+
+## 90. Server-authoritative gameplay
+
+The server must control:
+
+- Feeding.
+- Growth.
+- XP.
+- Currency.
+- Inventory.
+- Mutations.
+- Ability damage.
+- Boss health.
+- Boss rewards.
+- Quest rewards.
+- Travel.
+- Purchases.
+- Progression.
+
+Never trust arbitrary client-submitted rewards or damage values.
+
+## 91. Remote validation
+
+Validate:
+
+- Argument types.
+- Identifiers.
+- Interaction distances.
+- Cooldowns.
+- Player state.
+- Ownership.
+- Region access.
+- Rate limits.
+- Numeric boundaries.
+
+Reject:
+
+- Negative values where invalid.
+- NaN.
+- Infinity.
+- Extremely large invalid values.
+- Malformed requests.
+- Unauthorized administrative actions.
+- Duplicate reward claims.
+
+## 92. Data persistence
+
+Implement reliable save/load architecture.
+
+Support:
+
+- Schema migrations.
+- Retry handling.
+- Safe session handling.
+- Disconnect recovery.
+- Server shutdown.
+- Inventory.
+- Progression.
+- Settings.
+- Mutation discoveries.
+- Currency.
+
+Do not overwrite valid data with defaults after a failed load.
+
+Keep development and production data isolated.
+
+## 93. Developer testing tools
+
+Maintain secure Studio-only testing controls.
+
+Support:
+
+- Test level changes.
+- Mutation unlocks.
+- Boss spawning.
+- Teleportation.
+- Ability testing.
+- Isolated test-data reset.
+
+Do not expose unrestricted administrative remotes to ordinary players.
+
+---
+
+# PART XVII — RIGOROUS TESTING
+
+## 94. Baseline preservation
+
+Before substantial changes:
+
+- Verify the latest working place.
+- Preserve a backup.
+- Inspect Git status.
+- Re-run existing tests.
+- Record known failures.
+- Record current screenshot evidence.
+
+Preserve the previous nineteen gameplay checks and four map checks unless legitimately updated with equivalent or stronger coverage.
+
+## 95. Automated testing pipeline
+
+Establish reproducible checks for:
+
+- Project build.
+- Unit tests.
+- Integration tests.
+- Static analysis.
+- Formatting.
+- Regression testing.
+
+Use compatible tools and existing project infrastructure.
+
+Separate pure gameplay calculations from Roblox engine dependencies where practical.
+
+Never disable assertions merely to obtain a passing result.
+
+## 96. Core gameplay testing
+
+Test:
+
+- Movement.
+- Camera.
+- Feeding.
+- Growth.
+- XP.
+- Levels.
+- Mutations.
+- Inventory.
+- Currency.
+- Travel.
+- Exploration.
+- Quests.
+- Abilities.
+- Combat.
+- Enemies.
+- Bosses.
+- Dragons.
+- Temple interactions.
+- Guardians.
+- Pets.
+- UI.
+- Settings.
+- Respawning.
+- Persistence.
+
+Every important feature requires appropriate evidence.
+
+## 97. Map validation
+
+Test:
+
+- Walkable surfaces.
+- Impossible jumps.
+- Broken bridges.
+- Unreachable platforms.
+- Collision.
+- Floating geometry.
+- Stuck locations.
+- Unsafe spawns.
+- Unreachable objectives.
+- Locked-region bypasses.
+- Falls.
+- Teleport destinations.
+- Large creature movement.
+- Camera obstruction.
+- Temple navigation.
+- Boss arena accessibility.
+
+Use actual movement characteristics.
+
+Do not assume that a visually attractive map is playable.
+
+## 98. Multiplayer testing
+
+Use actual Studio multi-client testing where supported.
+
+Verify:
+
+- Multiple players joining.
+- Independent progression.
+- Shared food consumption.
+- Simultaneous attacks.
+- Boss spawning.
+- Boss contribution.
+- Reward distribution.
+- Mutation replication.
+- Creature replication.
+- Guardian replication.
+- Disconnects.
+- Respawning.
+
+Prevent duplicated rewards.
+
+Do not claim multiplayer verification without real supporting evidence.
+
+## 99. Mobile testing
+
+Test:
+
+- Touch movement.
+- Camera.
+- Feeding.
+- Combat.
+- Abilities.
+- Ultimate.
+- Inventory.
+- Menus.
+- Settings.
+- Map.
+- Safe areas.
+- Touch targets.
+
+Use device emulation where supported.
+
+Distinguish emulated testing from real mobile hardware verification.
+
+## 100. Failure injection
+
+Actively attempt to break our own authorized development build.
+
+Test:
+
+- Rapid feeding.
+- Ability spam.
+- Mutation switching.
+- Simultaneous consumption.
+- Death during transformations.
+- Death during cinematics.
+- Disconnect during boss fights.
+- Duplicate boss spawns.
+- Duplicate reward processing.
+- Missing assets.
+- Failed animation loading.
+- Failed persistence.
+- Invalid network requests.
+- Teleport interruption.
+- Repeated respawning.
+- Extended gameplay.
+
+Record exact failures.
+
+Fix their root causes.
+
+Create regression coverage.
+
+## 101. Continuous repair loop
+
+For every discovered problem:
+
+REPRODUCE
+
+DIAGNOSE
+
+FIX
+
+RETEST
+
+REGRESSION TEST
+
+VERIFY
+
+DOCUMENT
+
+SAVE
+
+Never conceal problems by:
+
+- Deleting tests.
+- Disabling assertions.
+- Suppressing meaningful errors.
+- Hardcoding success.
+- Removing features solely because they fail.
+- Falsifying screenshots.
+- Inventing performance results.
+
+## 102. Bug severity
+
+P0 — Critical:
+
+- Launch failures.
+- Data loss.
+- Broken controls.
+- Broken progression.
+- Severe security failures.
+- Server crashes.
+
+P1 — Major:
+
+- Broken combat.
+- Broken bosses.
+- Missing essential UI.
+- Unusable mobile controls.
+- Players becoming stuck.
+- Incorrect rewards.
+
+P2 — Moderate:
+
+- Animation defects.
+- UI layout defects.
+- Balancing issues.
+- Noncritical visual inconsistencies.
+
+P3 — Minor:
+
+- Decorative refinements.
+- Small presentation issues.
+
+Resolve critical and major bugs before advancing affected milestones.
+
+Maintain a persistent bug tracker.
+
+---
+
+# PART XVIII — PERFORMANCE
+
+## 103. Hardware constraints
+
+Development hardware:
+
+- Intel Core i5-12450H.
+- RTX 3050 Laptop GPU.
+- 4 GB VRAM.
+- 16 GB RAM.
+- Windows 11.
+
+The game should also support affordable mobile devices.
+
+Visual quality must come from smart artistic and technical decisions rather than brute-force rendering complexity.
+
+## 104. Optimization
+
+Optimize:
+
+- Triangle counts.
+- Texture memory.
+- Draw calls.
+- Lighting.
+- Shadows.
+- Particles.
+- Terrain.
+- Physics.
+- Collision.
+- Replication.
+- Animations.
+- UI rendering.
+- Enemy AI.
+- Dragon animation.
+- Boss encounters.
+
+Use:
+
+- Simplified collision.
+- Object pooling.
+- StreamingEnabled where appropriate.
+- Distance-based detail.
+- Region activation.
+- Efficient spatial queries.
+- Controlled update frequencies.
+- Bounded cosmetic effects.
+
+## 105. Graphics scalability
+
+Create appropriate visual quality tiers.
+
+Low:
+
+- Reduced particles.
+- Simpler auras.
+- Controlled secondary motion.
+- Lower environmental detail where supported.
+
+Medium:
+
+- Standard effects.
+- Standard detail.
+
+High:
+
+- Richer environmental presentation.
+- Improved cosmetic effects.
+
+Highest supported configuration:
+
+- Additional visual details.
+- Enhanced atmosphere.
+- More elaborate cosmetic effects.
+
+Respect Roblox rendering capabilities and user graphics settings.
+
+Do not promise unsupported runtime graphics controls.
+
+Gameplay correctness must remain identical.
+
+## 106. Performance testing
+
+Measure where supported:
+
+- FPS.
+- Frame times.
+- CPU workload.
+- GPU workload.
+- Memory.
+- Instance count.
+- Physics.
+- Network traffic.
+- Script execution.
+- Asset loading.
+
+Test:
+
+- Lobby.
+- Large environments.
+- Temple interiors.
+- Multiple players.
+- Multiple dragons.
+- Multiple guardians.
+- Boss spawning.
+- Boss combat.
+- Simultaneous abilities.
+- Repeated transformations.
+- Extended gameplay.
+
+Target approximately:
+
+- 30 FPS on representative lower-end mobile hardware.
+- 60 FPS on capable desktop hardware.
+
+Treat these as engineering goals, not guaranteed results.
+
+Never invent benchmarks.
+
+---
+
+# PART XIX — RETENTION AND COMMERCIAL READINESS
+
+## 107. First-session experience
+
+The first ten minutes should be excellent.
+
+Desired flow:
+
+First 15 seconds:
+
+- Beautiful environment.
+- Memorable creature.
+- Clear objective.
+- First food.
+
+First minute:
+
+- Visible growth.
+- First mutation.
+- Satisfying feedback.
+
+Minutes 1–3:
+
+- Exploration.
+- New foods.
+- First ability.
+- Mutation experimentation.
+
+Minutes 3–5:
+
+- First adventure region.
+- Enemy encounters.
+- Combat.
+- Rewards.
+
+Minutes 5–10:
+
+- Hybrid discovery.
+- Guardian progression.
+- Temple discovery.
+- First major encounter.
+- Impressive transformation.
+
+These are balancing targets, not mandatory artificial timers.
+
+## 108. Long-term engagement
+
+Create meaningful reasons to return:
+
+- Mutation discoveries.
+- New regions.
+- Temple challenges.
+- Dragon encounters.
+- World bosses.
+- Mastery.
+- Collection goals.
+- Cooperative gameplay.
+- Earnable cosmetics.
+- New environmental discoveries.
+
+Avoid artificial frustration or excessive grinding.
+
+Do not use manipulative pressure to force purchases or unnecessarily long sessions.
+
+## 109. Monetization
+
+Retain all previously specified legitimate cosmetic monetization plans.
+
+Potential products:
+
+- Creature skins.
+- Dragon skins.
+- Guardian skins.
+- Cosmetic wings.
+- Auras.
+- Trails.
+- Transformation effects.
+- Victory animations.
+- Cosmetic bundles.
+- Private servers.
+
+Do not make payments necessary for enjoyable progression.
+
+Do not implement paid random rewards.
+
+Keep purchasing disabled until actual product IDs and authorization exist.
+
+## 110. Discovery and marketing
+
+After actual gameplay quality is established:
+
+- Prepare original game icons.
+- Create multiple accurate thumbnail concepts.
+- Capture actual gameplay footage.
+- Prepare a short gameplay trailer.
+- Prepare descriptions.
+- Research current Roblox discovery documentation.
+- Prepare analytics instrumentation.
+- Evaluate retention.
+
+Do not advertise an unfinished experience.
+
+Do not spend money without approval.
+
+Do not promise virality or income.
+
+---
+
+# PART XX — DEFINITIVE DEVELOPMENT MILESTONES
+
+## 111. Milestone M0 — Verify existing state
+
+Complete:
+
+- Backup.
+- Source inspection.
+- Studio inspection.
+- Existing tests.
+- Tool inventory.
+- Current screenshot evidence.
+- Requirements consolidation.
+
+Do not spend excessive time here.
+
+## 112. Milestone M1 — Polished first playable experience
+
+The first playable milestone must contain:
+
+- Beautiful Snack Village.
+- Beautiful Sunny Meadow.
+- Original animated starter monster.
+- Three elemental families.
+- Six distinct mutations.
+- At least twelve polished food types.
+- Level 1–15 progression.
+- Reliable feeding.
+- Meaningful growth.
+- Responsive movement.
+- Primary combat.
+- Elemental abilities.
+- One polished ultimate.
+- One fully functional Bramble Golem boss.
+- One guardian.
+- One earnable pet.
+- Functional inventory.
+- Functional collection.
+- Professional HUD.
+- Mobile controls.
+- Reliable respawning.
+- Save/load architecture.
+- Actual gameplay evidence.
+
+Do not mark M1 complete while its visual gate fails.
+
+## 113. Milestone M2 — Temple and dragon expansion
+
+After M1 is genuinely polished:
+
+- Expand the playable world.
+- Complete the first ancient temple.
+- Add temple gameplay.
+- Complete the first professional dragon model.
+- Implement dragon animation.
+- Add one dynamic legendary dragon boss.
+- Implement the world-event spawning system.
+- Expand exploration.
+- Add additional food discoveries.
+- Improve cooperative gameplay.
+
+This milestone must establish the final fantasy adventure identity.
+
+## 114. Milestone M3 — Expanded world
+
+Progressively implement:
+
+- Emerald Wilderness.
+- Thunder Highlands.
+- Frozen Kingdom.
+- Molten Mountain.
+- Mechanical Empire.
+- Sky Kingdom.
+- Cosmic Frontier.
+- The Devourer's Realm.
+
+Add:
+
+- Region-specific enemies.
+- Additional temples.
+- Additional dragon encounters.
+- Additional guardians.
+- Additional mutations.
+- Additional abilities.
+- Additional bosses.
+
+Complete each region's functional and visual gates before expanding unnecessarily.
+
+## 115. Milestone M4 — Full progression
+
+Complete:
+
+- Level-100 progression.
+- Twenty or more distinct mutations.
+- All six elemental families.
+- All previously requested hybrid mutations.
+- Advanced combat.
+- Advanced guardians.
+- Pets.
+- Collection mastery.
+- Environmental interactions.
+- Endgame encounters.
+- Optional prestige.
+- Complete world-event system.
+
+Preserve all previous requirements.
+
+## 116. Milestone M5 — Production hardening
+
+Complete:
+
+- Multiplayer verification.
+- Persistence verification.
+- Security verification.
+- Mobile verification.
+- Performance optimization.
+- Accessibility.
+- Economy balancing.
+- Extended gameplay testing.
+- Asset licensing documentation.
+- Regression testing.
+
+Resolve critical and major issues.
+
+## 117. Milestone M6 — Release readiness
+
+Prepare:
+
+- Original icon.
+- Accurate thumbnails.
+- Gameplay trailer.
+- Experience description.
+- Analytics.
+- Monetization configuration.
+- Private testing.
+- Release checklist.
+- Known limitations.
+- Rollback procedures.
+
+Do not publicly publish without approval.
+
+---
+
+# PART XXI — TOOL FAILURE RECOVERY
+
+## 118. General failure policy
+
+A failed optional tool must not terminate development.
+
+For every significant tool failure:
+
+1. Capture the actual error.
+2. Identify likely cause.
+3. Attempt safe correction.
+4. Retry when appropriate.
+5. Change approach after repeated failures.
+6. Use a supported fallback.
+7. Document limitations.
+8. Continue independent development.
+
+Avoid endless retries.
+
+## 119. Studio MCP failure
+
+If Studio MCP fails:
+
+- Inspect the connection.
+- Inspect current tools.
+- Verify the correct Studio instance.
+- Reconnect where supported.
+- Determine whether a fresh session is required.
+- Continue local source development if necessary.
+- Prepare supported synchronization.
+- Document the blocker.
+
+Never claim changes were installed into Studio unless verified.
+
+## 120. Blender failure
+
+If Blender or Blender MCP is unavailable:
+
+- Use supported Blender Python where available.
+- Use native Studio mesh tools.
+- Use original procedural modelling.
+- Use an authorized alternative.
+
+Temporary functional assets must be explicitly marked as temporary.
+
+Do not treat placeholders as finished production assets.
+
+## 121. Screenshot failure
+
+If gameplay screenshots are unavailable:
+
+- Investigate supported capture mechanisms.
+- Use authorized available viewport inspection.
+- Preserve functional testing.
+- Mark visual verification blocked.
+
+Never fabricate gameplay screenshots.
+
+## 122. Persistence failure
+
+If live DataStore access is unavailable:
+
+- Use isolated development adapters.
+- Test serialization.
+- Test migrations.
+- Simulate failures.
+- Test recovery.
+- Preserve live-service verification as pending.
+
+## 123. Other optional tools
+
+If ForgeGUI, Figma, cloud generation, external reference packs or other services are unavailable:
+
+- Continue using supported native workflows.
+- Do not suspend the entire project.
+- Do not purchase anything without approval.
+
+---
+
+# PART XXII — VISUAL QUALITY CONTROL
+
+## 124. Actual gameplay is the source of truth
+
+The game must be inspected in actual Roblox Studio Play mode.
+
+Do not evaluate visual quality solely through:
+
+- Source code.
+- Static configuration.
+- Model existence.
+- Generated concept art.
+- Promotional images.
+- Editing viewport screenshots.
+
+Actual gameplay must be the primary visual authority.
+
+## 125. Screenshot checkpoints
+
+Capture consistent evidence of:
+
+- Spawn plaza.
+- Main lobby.
+- Buildings.
+- Village paths.
+- Lighting.
+- Starter creature.
+- Creature close-ups.
+- All current mutations.
+- Food assets.
+- Enemy models.
+- Bramble Golem.
+- Temple exterior.
+- Temple interior.
+- Dragon models.
+- Dragon flight.
+- Boss spawning.
+- Combat.
+- Ultimate ability.
+- HUD.
+- Inventory.
+- Map.
+- Mobile interface.
+
+Maintain before-and-after comparisons.
+
+## 126. Internal quality rubric
+
+Evaluate each category honestly:
+
+- Lighting.
+- Shadows.
+- Materials.
+- Textures.
+- Terrain.
+- Environment.
+- Architecture.
+- Temple design.
+- Creature design.
+- Dragon design.
+- Enemy design.
+- Boss design.
+- Rigging.
+- Animation.
+- UI.
+- Typography.
+- Icons.
+- VFX.
+- Sound.
+- Camera.
+- Movement.
+- Combat.
+- Feeding.
+- Progression.
+- Exploration.
+- Reliability.
+- Performance.
+- Originality.
+- Overall artistic cohesion.
+
+Use a documented internal rubric.
+
+Treat numeric scores as subjective assessments.
+
+Do not automatically award high scores.
+
+Identify the weakest areas.
+
+Improve them before declaring visual readiness.
+
+## 127. Absolute visual rejection criteria
+
+Reject:
+
+- Plain sphere creatures presented as finished models.
+- Disconnected primitive limbs.
+- Cheap-looking enemies.
+- Blocky placeholder buildings.
+- Empty terrain.
+- Generic dashboard interfaces.
+- Poor typography.
+- Unreadable icons.
+- Flat lighting.
+- Excessive brightness.
+- Excessive plastic materials.
+- Static VFX.
+- Stiff animation.
+- Unanimated dragons.
+- Stationary bosses.
+- Unfinished temple geometry.
+- Repetitive environment kits without variation.
+- Inconsistent artistic direction.
+
+A small improvement over a bad previous version is not sufficient.
+
+The target is genuinely professional presentation.
+
+## 128. Continuous visual iteration
+
+For every major visual improvement:
+
+1. Capture the baseline.
+2. Identify specific weaknesses.
+3. Study appropriate references.
+4. Implement a targeted improvement.
+5. Launch actual gameplay.
+6. Inspect the result.
+7. Compare.
+8. Identify remaining weaknesses.
+9. Correct them.
+10. Retest functionality.
+11. Measure performance.
+12. Preserve the verified improvement.
+
+Repeat.
+
+Do not stop after the first visually improved screenshot.
+
+---
+
+# PART XXIII — COMPLETION RULES
+
+## 129. Quality gate statuses
+
+Use:
+
+PASS
+
+FAIL
+
+BLOCKED
+
+NOT TESTED
+
+Maintain separate gates for:
+
+- Functional correctness.
+- Visual quality.
+- Animation.
+- Combat.
+- World design.
+- Boss encounters.
+- Security.
+- Persistence.
+- Multiplayer.
+- Mobile usability.
+- Performance.
+- Accessibility.
+- Regression testing.
+
+Do not mark a blocked or untested gate as passed.
+
+## 130. Definition of finished
+
+The final game is not finished merely because it launches.
+
+The game is not finished merely because nineteen tests pass.
+
+The game is not finished merely because it looks better than its previous prototype.
+
+Completion requires:
+
+- Every required feature implemented or explicitly approved for deferral.
+- No known unresolved critical or major bugs in required functionality.
+- Professional visual presentation.
+- Meaningful exploration.
+- Beautiful environments.
+- Original polished creatures.
+- Spectacular dragons.
+- Functional temples.
+- Dynamic bosses.
+- Responsive combat.
+- Polished animation.
+- Professional UI.
+- Satisfying audio.
+- Verified core gameplay.
+- Verified security.
+- Verified multiplayer.
+- Verified persistence.
+- Verified mobile usability.
+- Measured performance.
+- Documented asset licensing.
+- Release preparation.
+
+No development process can prove the absence of every possible bug.
+
+Do not promise zero defects.
+
+Instead, rigorously test the required behavior, resolve discovered failures and report remaining limitations honestly.
+
+## 131. Permanent continuation system
+
+Store this directive in the project.
+
+Consolidate earlier requirements into the canonical registry.
+
+Update AGENTS.md to point future sessions to:
+
+- Current milestone.
+- Highest-priority task.
+- Requirements registry.
+- Visual standards.
+- Test report.
+- Knowledge vault.
+- Known failures.
+- Relevant skills.
+
+Create a concise continuation command that allows future sessions to resume without rereading the entire conversation.
+
+The project must remain understandable even after conversation history is unavailable.
+
+## 132. End-of-session reporting
+
+Report:
+
+- Actual completed changes.
+- Models created or replaced.
+- Regions improved.
+- Temples completed.
+- Dragons completed.
+- Boss systems implemented.
+- UI improvements.
+- Gameplay improvements.
+- Animation improvements.
+- Audio improvements.
+- Bugs found.
+- Bugs fixed.
+- Tests passed.
+- Tests failed.
+- Tests blocked.
+- Actual screenshots.
+- Performance measurements.
+- Current milestone status.
+- Saved place location.
+- Git checkpoint.
+- Remaining tasks.
+- Exact continuation instructions.
+
+Keep reports concise and evidence-based.
+
+Do not spend more time describing work than performing it.
+
+---
+
+# FINAL EXECUTION ORDER
+
+Execute the following priorities.
+
+### Priority 0
+
+Preserve the working project.
+
+Verify current source files, saved place, available tools and existing tests.
+
+### Priority 1
+
+Fix the most visibly unacceptable aspects of the current game:
+
+- Lighting.
+- Typography.
+- HUD.
+- Enemy models.
+- Creature models.
+- Buildings.
+- Materials.
+- Environment composition.
+
+### Priority 2
+
+Fix the actual gameplay:
+
+- Movement.
+- Camera.
+- Feeding.
+- Growth.
+- Mutation.
+- Combat.
+- Enemy behavior.
+- Boss functionality.
+- Animation.
+- Sound.
+- Ultimate ability.
+
+### Priority 3
+
+Complete and polish M1.
+
+Do not prematurely declare it complete.
+
+### Priority 4
+
+Expand the world with a beautiful ancient temple, an enormous professionally modelled dragon and a dynamic legendary boss encounter.
+
+### Priority 5
+
+Continue expanding the remaining regions, creatures, temples, dragons, bosses and progression systems according to the milestone roadmap.
+
+### Priority 6
+
+Perform extensive testing, optimization, regression verification, multiplayer validation, persistence validation and mobile validation.
+
+### Priority 7
+
+Prepare commercial release assets only after the actual game is sufficiently polished.
+
+---
+
+# ULTIMATE DIRECTIVE
+
+I want you to develop FEED IT! into an exceptional Roblox game.
+
+Not a generic simulator.
+
+Not a collection of primitive models.
+
+Not a game that looks obviously AI-generated.
+
+Not an impressive screenshot hiding broken gameplay.
+
+A real, polished, original fantasy adventure.
+
+I want players to enter a beautiful world, discover an adorable original creature, grow it into an extraordinary monster, explore enormous ancient temples, encounter gigantic dragons, witness spectacular transformations and fight powerful dynamic world bosses.
+
+I want professional lighting inspired by the craftsmanship of DOORS.
+
+Creature quality inspired by the craftsmanship of Dragon Adventures and Creatures of Sonaria.
+
+Combat quality inspired by excellent Roblox action games.
+
+Interface quality inspired by the best Roblox simulators.
+
+A cohesive original visual identity belonging entirely to FEED IT!.
+
+Make every important interaction satisfying.
+
+Make movement responsive.
+
+Make characters feel alive.
+
+Make dragons feel enormous and powerful.
+
+Make temples feel ancient and mysterious.
+
+Make enemies look professionally designed.
+
+Make bosses actually spawn, move, attack and behave correctly.
+
+Make every region worth exploring.
+
+Make typography beautiful.
+
+Make sound immersive.
+
+Make animations expressive.
+
+Make visual effects coherent.
+
+Make progression meaningful.
+
+Make performance scalable.
+
+Make the engineering reliable.
+
+Preserve every previously requested feature.
+
+Use the persistent knowledge vault.
+
+Use specialized development skills.
+
+Learn from every significant mistake.
+
+Do not repeatedly solve the same problems.
+
+Do not remove essential functionality merely to achieve passing tests.
+
+Do not fake progress.
+
+Do not claim a feature works without appropriate evidence.
+
+Do not settle for mediocre visual quality.
+
+Do not spend the entire session planning.
+
+Use the tools that are actually available.
+
+Work on the actual existing Roblox project.
+
+Continuously implement.
+
+Continuously playtest.
+
+Continuously inspect.
+
+Continuously identify weaknesses.
+
+Continuously diagnose failures.
+
+Continuously fix problems.
+
+Continuously improve the game.
+
+When session limits are reached, preserve the verified progress and exact continuation state.
+
+In the next session, resume the highest-priority unfinished task.
+
+Continue this process across development sessions until the complete product satisfies the documented requirements and quality gates.
+
+The development loop is:
+
+**RESEARCH → DESIGN → BUILD → PLAYTEST → INSPECT → MEASURE → FIND FAILURES → DIAGNOSE → FIX → RETEST → IMPROVE → SAVE → CONTINUE.**
+
+Do not respond with another development proposal instead of taking action.
+
+Connect to Roblox Studio.
+
+Inspect the existing game.
+
+Preserve the current working build.
+
+Start improving the actual experience immediately.
+
+BUILD THE GAME.
+
+MAKE IT BEAUTIFUL.
+
+MAKE IT ENJOYABLE.
+
+MAKE IT RELIABLE.
+
+MAKE IT MEMORABLE.
+
+BEGIN ACTIVE DEVELOPMENT NOW.

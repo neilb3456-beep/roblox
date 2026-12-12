@@ -1,0 +1,55 @@
+{
+  "name": "FeedIt",
+  "tree": {
+    "$className": "DataModel",
+    "$ignoreUnknownInstances": false,
+    "ReplicatedStorage": {
+      "$ignoreUnknownInstances": false,
+      "Shared": {
+        "$ignoreUnknownInstances": false,
+        "GameConfig": {
+          "$path": "src/ReplicatedStorage/Shared/GameConfig.lua"
+        },
+        "Creature": {
+          "$path": "src/ReplicatedStorage/Shared/Creature.lua"
+        },
+        "MutationDNA": {
+          "$path": "src/ReplicatedStorage/Shared/MutationDNA.lua"
+        }
+      }
+    },
+    "ServerStorage": {
+      "$ignoreUnknownInstances": false,
+      "VillageGenerator": {
+        "$path": "src/ServerStorage/VillageGenerator.lua"
+      }
+    },
+    "ServerScriptService": {
+      "$ignoreUnknownInstances": false,
+      "Bootstrap": {
+        "$path": "src/ServerScriptService/Bootstrap.server.lua"
+      },
+      "Services": {
+        "$ignoreUnknownInstances": false,
+        "ProfileStore": {
+          "$path": "src/ServerScriptService/Services/ProfileStore.lua"
+        },
+        "GameService": {
+          "$path": "src/ServerScriptService/Services/GameService.lua"
+        },
+        "BossEncounter": {
+          "$path": "src/ServerScriptService/Services/BossEncounter.lua"
+        }
+      }
+    },
+    "StarterPlayer": {
+      "$ignoreUnknownInstances": false,
+      "StarterPlayerScripts": {
+        "$ignoreUnknownInstances": false,
+        "GameController": {
+          "$path": "src/StarterPlayer/StarterPlayerScripts/GameController.client.lua"
+        }
+      }
+    }
+  }
+}

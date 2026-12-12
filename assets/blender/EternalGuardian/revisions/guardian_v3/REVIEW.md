@@ -1,0 +1,10 @@
+
+## 2026-12-12 reference-driven v3 studies
+
+Recovered the new user collage unchanged at `references/dragon/user_reference_board.png`; eight exact panel crops cover dragon head, turnaround, limbs, surface and world references. Source directive preserved as `references/user_briefs/visual-reconstruction.txt`. The collage is only 950 x 319 pixels; no full-resolution plates or exact silhouette-match score are available.
+
+Produced three grey skull studies A/B/C with separate Blender sources and nine rendered views, then a refined C skull with flatter cranial planes. Study C is the provisional foundation because its shorter muzzle and heavier jaw/brow suit a guardian, while B is too slender; none is accepted as final. Created two v3 monument studies with the reconstructed head: narrow-column A and sweeping B, each with editable `.blend`, `.glb` and seven renders. Files: `assets/blender/EternalGuardian/revisions/guardian_v3/`. Comparison sheet: `v2_v3_comparison.png`; skull sheet: `head_studies_contact_sheet.png`.
+
+GLB reimport PASS: A has 30,626 triangles, B has 28,370; both have 8 meshes and largest mesh 16,592 triangles. Both exceed the approximate 24k statue budget. Visual gate FAIL: cranial surfaces remain too smooth, brow/eye connections need sculptural integration, limbs remain too thin, and B reveals an overly tubular torso. UV layout, checker inspection, texture baking, rig and animation are NOT COMPLETE. No final variant selected. Blender reported denied writes to its user thumbnail/extension cache, but project saves, renders and reimports completed. Studio remains connected to the unrelated Untitled Experience; FEED IT import and Play verification are BLOCKED. Original unstaged asset and v2 are preserved.
+
+Next action: refine C's eye sockets, nasal/cheek transitions and mouth hinge; reconstruct shoulder/hip/limb anatomy before adding any surface detail. Use the actual recovered panels. Then compare A/B at player distance, choose a composition, complete UV/texture maps, reduce measured geometry and verify in the correct local FEED_IT place.

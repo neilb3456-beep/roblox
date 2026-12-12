@@ -1,0 +1,197 @@
+My Codex usage limit is approaching. My friend will continue developing this exact project using his own Codex account and computer.
+
+Prepare a complete, portable development handoff so his Codex can resume development without losing any previous instructions, assets, requirements or progress.
+
+Do not restart the project.
+
+## 1. Save everything
+
+Save and synchronize:
+
+- Latest FEED_IT.rbxlx.
+- All Luau source files.
+- Blender source files.
+- Generated 3D models.
+- FBX and glTF exports.
+- Textures and materials.
+- Creature rigs.
+- Animation files.
+- UI assets.
+- Sound assets.
+- Tests.
+- Development scripts.
+- Reference images.
+- Knowledge vault.
+- Project-specific Codex skills.
+- All previously supplied user prompts and master directives available to you.
+
+Ensure the saved Roblox place matches the latest source files.
+
+## 2. Create a complete continuation system
+
+Create or update:
+
+- AGENTS.md
+- MASTER_DIRECTIVE.md
+- HANDOFF.md
+- CURRENT_STATE.md
+- TASKS.md
+- BUG_TRACKER.md
+- TEST_REPORT.md
+- PERFORMANCE.md
+- GAME_DESIGN.md
+- ASSET_REGISTRY.md
+- MCP_SETUP.md
+- MONETIZATION.md
+- CHANGELOG.md
+- CONTINUE_HERE.md
+
+Preserve the complete original master directives separately.
+
+Do not replace detailed user requirements with an excessively short summary.
+
+## 3. Record every important requirement
+
+Preserve all requirements concerning:
+
+- FEED IT! feeding simulator gameplay.
+- One large accessible island.
+- Dragonhaven.
+- Giant Chinese dragon statue.
+- The Eternal Guardian monument.
+- Celestial Palace.
+- Detailed temples and buildings.
+- Waterfalls and mountains.
+- Diverse vegetation.
+- Animated NPCs.
+- Detailed creatures and food.
+- Feeding animations.
+- Evolution cinematics.
+- Fully animated Bramble Golem.
+- Longwei, the flying Chinese dragon.
+- Fire-breath animations.
+- World bosses every 900 seconds.
+- Additional legendary bosses.
+- Professional graphics.
+- Movement and combat.
+- Sound effects and music.
+- Professional UI.
+- 20, 30 and 50 Robux power-ups.
+- Developer Products.
+- Game passes.
+- Premium cosmetics.
+- Secure purchase processing.
+- Multiplayer.
+- Persistence.
+- Mobile support.
+- Performance.
+- Continuous testing and bug fixing.
+
+## 4. Make the project portable
+
+Remove unnecessary dependencies on my personal Windows username and absolute directory paths.
+
+Use relative paths or configurable environment settings where possible.
+
+Document:
+
+- Required software.
+- Installation steps.
+- Roblox Studio MCP setup.
+- Blender MCP setup.
+- ForgeMCP setup.
+- Optional free tools.
+- How to open the project.
+- How to import assets.
+- How to run tests.
+- How to save and synchronize the Roblox place.
+
+Create a safe example configuration without authentication credentials.
+
+Do not include personal API keys, OAuth tokens, passwords, cookies or Codex account credentials.
+
+My friend must authenticate using his own accounts.
+
+## 5. Prepare GitHub collaboration
+
+Inspect the existing Git repository.
+
+Preserve its commit history.
+
+Prepare an appropriate .gitignore.
+
+Identify large Blender files, textures, meshes and Roblox place files.
+
+Use Git LFS where necessary and document its requirements and storage limitations.
+
+Ensure important assets are not accidentally excluded.
+
+Check for sensitive information before committing.
+
+Create a verified development checkpoint.
+
+Prepare the repository for uploading to a PRIVATE GitHub repository.
+
+Do not make the repository public.
+
+If an authorized private remote already exists, synchronize the verified checkpoint with it.
+
+Otherwise, provide the exact steps required to create and connect a private repository.
+
+## 6. Exact continuation state
+
+Record:
+
+- Latest commit.
+- Current milestone.
+- Completed features.
+- Partially completed features.
+- Missing features.
+- Known bugs.
+- Failed tests.
+- Passed tests.
+- Untested functionality.
+- Current visual weaknesses.
+- Pending Blender assets.
+- Pending animations.
+- Current MCP limitations.
+- Exact next development task.
+
+Distinguish actual verified results from assumptions.
+
+## 7. Collaboration rules
+
+Create a workflow allowing two developers with independent Codex accounts to work on the same project.
+
+Require each developer to:
+
+- Synchronize the latest changes before starting.
+- Read AGENTS.md and CONTINUE_HERE.md.
+- Preserve all existing requirements.
+- Avoid simultaneous conflicting Roblox place edits.
+- Test changes before integration.
+- Commit verified progress.
+- Update the handoff files.
+- Push changes when finishing a session.
+
+Prevent one developer from overwriting another developer's progress.
+
+## 8. Final handoff
+
+Create a short startup prompt for my friend's Codex.
+
+Create a complete portable project archive if practical, excluding credentials, caches and unnecessary temporary files.
+
+Verify that the archive contains the actual game and necessary development assets.
+
+Prioritize saving and preserving progress before my execution limit expires.
+
+Do not spend money.
+
+Do not publish the Roblox game.
+
+Do not purchase ForgeGUI credits.
+
+Do not claim unfinished features are complete.
+
+PREPARE THE COMPLETE HANDOFF NOW.

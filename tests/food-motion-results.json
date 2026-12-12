@@ -1,0 +1,16 @@
+{
+  "environment": "Roblox Studio one-client Play, spawn view",
+  "client": {
+    "sampleSeconds": 0.35,
+    "trail2RotationDelta": 0.18151259422302247,
+    "trail2PositionYDelta": 0.01591777801513672,
+    "reducedMotionSettledRotationDelta": 0,
+    "reducedMotionSettledPositionDelta": 0
+  },
+  "server": {
+    "sampleSeconds": 0.35,
+    "trail2RotationDelta": 0,
+    "trail2PositionDelta": 0
+  },
+  "feeding": "Native E input after the motion check updated LastEat on the authoritative player."
+}

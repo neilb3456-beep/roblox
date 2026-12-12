@@ -1,0 +1,17 @@
+{
+  "results": [
+    {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"Stats\":{\"Attacks\":2,\"Recoveries\":1,\"Hits\":1,\"Moves\":19},\"Failed\":[],\"Passed\":[\"Boss pursues a living player in arena\",\"Boss telegraphs before authoritative damage\",\"Leaving the telegraph avoids damage\",\"Half health activates larger second-phase attack\",\"Leaving arena cancels warning and resets encounter\",\"Encounter timeout resets without rewards\",\"Falling below island recovers to spawn\",\"Dead players cannot feed or use abilities\",\"Death respawns safely with session progress\"]}"
+          }
+        ],
+        "isError": false
+      }
+    }
+  ]
+}

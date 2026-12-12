@@ -1,0 +1,32 @@
+{
+  "Regression": {
+    "Stats": {
+      "Attacks": 2,
+      "Recoveries": 1,
+      "Hits": 1,
+      "Moves": 23
+    },
+    "Failed": [],
+    "Passed": [
+      "Boss pursues a living player in arena",
+      "Boss telegraphs before authoritative damage",
+      "Leaving the telegraph avoids damage",
+      "Half health activates larger second-phase attack",
+      "Leaving arena cancels warning and resets encounter",
+      "Encounter timeout resets without rewards",
+      "Falling below island recovers to spawn",
+      "Dead players cannot feed or use abilities",
+      "Death respawns safely with session progress"
+    ]
+  },
+  "PhaseThree": {
+    "Passed": [
+      "Phase three starts Ancient Rupture with longer warning",
+      "Generated arms articulate during anticipation",
+      "Generated head is bound for independent motion",
+      "No damage during extended anticipation",
+      "Slam applies damage and records impact after telegraph"
+    ],
+    "Failed": []
+  }
+}

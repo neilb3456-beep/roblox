@@ -1,0 +1,173 @@
+Resume active development of FEED IT! from checkpoint `8fadda9`, or any newer verified checkpoint.
+
+The definitive master directive is already saved at:
+
+references/user_briefs/final-definitive-master-directive.txt
+
+Read AGENTS.md, TEST_REPORT.md, the current milestone, the definitive directive and relevant specialized skills.
+
+Preserve all previous requirements.
+
+Do not create another master plan. Do not repeat completed research unnecessarily. Do not spend the session reorganizing documentation.
+
+Your priority is actual game development.
+
+## 1. Verify the latest build
+
+- Open the saved FEED_IT.rbxlx.
+- Verify Studio connectivity.
+- Preserve a working backup.
+- Repeat all 19 gameplay checks, four map checks and nine boss checks because the final visual edits were not followed by a complete regression run.
+- Fix any new failures.
+
+## 2. Resolve the known outstanding defects
+
+Fix:
+
+- Unreliable arena signage.
+- Poor side-on boss camera framing.
+- Incomplete creature articulation.
+- Unfinished combat kit.
+- Missing or incomplete ultimate abilities.
+- Poor visual craftsmanship.
+- Weak enemy and environmental presentation.
+
+Do not repeatedly apply tiny cosmetic changes to fundamentally inadequate assets.
+
+Replace weak assets with substantially better original models.
+
+## 3. Make a substantial visual improvement
+
+Apply the established reference standards from DOORS, Dragon Adventures, Creatures of Sonaria, World // Zero and other previously researched games.
+
+Prioritize:
+
+- Atmospheric lighting.
+- Rich shadows.
+- Professional materials.
+- Detailed terrain.
+- Beautiful architecture.
+- Creature anatomy.
+- Enemy design.
+- Boss modelling.
+- Expressive facial animation.
+- Premium typography.
+- Custom icons.
+- Satisfying animated effects.
+
+Use Blender and other available authorized production tools where they materially improve quality.
+
+The current six-part Bramble Golem must not automatically be considered a finished production model. Inspect its geometry, anatomy, rigging, materials, movement and combat presentation. Improve or replace inadequate components.
+
+## 4. Make gameplay genuinely enjoyable
+
+Complete the core gameplay experience.
+
+Improve:
+
+- Movement responsiveness.
+- Camera behavior.
+- Feeding animations.
+- Creature growth.
+- Mutation transformations.
+- Primary attacks.
+- Elemental abilities.
+- Enemy intelligence.
+- Boss attacks.
+- Impact effects.
+- Sound effects.
+- Ultimate abilities.
+- Exploration rewards.
+
+Every action should have appropriate anticipation, animation, impact and feedback.
+
+Do not mistake functioning scripts for enjoyable gameplay.
+
+## 5. Build the fantasy adventure identity
+
+Once the immediate M1 defects are under control, begin producing the first temple and legendary dragon assets according to the definitive roadmap.
+
+Create a visually impressive ancient nature temple with sculpted pillars, monumental stairs, carved stonework, vegetation, statues, atmospheric lighting and meaningful gameplay.
+
+Create an original enormous forest dragon with proper anatomy, articulated wings, legs, neck, jaw and tail.
+
+The dragon must be professionally modelled, animated and eventually integrated into the dynamic world-boss framework.
+
+Preserve all previously planned temples, regions, dragons and bosses.
+
+Do not create a massive empty map. Expand through beautiful, dense, playable regions.
+
+## 6. Rigorously test everything
+
+Continuously execute:
+
+BUILD → PLAYTEST → INSPECT → FIND FAILURES → DIAGNOSE → FIX → RETEST → REGRESSION TEST → IMPROVE.
+
+Test actual gameplay, not just isolated scripts.
+
+Run multi-client Studio tests where supported.
+
+Test mobile touch controls.
+
+Test persistence using isolated development data.
+
+Measure FPS, frame times, memory and performance where supported.
+
+Test repeated boss spawning, deaths, respawns, mutation changes, reward processing and simultaneous combat.
+
+Never fabricate results.
+
+## 7. Enforce professional visual standards
+
+Capture actual Studio gameplay screenshots after substantial improvements.
+
+Compare them against the previously established professional references.
+
+Inspect:
+
+- Creature models from multiple angles.
+- Enemy models.
+- Boss animations.
+- Environment composition.
+- Lighting and materials.
+- UI typography.
+- Combat.
+- Ultimate effects.
+- Mobile presentation.
+
+If something still looks like an AI-generated prototype, do not mark it as finished.
+
+Change the approach and improve it.
+
+## 8. Use the execution budget intelligently
+
+Spend approximately:
+
+- 55% on actual game and asset implementation.
+- 25% on testing and debugging.
+- 15% on visual inspection and refinement.
+- 5% on documentation and handoff.
+
+Adjust when critical failures require additional attention.
+
+Avoid unnecessary refactoring, repeated research, excessive progress narration and redundant documentation.
+
+## 9. Continue until the milestone genuinely passes
+
+Do not stop simply because another set of tests passes.
+
+Do not stop after making a few decorative changes.
+
+Do not stop merely because the game launches.
+
+Continue working toward the definitive product requirements within the available execution session.
+
+If execution limits are approaching, save the verified build, commit the changes and update the exact continuation task.
+
+Do not publicly publish or purchase anything.
+
+The objective is a genuinely beautiful, enjoyable and reliable fantasy creature adventure with enormous dragons, ancient temples, dynamic bosses, professional graphics, satisfying combat and exceptional animation.
+
+The existing definitive master directive remains authoritative.
+
+START IMPLEMENTING NOW.

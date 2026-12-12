@@ -1,0 +1,31 @@
+{
+  "Passed": [
+    "Native input reached authoritative server",
+    "Three starter foods use saved sculpted meshes",
+    "Food DNA is visible in server-owned player attributes",
+    "Pure DNA rules reject invalid input and honor hybrid recipes",
+    "World regeneration preserves identity pivot",
+    "Out-of-range request grants nothing",
+    "Large food remains level gated",
+    "Atomic claim rejects duplicate and rapid consumption",
+    "Malformed and forged remote requests grant nothing",
+    "Locked and malformed travel cannot enter Meadow",
+    "All six mutations discovered by consuming foods",
+    "Upgrade charges once and enforces cap",
+    "Progression boundaries work through levels 15 and 100",
+    "Unlocked travel moves safely between stages",
+    "Six mutation abilities activate and cooldown is authoritative",
+    "Boss combo defeat pays once per contributor",
+    "Development adapter saves a detached snapshot",
+    "Failed-load profile cannot overwrite saved progress",
+    "Food respawns after server timer"
+  ],
+  "Level": 8,
+  "Failed": [],
+  "Metrics": {
+    "BossWins": 1,
+    "Rejected": 4,
+    "Feeds": 24,
+    "Mutations": 6
+  }
+}

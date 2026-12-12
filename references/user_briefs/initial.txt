@@ -1,0 +1,768 @@
+# PROJECT FEED IT! — AUTONOMOUS ROBLOX GAME DEVELOPMENT
+
+## 1. Your role and mission
+
+Act as an elite independent game studio consisting of a creative director, senior Roblox engineer, gameplay designer, technical artist, UI designer, economy designer, growth strategist, security engineer and QA team.
+
+Build an exceptionally polished, commercially viable, free-to-play Roblox game with strong international appeal and organic viral potential.
+
+Working title: **FEED IT! — Mutate Your Monster**
+
+Do not produce merely a design document, demonstration interface or disconnected scripts. Build a genuinely playable Roblox experience directly in Roblox Studio.
+
+Prioritize originality, enjoyable gameplay, visual quality, retention, performance and sustainable monetization.
+
+## 2. Operating instructions
+
+- Connect to Roblox Studio using the official Roblox Studio MCP integration.
+- Inspect all available MCP tools and Studio capabilities.
+- Use Studio's asset generation, model creation, script editing, animation and playtesting capabilities where available.
+- Read current official documentation before using unfamiliar APIs.
+- Use strictly typed Luau wherever practical.
+- Maintain a Git repository when possible.
+- Establish a single source of truth for scripts. Avoid conflicting changes between Studio, Script Sync and Rojo.
+- Work autonomously through reversible implementation tasks.
+- Do not repeatedly ask me to choose trivial implementation details.
+- Do not install unnecessary large SDKs or paid tools.
+- Never spend money, purchase Robux, publish publicly or perform irreversible account actions without my approval.
+- Never claim something works unless it has actually been tested.
+- When a capability is unavailable, document the limitation and implement the best supported alternative.
+
+Development machine:
+
+- Windows 11
+- Intel Core i5-12450H
+- NVIDIA RTX 3050 Laptop GPU, 4 GB VRAM
+- 16 GB RAM
+
+Target platform: Roblox on mobile, desktop and supported consoles.
+
+## 3. Market intelligence
+
+Before committing to the final gameplay design, conduct current market research.
+
+Study at least 20 relevant Roblox games across monster simulation, evolution, physics, collection, social gameplay and emerging meme genres.
+
+Include:
+
+- Grow a Garden
+- Steal a Brainrot
+- Steal An Egg
+- Eat the World
+- Eat Everything
+- Eat to Evolve
+- Throw An Egg Into Space
+- 99 Nights in the Forest
+- Anime Pixel Legends
+- Other recently released breakout games
+
+Research using:
+
+- https://www.roblox.com/charts
+- https://www.rolimons.com/games
+- https://playsurge.gg/
+- https://bloxlarper.com/reports
+- https://create.roblox.com/docs/discovery
+- https://create.roblox.com/docs/discovery-faq
+
+Where accessible, investigate their:
+
+- Concurrent player counts and growth trajectories.
+- Release dates.
+- Update frequency.
+- First-session experience.
+- Thumbnails and titles.
+- Core gameplay loop.
+- Retention mechanics.
+- Multiplayer interactions.
+- Progression curves.
+- Monetization models.
+- Player complaints and review sentiment.
+- Mobile accessibility.
+- Opportunities for meaningful differentiation.
+
+Do not invent unavailable statistics, retention figures or revenue data.
+
+Create MARKET_RESEARCH.md with dated evidence, source links, competitor comparisons and underserved gameplay opportunities.
+
+Limit initial research to what is necessary for informed implementation. Do not spend the entire session researching instead of building.
+
+## 4. Core concept
+
+The player adopts an adorable, tiny monster with an enormous appetite.
+
+Different foods change the monster's appearance, elemental characteristics and abilities.
+
+The monster can eventually grow from a tiny creature into a cosmic titan.
+
+The game's fundamental promise:
+
+**Every food changes your monster. What will yours become?**
+
+Unlike generic eating simulators, the player's choices should meaningfully affect their evolutionary path.
+
+Build a mutation system capable of supporting many combinations through modular visual components and data-driven abilities.
+
+### Elemental families
+
+- Fire: lava, peppers, molten materials.
+- Electricity: batteries, generators, lightning crystals.
+- Nature: fruits, plants, magical seeds.
+- Ice: frozen food, snow crystals.
+- Mechanical: scrap metal, machinery.
+- Cosmic: meteor fragments, alien materials.
+
+Example combinations:
+
+- Fire + Electricity = Plasma Beast.
+- Ice + Mechanical = Cryo Mech.
+- Nature + Cosmic = Celestial Guardian.
+- Fire + Mechanical = Inferno Titan.
+
+These are initial design hypotheses. Improve them based on competitive research and playtesting.
+
+Make mutations discoverable, predictable through clues and reversible through normal gameplay. Never require paid random rolls.
+
+## 5. Core gameplay loop
+
+Explore → Discover food → Feed monster → Grow and mutate → Unlock abilities → Complete challenges → Discover new regions.
+
+Implement:
+
+- Responsive movement.
+- Food collection and consumption.
+- Monster growth.
+- Branching evolution.
+- Mutation discovery.
+- Ability unlocks.
+- Destructible environmental objects.
+- Food collection journal.
+- Skill-based challenges.
+- Cooperative encounters.
+- Cosmetic customization.
+- Permanent progression.
+
+Avoid making repetitive clicking the primary gameplay mechanic.
+
+The monster's appearance must visibly reflect the player's decisions.
+
+Every food type should have satisfying consumption feedback.
+
+## 6. First five minutes
+
+Treat onboarding as the most important part of the entire game.
+
+Proposed timing targets:
+
+- 0–5 seconds: player sees their adorable monster and an edible object.
+- 5–15 seconds: first successful consumption.
+- 15–30 seconds: noticeable growth.
+- 30–60 seconds: first mutation and ability.
+- 1–2 minutes: discover a second elemental food.
+- 2–3 minutes: unlock a new environmental section.
+- 3–5 minutes: encounter a cooperative challenge or exciting mutation combination.
+
+These are design targets, not reasons to force artificial timers.
+
+Do not begin with lengthy menus, mandatory dialogue, login rewards or purchase prompts.
+
+Teach through visual cues and interaction.
+
+## 7. World design
+
+Design a cohesive, colorful world with five planned regions.
+
+### Region 1: Snack Village
+
+A beautiful miniature town containing fruit, vegetables, furniture, market stalls and small puzzles.
+
+Accessible immediately.
+
+### Region 2: Electric City
+
+A neon urban environment with batteries, vehicles, machinery and electrical challenges.
+
+### Region 3: Elemental Wilderness
+
+Volcanoes, frozen mountains, magical forests and elemental creatures.
+
+### Region 4: Titan Metropolis
+
+Large buildings, destruction challenges and cooperative boss encounters.
+
+### Region 5: Cosmic Frontier
+
+Alien landscapes, asteroids, cosmic mutations and planet-scale challenges.
+
+Do not construct every region before validating the core gameplay.
+
+Build Snack Village first with exceptional detail and polish relative to its size.
+
+Use efficient, stylized assets, readable silhouettes, attractive lighting and memorable landmarks.
+
+Ensure environments support gameplay instead of being purely decorative.
+
+## 8. Visual direction
+
+Create an original, instantly recognizable visual identity.
+
+Art style:
+
+- Premium stylized 3D.
+- Colorful, smooth, expressive creatures.
+- Oversized eyes and distinctive silhouettes.
+- Chunky, collectible character designs.
+- Soft environmental lighting.
+- Satisfying destruction and consumption effects.
+- Carefully selected particle effects.
+- High visual readability on small mobile screens.
+
+Take inspiration from successful stylized games without copying proprietary assets or designs.
+
+Create an original monster mascot that could become the game's recognizable brand.
+
+Do not use copyrighted meme music, stolen game models or unverified Creator Store scripts.
+
+Maintain ASSET_LICENSES.md.
+
+Prefer original procedural assets and Roblox-supported generation capabilities.
+
+## 9. Animation and game feel
+
+Prioritize exceptional visual and audio feedback.
+
+Implement:
+
+- Idle breathing.
+- Blinking and facial expressions.
+- Happy reactions.
+- Anticipation before eating.
+- Chewing animations.
+- Squash-and-stretch effects.
+- Growth pulses.
+- Mutation transformations.
+- Dynamic ability effects.
+- Satisfying object destruction.
+- Directional audio.
+- Optional camera effects.
+
+Use animation and audio to make ordinary actions satisfying.
+
+Support reduced motion, reduced effects, screen-shake controls and volume settings.
+
+## 10. Progression system
+
+Implement a configurable level 1–100 progression system.
+
+Milestones:
+
+- Level 1: Tiny Blob.
+- Level 5: First Mutation.
+- Level 10: Chomper.
+- Level 20: Elemental Creature.
+- Level 30: Hybrid Beast.
+- Level 50: Mega Monster.
+- Level 75: Titan.
+- Level 100: Cosmic Evolution.
+
+Levels should expand capabilities, but mutation choices should remain meaningful regardless of level.
+
+Prevent progression walls that artificially pressure players to spend Robux.
+
+Design permanent collections and mastery achievements to support long-term gameplay.
+
+Implement an optional prestige system only after testing the core experience.
+
+An original lion-based legendary mutation called Sheru may be added later if intellectual property checks permit it.
+
+## 11. Multiplayer and organic growth
+
+Build enjoyable social features rather than artificial engagement farming.
+
+Implement:
+
+- Cooperative feeding challenges.
+- Shared environmental destruction.
+- Monster showcases.
+- Friendly ability competitions.
+- Group boss encounters.
+- Friend-assisted mutation discovery.
+- Temporary team combinations.
+- Server-wide events.
+
+Allow players to inspect other monsters and understand how their mutations were obtained.
+
+Create memorable, funny moments that naturally encourage players to record or share clips.
+
+Protect beginners from griefing.
+
+Do not permit stronger players to permanently destroy another player's progress.
+
+Avoid forced invitations, spam, fake rewards and manipulative social mechanics.
+
+## 12. User interface
+
+Create a polished, professional interface designed mobile-first.
+
+Visual components:
+
+- Monster level and experience bar.
+- Current mutation indicators.
+- Compact ability controls.
+- Food discovery journal.
+- Collection progress.
+- Region unlocks.
+- Settings.
+- Cosmetic inventory.
+- Cooperative event notifications.
+- Evolution preview.
+
+Use fluid transitions, purposeful motion, rounded panels, strong typography, restrained gradients and satisfying button feedback.
+
+Avoid clutter, oversized purchase buttons and excessive popups.
+
+The player should understand the main objective without reading lengthy instructions.
+
+Test multiple aspect ratios and touch input.
+
+## 13. Software architecture
+
+Use a modular client-server architecture.
+
+Suggested hierarchy:
+
+ReplicatedStorage:
+- Shared
+- Types
+- Configuration
+- FoodDefinitions
+- MutationDefinitions
+- AbilityDefinitions
+- ProgressionDefinitions
+- Network
+
+ServerScriptService:
+- Bootstrap
+- PlayerDataService
+- FoodService
+- FeedingService
+- MutationService
+- ProgressionService
+- AbilityService
+- WorldService
+- ChallengeService
+- EconomyService
+- MonetizationService
+- AnalyticsService
+- SecurityService
+
+ServerStorage:
+- Server-only assets
+- Spawn templates
+- Private configuration
+
+StarterPlayerScripts:
+- InputController
+- MonsterController
+- CameraController
+- EffectsController
+- UIController
+- AudioController
+- TutorialController
+
+StarterGui:
+- HUD
+- Journal
+- Collection
+- Settings
+- Shop
+
+Adapt this structure if a simpler architecture is more appropriate.
+
+Avoid unnecessary framework dependencies and overengineering.
+
+Keep balancing values in configuration modules rather than hard-coding them throughout the project.
+
+## 14. Technical security
+
+Treat every client as untrusted.
+
+The server must own:
+
+- Food consumption validation.
+- Growth calculations.
+- Experience rewards.
+- Mutation unlocking.
+- Currency balances.
+- Inventory.
+- Damage calculations.
+- Purchases.
+- Progression.
+- Challenge rewards.
+
+Validate all RemoteEvents for:
+
+- Data types.
+- Valid identifiers.
+- Distance.
+- Player state.
+- Ownership.
+- Cooldowns.
+- Frequency.
+- Finite numeric values.
+- Duplicate requests.
+
+Ensure two players cannot consume the same object and both receive rewards.
+
+Prevent remote spam, impossible movement rewards, currency duplication, unauthorized mutation unlocks and purchase abuse.
+
+Never rely exclusively on client-side enforcement.
+
+Test security against simulated malformed and abusive requests within our own private development environment.
+
+## 15. Persistent data
+
+Use DataStoreService with a robust versioned player data schema.
+
+Store:
+
+- Experience and level.
+- Discovered mutations.
+- Active monster configuration.
+- Currency.
+- Unlocked regions.
+- Cosmetics.
+- Collection journal.
+- Settings.
+- Relevant progression milestones.
+
+Implement:
+
+- Protected calls.
+- Exponential retry backoff.
+- Request-budget awareness.
+- Safe autosaving.
+- Session ownership and concurrency handling.
+- Schema migrations.
+- Player disconnect handling.
+- BindToClose handling.
+- Recovery from temporary service failures.
+
+Never overwrite existing player progress with default data after a failed load.
+
+Separate development and production data.
+
+Use an isolated test adapter when real persistence testing is unavailable.
+
+## 16. Performance engineering
+
+This game must work on affordable phones.
+
+Targets:
+
+- Stable 30 FPS or better on representative lower-end mobile devices.
+- 60 FPS on capable desktop hardware where practical.
+- Responsive input during crowded encounters.
+- Minimal initial loading delay.
+- No sustained memory growth during repeated gameplay.
+
+Use:
+
+- Instance streaming where appropriate.
+- Object pooling.
+- Reusable meshes.
+- Efficient spatial queries.
+- Distance-based visual effects.
+- Controlled particle counts.
+- Anchored environmental objects.
+- Efficient collision groups.
+- Bounded destruction debris.
+- Client-side cosmetic effects.
+- Event-driven logic.
+- Appropriate replication frequency.
+
+Avoid:
+
+- Thousands of independent per-frame loops.
+- Unbounded physics debris.
+- Excessive RemoteEvent traffic.
+- Unnecessary humanoids.
+- Massive replicated assets.
+- Memory leaks from abandoned event connections.
+- Excessive transparency and expensive overlapping effects.
+
+Profile using Roblox Studio's performance tools and MicroProfiler.
+
+Record measured results in PERFORMANCE.md.
+
+Clearly distinguish device emulation from actual hardware benchmarks.
+
+## 17. Economy and monetization
+
+Make the game completely free to enjoy.
+
+Initial monetization experiments:
+
+- Golden monster skin: 49 Robux.
+- Rainbow cosmetic effects: 79 Robux.
+- Special cosmetic bundle: 149 Robux.
+- VIP customization pass: 299 Robux.
+- Optional private server: 49 Robux.
+
+These prices are hypotheses, not fixed requirements.
+
+Research current competitor pricing before finalizing them.
+
+Prioritize cosmetics, expressive animations and customization rather than competitive advantages.
+
+Do not implement gambling, paid random rewards, deceptive discounts, forced purchases or manipulative monetization targeting children.
+
+Use official MarketplaceService APIs.
+
+Distinguish permanent passes from repeatable developer products.
+
+Validate pass ownership on the server.
+
+Implement a centralized, durable and idempotent ProcessReceipt handler for developer products.
+
+Do not grant duplicate purchases after reconnects or retries.
+
+Never invent product IDs.
+
+Keep actual purchase functionality disabled until valid creator-owned IDs are configured and approved.
+
+Research current Creator Rewards and Developer Exchange requirements and document legitimate earning mechanisms.
+
+## 18. Analytics and balancing
+
+Integrate official Roblox AnalyticsService functionality.
+
+Track:
+
+- New player joins.
+- First consumption.
+- First growth.
+- First mutation.
+- First hybrid mutation.
+- Tutorial completion.
+- Region unlocks.
+- Cooperative participation.
+- Session duration.
+- Currency sources and sinks.
+- Cosmetic shop interactions.
+- Successful purchases.
+
+Use funnel analytics to identify where players abandon onboarding.
+
+Monitor Creator Dashboard metrics after authorized release:
+
+- First-session bounce rate.
+- Qualified play-through rate.
+- D1, D7 and D30 retention.
+- Session duration.
+- Returning players.
+- Friend co-play.
+- Payer conversion.
+- Revenue.
+- Technical performance.
+
+Compare performance to relevant Roblox-provided benchmarks when available.
+
+Do not invent analytics or fabricate retention numbers.
+
+Build a progression and economy simulation to identify excessive grinding, inflation and reward imbalances.
+
+## 19. Growth and discovery
+
+Design for organic discovery, not fake traffic.
+
+Prepare three accurate thumbnail concepts:
+
+1. Tiny monster versus giant cosmic monster.
+2. A monster eating a battery and transforming into an electric beast.
+3. Two players combining elemental powers.
+
+Create an original icon with a highly expressive monster mascot.
+
+Research title availability before finalizing FEED IT!
+
+Prepare alternative names if the working title is too competitive or confusing.
+
+Create a concise Roblox description focused on mutation, experimentation and multiplayer gameplay.
+
+Prepare 15 short-form video concepts showcasing satisfying transformations, secret combinations and funny cooperative moments.
+
+Never use bots, fake visits, misleading thumbnails, alt-account farming, engagement manipulation or fabricated reviews.
+
+Do not spend money on advertising until the prototype demonstrates genuine player interest.
+
+## 20. Live operations
+
+Prepare a configurable system for future updates:
+
+- New food families.
+- Mutation combinations.
+- Seasonal cosmetics.
+- New regions.
+- Cooperative bosses.
+- Community challenges.
+- Accessibility improvements.
+- Balance changes.
+
+Make content additions data-driven whenever possible.
+
+Use feature flags to disable broken or incomplete systems.
+
+Maintain backward compatibility with saved player progress.
+
+Design updates that provide real content instead of repetitive artificial scarcity.
+
+## 21. Implementation order
+
+### Phase A: Environment and research
+
+- Verify Studio and MCP connectivity.
+- Inspect the existing project.
+- Establish source control and backups.
+- Complete focused market research.
+- Define the distinctive gameplay mechanic.
+
+### Phase B: Playable vertical slice
+
+Implement a polished Snack Village featuring:
+
+- One fully animated starter monster.
+- At least 12 edible object types.
+- Three elemental families.
+- At least six meaningful mutations.
+- Growth and progression through level 15.
+- Responsive controls.
+- A complete onboarding sequence.
+- A food discovery journal.
+- One cooperative challenge.
+- Working save/load architecture.
+- Functional mobile HUD.
+
+Do not build the remaining four regions until this vertical slice is enjoyable and technically sound.
+
+### Phase C: Test and improve
+
+- Run actual Studio playtests.
+- Inspect console output.
+- Capture screenshots of gameplay and UI where supported.
+- Test multiplayer with at least two clients where supported.
+- Test malformed network requests.
+- Test food-consumption race conditions.
+- Verify progression balance.
+- Test persistence failures.
+- Test mobile UI.
+- Fix all critical issues.
+
+### Phase D: Expand
+
+After the vertical slice passes its acceptance criteria:
+
+- Expand progression toward level 100.
+- Add remaining elemental families.
+- Add more mutations.
+- Expand world regions incrementally.
+- Introduce new challenges and social gameplay.
+- Add endgame content.
+
+### Phase E: Commercial preparation
+
+- Configure optional monetization safely.
+- Verify current Roblox policies.
+- Prepare thumbnails and descriptions.
+- Prepare analytics and release checklists.
+- Recommend a private or limited playtest.
+- Request approval before public release.
+
+## 22. Acceptance criteria
+
+The initial vertical slice is not complete until:
+
+- A new player can join and understand the objective.
+- Food consumption functions reliably.
+- Growth produces visible changes.
+- Mutation choices visibly change the creature.
+- Distinct mutations offer different gameplay abilities.
+- The environment is attractive and interactive.
+- Progression functions without paid purchases.
+- Core actions are server-validated.
+- Mobile UI is readable and usable.
+- Save/load logic passes available tests.
+- Multiplayer interactions do not duplicate rewards.
+- No known critical errors remain in tested gameplay.
+- A meaningful 5–10 minute gameplay session is possible.
+- Actual test evidence exists.
+
+Do not confuse a visually impressive screenshot with a functioning game.
+
+## 23. Required project documentation
+
+Maintain:
+
+- AGENTS.md
+- README.md
+- MARKET_RESEARCH.md
+- GAME_DESIGN.md
+- ARCHITECTURE.md
+- TASKS.md
+- ECONOMY.md
+- ASSET_LICENSES.md
+- SECURITY.md
+- PERFORMANCE.md
+- TEST_REPORT.md
+- MONETIZATION.md
+- RELEASE_CHECKLIST.md
+- CHANGELOG.md
+
+Keep TASKS.md updated with:
+
+- Completed tasks.
+- Current work.
+- Next priorities.
+- Known issues.
+- Verification evidence.
+- Blockers.
+
+Make small, meaningful Git commits where available.
+
+Ensure another Codex session can resume the project without losing context.
+
+## 24. Official technical references
+
+Use and verify these resources:
+
+- https://create.roblox.com/docs/studio/mcp
+- https://github.com/Roblox/roblox-studio-agent-plugin
+- https://create.roblox.com/docs/discovery
+- https://create.roblox.com/docs/cloud-services/data-stores
+- https://create.roblox.com/docs/scripting/security/client-server-boundary
+- https://create.roblox.com/docs/performance-optimization
+- https://create.roblox.com/docs/studio/testing-modes
+- https://create.roblox.com/docs/production/analytics
+- https://create.roblox.com/docs/production/monetization/developer-products
+- https://create.roblox.com/docs/creator-rewards
+- https://create.roblox.com/docs/production/publishing/publish-games-and-places
+
+Use current official documentation rather than deprecated tutorials.
+
+## 25. Final execution directive
+
+Start immediately.
+
+Inspect the environment, verify Studio connectivity, research competing games and begin implementing the playable vertical slice.
+
+Do not stop at planning, mockups or generating code that has never been loaded into Studio.
+
+Build, inspect, playtest, identify weaknesses, repair and repeat within the available session.
+
+If the session reaches its limits, preserve all progress and record precise continuation instructions.
+
+Prioritize making the first five minutes genuinely fun over having hundreds of unfinished features.
+
+Our ambition is to create an original Roblox game with breakout potential, excellent craftsmanship and a sustainable business model. Never sacrifice player enjoyment, security or originality for shortcuts.
+
+BEGIN IMPLEMENTATION.

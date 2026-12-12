@@ -1,0 +1,28 @@
+{
+  "mesh_triangles_before_modifiers": 6800,
+  "bones": 20,
+  "actions": {
+    "emerge": 90,
+    "idle_breath": 72,
+    "walk": 40,
+    "turn": 24,
+    "roar": 60,
+    "punch_l": 36,
+    "punch_r": 36,
+    "punch_heavy": 48,
+    "ground_slam": 60,
+    "root_eruption": 55,
+    "rock_throw": 50,
+    "hit_react": 20,
+    "stagger": 35,
+    "enrage": 70,
+    "defeat": 90
+  },
+  "renders": [
+    "bramble_three_quarter.png",
+    "ground_slam_pose.png",
+    "walk_pose.png",
+    "defeat_pose.png"
+  ],
+  "note": "Offline articulated draft; Blender export and Roblox playback need validation"
+}

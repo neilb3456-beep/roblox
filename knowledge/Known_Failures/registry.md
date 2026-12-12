@@ -1,0 +1,14 @@
+# Verified local failures and repairs
+
+| Failure | Root cause | Avoid | Proven repair / regression evidence |
+|---|---|---|---|
+| Village rotated when regenerated in Play | ProceduralModel inherited orientation from a rotated first cylinder | A rotated first generated part with implicit pivot | Identity-oriented `GenerationOrigin` and explicit `WorldPivot` in `VillageGenerator.lua`; `StudioGameplayChecks.server.lua` asserts upright pivot; 14-check run passed |
+| Phone hint covered the action deck | Compact rules did not match descendants; default text size was also too small | Assuming a style query matches nested objects with `#Name` alone | `@Compact >> #Name` plus explicit baseline font sizes in `GameController.client.lua`; Galaxy A06 screenshot and measured bounds in `VISUAL_REVIEW.md` |
+| Duplicate remotes and empty runtime state during inspection | MCP `execute_luau` required `GameService` in a separate module cache | Requiring live gameplay modules directly from the MCP context | Temporary `Script` in the running server uses the normal module cache; `tests/StudioGameplayChecks.server.lua` passed after play restart |
+| Native Studio tool discovery returned no connected instance | Connection transport mismatch in current Codex session | Assuming the registered native namespace proves a place is connected | Official installed `StudioMCP.exe` launched over stdio via `work/studio_mcp.py`; targeted FEED_IT.rbxlx by discovered id; scripts saved and Play mode verified |
+| Spawn screenshot showed a broad green band above the sky | The back of the welcome sign at z64 intercepted camera rays in the upper viewport | Assuming the band was only a screenshot or device-inset artifact | Client `ViewportPointToRay` hit `Generated.Sign`; moved arch to z82 and regenerated; `evidence/lighting-pass-a-play.jpg` shows unobstructed sky |
+| Guardian appeared buried and partly off-screen | Follow offset was set below the HumanoidRootPart while the model pivot was at its trunk | Adjusting only model scale | Raised follow pivot to +1 stud, moved forward/right and reduced scale; actual Play comparison in `VISUAL_REVIEW.md` |
+| First visual-pass gameplay suite reported two failures | Suite expects a real E-key feed before assertions; the run omitted that precondition | Deleting the input/DNA assertions | Restarted Play, sent native `user_keyboard_input` E, checked LastEat/DNA without requiring GameService, reran unchanged 16 assertions: PASS |
+| `tools/verify.ps1` could not run under local execution policy | PowerShell script execution was restricted | Changing machine policy just for this build | `tools/verify.cmd` or direct `python tools/verify_project.py`; source/place equality check passes |
+
+These are specific observed failures, not universal rules. Source and evidence paths are relative to the project except the existing work helper, which lives in the parent workspace. `BUG_TRACKER.md` records current unresolved defects.

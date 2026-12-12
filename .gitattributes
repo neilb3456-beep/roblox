@@ -1,0 +1,11 @@
+*.lua text
+*.luau text
+*.py text
+*.md text
+*.json text
+*.toml text
+*.rbxlx binary
+*.blend binary
+*.glb binary
+*.png binary
+*.jpg binary

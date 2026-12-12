@@ -1,0 +1,906 @@
+# FEED IT! — PROFESSIONAL GAME DEVELOPMENT PIPELINE
+
+## 68. Mandatory technical reference
+
+Study this additional tutorial:
+
+https://youtu.be/afuKhenJldY
+
+Retain all four previously supplied video references and every existing master-prompt requirement.
+
+Adapt the creator's specialized development workflow to Codex rather than Claude Code.
+
+Do not purchase the creator's course or depend on obtaining their private skills.
+
+Build our own equivalent workflows using original implementations, official documentation and available tools.
+
+## 69. Fundamental architectural improvement
+
+Stop treating game development as one enormous coding task.
+
+Separate the project into specialized disciplines:
+
+- Gameplay engineering.
+- UI and UX design.
+- Environment construction.
+- 3D modelling.
+- Texturing.
+- Character rigging.
+- Animation.
+- Visual effects.
+- Sound design.
+- Quality assurance.
+- Security.
+- Performance optimization.
+- Game balancing.
+- Marketing.
+- Integration.
+
+Each discipline must have its own tools, reusable workflows, validation procedures and acceptance criteria.
+
+Codex acts as the lead developer coordinating these disciplines.
+
+Do not assume that writing Luau scripts alone will produce professional visual quality.
+
+## 70. Establish reusable Codex skills
+
+Investigate the currently supported Codex project-level skills format.
+
+Use `.agents/skills/` where supported by the installed version.
+
+Create the following specialized skills:
+
+- roblox-game-director
+- roblox-gameplay-engineering
+- roblox-ui-design
+- roblox-environment-design
+- roblox-mesh-production
+- roblox-character-rigging
+- roblox-animation
+- roblox-vfx
+- roblox-audio
+- roblox-testing
+- roblox-security
+- roblox-performance
+- roblox-economy
+- roblox-discovery
+- roblox-release-engineering
+
+Each skill should contain, where appropriate:
+
+- SKILL.md.
+- Clear name and description.
+- Activation conditions.
+- Step-by-step workflow.
+- Tested reusable scripts.
+- Reference documentation.
+- Input and output specifications.
+- Quality checks.
+- Common failure cases.
+- Recovery procedures.
+
+Keep skill descriptions concise.
+
+Load detailed instructions only when relevant.
+
+Do not create fifteen enormous documents that consume the entire context window.
+
+Create the most immediately useful skills first, then expand them alongside actual development.
+
+## 71. Self-improving engineering memory
+
+Every significant bug must become reusable engineering knowledge.
+
+When a failure occurs:
+
+1. Reproduce it.
+2. Identify the root cause.
+3. Fix it.
+4. Verify the correction.
+5. Add a regression test.
+6. Update the relevant skill with the lesson.
+7. Preserve any reusable repair script.
+
+Future sessions must avoid repeating previously solved mistakes.
+
+Maintain a known-failures registry containing:
+
+- Failure description.
+- Root cause.
+- Incorrect approach.
+- Correct approach.
+- Regression test.
+- Relevant files.
+- Verification evidence.
+
+Do not simply accumulate generic advice.
+
+Store specific, tested solutions.
+
+## 72. Professional source-control architecture
+
+Investigate integrating Rojo into the existing project.
+
+Use official documentation:
+
+https://rojo.space/docs/
+
+First inspect the current Studio place and existing source files.
+
+Preserve all working content.
+
+Create a complete backup before introducing synchronization.
+
+Use local source files as the authoritative source for gameplay scripts once migration has been verified.
+
+Suggested project structure:
+
+- src/server/
+- src/client/
+- src/shared/
+- src/shared/config/
+- src/shared/network/
+- src/shared/domain/
+- assets/models/
+- assets/textures/
+- assets/icons/
+- assets/audio/
+- assets/animations/
+- assets/vfx/
+- tests/unit/
+- tests/integration/
+- tests/regression/
+- tests/security/
+- tools/
+- references/
+- screenshots/
+- reports/
+- knowledge/
+- .agents/skills/
+
+Maintain a Rojo project configuration where appropriate.
+
+Define which instances are managed by Rojo and which remain managed by Studio.
+
+Never accidentally delete manually created maps, models or UI instances during synchronization.
+
+Do not allow Studio scripts and local source files to drift apart.
+
+If Rojo integration is blocked, preserve the current MCP-based workflow and establish explicit source synchronization procedures.
+
+## 73. Mandatory build verification pipeline
+
+Establish four primary checks:
+
+1. Project build.
+2. Automated gameplay tests.
+3. Static analysis and linting.
+4. Formatting verification.
+
+Investigate suitable compatible tools, including:
+
+- Rojo.
+- Luau CLI.
+- Lune.
+- Selene.
+- StyLua.
+- TestEZ or another suitable testing framework.
+- Git.
+- Rokit where appropriate.
+
+Verify compatibility before installation.
+
+Use existing tools first.
+
+Pin verified dependency versions where practical.
+
+Do not install unnecessary software.
+
+Create a single repeatable verification command or script that runs all supported checks.
+
+The existing project must pass its applicable baseline checks before major expansion.
+
+After each significant code change, run the verification pipeline.
+
+Never disable checks merely to obtain a successful build.
+
+## 74. Separate game rules from Roblox engine dependencies
+
+Move pure gameplay logic into independently testable Luau modules.
+
+Examples:
+
+- XP calculations.
+- Level progression.
+- Growth formulas.
+- Mutation DNA.
+- Recipe discovery.
+- Ability damage.
+- Cooldowns.
+- Currency calculations.
+- Upgrade pricing.
+- Boss rewards.
+- Inventory operations.
+- Unlock requirements.
+
+These modules should avoid unnecessary dependencies on Workspace, Players, Instances or other engine-specific services.
+
+Test them outside Studio where supported.
+
+Keep Roblox-specific integration in separate adapters and services.
+
+This allows most game rules to be verified without repeatedly launching Roblox Studio.
+
+## 75. Centralized configuration and networking
+
+Every adjustable gameplay value must live in organized configuration modules.
+
+Include:
+
+- Movement speed.
+- Jump height.
+- Growth rate.
+- Food nutrition.
+- Food respawn timing.
+- Ability damage.
+- Ability range.
+- Cooldowns.
+- Mutation requirements.
+- Boss health.
+- Enemy behavior.
+- Reward amounts.
+- Economy values.
+- Visual effect budgets.
+
+Do not scatter unexplained magic numbers throughout scripts.
+
+Maintain a centralized networking registry.
+
+Define every RemoteEvent and RemoteFunction, its purpose, allowed arguments, direction, validation requirements and rate limits.
+
+All important gameplay outcomes remain server-authoritative.
+
+## 76. Single-source UI production pipeline
+
+This is one of the most important upgrades.
+
+Create a structured UI design specification that defines:
+
+- Layout.
+- Colors.
+- Typography.
+- Spacing.
+- Icons.
+- Gradients.
+- Outlines.
+- Shadows.
+- Button dimensions.
+- Panel dimensions.
+- Anchor points.
+- Responsive behavior.
+- Animation timings.
+- Interaction states.
+
+Generate or derive from the same specification:
+
+1. Visual design previews.
+2. Actual Roblox UI instances.
+3. Responsive layout tests.
+4. UI regression checks.
+
+Do not maintain disconnected mockups that gradually become different from the actual game.
+
+Actual Studio gameplay remains the final visual authority.
+
+### Professional UI depth system
+
+Create a consistent visual treatment for interactive buttons:
+
+- Subtle offset shadow.
+- Dimensional button face.
+- Controlled gradient.
+- Upper-edge highlight.
+- Consistent outline thickness.
+- Clear icon artwork.
+- Readable text.
+- Hover and press animation.
+
+Use the treatment selectively.
+
+Avoid excessive shadows, gradients and visual noise.
+
+The interface must look like a polished Roblox game, not a website.
+
+### Automated UI checks
+
+Test every major interface at multiple viewport sizes.
+
+Check:
+
+- Overlapping controls.
+- Clipped text.
+- Off-screen elements.
+- Safe-area violations.
+- Inconsistent outline thickness.
+- Unintended borders.
+- Incorrect centering.
+- Insufficient contrast.
+- Unusable mobile touch targets.
+- Broken image references.
+- Invisible input-blocking frames.
+
+Use measured layout information wherever possible.
+
+Verify the final result inside actual gameplay.
+
+## 77. Original icon production
+
+Do not use emojis as final game icons.
+
+Create a cohesive original icon collection covering every previously requested system.
+
+Use available authorized tools, including:
+
+- Native asset-generation capabilities.
+- Figma workflows.
+- Procedural vector-style artwork.
+- Blender rendering.
+- Cloud image-generation services, only if approved.
+
+Investigate Cloudflare Workers AI and FLUX as optional tools, not mandatory dependencies.
+
+Verify current availability, licensing, quotas and pricing.
+
+Each icon must have:
+
+- Clear silhouette.
+- Consistent perspective.
+- Consistent outline treatment.
+- Transparent background where appropriate.
+- Recognizable meaning at small sizes.
+- Cohesive color palette.
+
+Generate icon contact sheets for visual inspection.
+
+Reject blurry, malformed, inconsistent or unreadable icons.
+
+Import approved assets into Studio using supported workflows.
+
+Verify that asset permissions and moderation status allow actual in-game use.
+
+## 78. Professional 3D asset pipeline
+
+Do not construct every important object from generic primitive parts.
+
+Use suitable modelling workflows for:
+
+- Starter monster.
+- Mutation body components.
+- Guardians.
+- Pets.
+- Bosses.
+- Buildings.
+- Trees.
+- Food objects.
+- Environmental decorations.
+- Weapons and ability props.
+- Portals.
+- Laboratory equipment.
+
+### Asset workflow
+
+For each major model:
+
+1. Define its gameplay purpose.
+2. Establish an original visual concept.
+3. Create or obtain a properly licensed mesh.
+4. Inspect the model from multiple angles.
+5. Correct topology and geometry problems.
+6. Optimize triangle count.
+7. Create appropriate UV mapping.
+8. Apply or bake textures.
+9. Configure scale and pivot.
+10. Configure collision.
+11. Rig the model where necessary.
+12. Import into Studio.
+13. Verify appearance during actual gameplay.
+14. Record asset provenance and performance cost.
+
+Use Blender where available for modelling, optimization, rigging and texture baking.
+
+Investigate headless Blender scripting for repeatable asset processing.
+
+Do not assume every AI-generated mesh is suitable for animation.
+
+Reject broken geometry, malformed anatomy, unusable topology and poor silhouettes.
+
+## 79. Optional cloud-based 3D generation
+
+Our development machine has:
+
+- Intel Core i5-12450H.
+- RTX 3050 Laptop GPU.
+- 4 GB VRAM.
+- 16 GB RAM.
+
+Avoid running unnecessarily large AI models locally.
+
+Investigate:
+
+- Roblox Studio native mesh generation.
+- Hi3DGen.
+- Other appropriately licensed image-to-3D tools.
+- Kaggle GPU notebooks.
+- Cloud-based mesh generation.
+
+Prefer the existing Roblox-native workflow if it provides acceptable results.
+
+Verify each model's commercial licensing, regional restrictions and current resource requirements.
+
+Do not assume free GPU quotas or API limits remain unchanged.
+
+Do not download enormous model checkpoints without approval.
+
+Do not send proprietary assets to external services without authorization.
+
+If cloud generation is unavailable, continue using procedural Blender modelling and native Studio tools.
+
+## 80. Mesh optimization and asset budgets
+
+Verify current Roblox mesh import specifications.
+
+Establish separate geometry budgets for:
+
+- Small food objects.
+- Environmental props.
+- Buildings.
+- Starter monsters.
+- Advanced mutations.
+- Guardians.
+- Bosses.
+
+Do not use the maximum supported triangle count as the default target.
+
+Use optimized meshes appropriate to their size, visibility and frequency.
+
+Where beneficial:
+
+- Decimate high-poly geometry.
+- Preserve important silhouettes.
+- Bake surface detail into textures.
+- Reuse texture atlases.
+- Simplify collision geometry.
+- Reduce material complexity.
+- Use distance-based detail.
+
+Automatically inspect imported mesh statistics where supported.
+
+Measure actual performance impact.
+
+Do not sacrifice the recognizable appearance of important characters merely to reach an arbitrary polygon target.
+
+## 81. Automated map engineering
+
+A map is not finished simply because it looks attractive.
+
+Build a map validation system using Roblox spatial queries, raycasts and appropriate navigation tools.
+
+Read actual movement characteristics from the game's configuration.
+
+Check for:
+
+- Floating structures.
+- Unreachable platforms.
+- Impossible jumps.
+- Incorrect collision.
+- Overlapping geometry.
+- Trapped players.
+- Unintended shortcuts.
+- Unreachable quest objectives.
+- Broken spawn locations.
+- Unsafe boss entrances.
+- Locked regions that can be bypassed.
+- Falls outside the map.
+- Camera obstruction.
+- Inaccessible edible objects.
+- Broken teleport destinations.
+
+Test navigation using the actual monster sizes and movement abilities.
+
+A tiny monster and a giant mutation must both remain playable.
+
+Use supported pathfinding and gameplay simulations.
+
+Automatically produce a map validation report.
+
+Fix all critical traversal failures before expanding the world.
+
+## 82. Environmental visual craftsmanship
+
+Establish an original environment art direction for FEED IT!.
+
+Use:
+
+- Stylized architecture.
+- Rounded and exaggerated shapes.
+- Intentional composition.
+- Cohesive materials.
+- Layered environmental detail.
+- Distinctive regional palettes.
+- Memorable landmarks.
+- Clear navigational paths.
+- Purposeful lighting.
+
+Build reusable modular environment kits.
+
+Create variations rather than repeating identical buildings everywhere.
+
+Use visual references to understand craftsmanship, not to reproduce copyrighted assets.
+
+Inspect the environment from:
+
+- Normal player camera.
+- Small monster perspective.
+- Large monster perspective.
+- Elevated overview.
+- Mobile viewport.
+
+Reject environments that resemble randomly scattered blocks.
+
+## 83. Reusable VFX library
+
+Build a classified library of original or appropriately licensed effect components.
+
+Categories:
+
+- Sparks.
+- Flames.
+- Smoke.
+- Lightning.
+- Shockwaves.
+- Energy beams.
+- Trails.
+- Impact bursts.
+- Ice fragments.
+- Leaves.
+- Vines.
+- Cosmic particles.
+- Transformation effects.
+- Healing effects.
+- Environmental destruction.
+
+Use these components to construct coherent ability effects.
+
+Do not create every effect from scratch.
+
+Do not import untrusted executable scripts from Creator Store assets.
+
+Inspect asset contents and remove unnecessary scripts before use.
+
+Maintain asset attribution and licensing information.
+
+### Phase-freeze visual testing
+
+Create an isolated effect-preview environment.
+
+For each major ability, inspect:
+
+- Anticipation.
+- Initial emission.
+- Mid-effect.
+- Impact.
+- Dissipation.
+
+Use deterministic preview timing, controlled emitters and supported freeze techniques where possible.
+
+Capture multiple actual effect frames.
+
+If exact particle freezing is unavailable, use controlled replay or frame capture.
+
+Verify:
+
+- Visual coherence.
+- Correct positioning.
+- Readability.
+- Appropriate duration.
+- Elemental identity.
+- No persistent particle leaks.
+- Acceptable performance.
+
+Do not rely on a single screenshot of a short-lived effect.
+
+## 84. Professional animation pipeline
+
+Build animations using structured pose and timing data where practical.
+
+Use suitable Roblox rigs, Motor6D joints, bones, AnimationControllers and Animator components.
+
+Create reusable animation systems for:
+
+- Idle.
+- Breathing.
+- Blinking.
+- Walking.
+- Running.
+- Jumping.
+- Eating.
+- Attacking.
+- Taking damage.
+- Transforming.
+- Guardian summoning.
+- Victory.
+- Defeat.
+
+Use Blender animation workflows when available and compatible.
+
+Render animation contact sheets or preview sequences.
+
+Inspect:
+
+- Body weight.
+- Anticipation.
+- Timing.
+- Follow-through.
+- Joint movement.
+- Foot sliding.
+- Clipping.
+- Loop transitions.
+- Creature personality.
+
+Do not consider an animation finished simply because joints move.
+
+Make creatures feel alive.
+
+Test animation behavior during growth, mutation changes, combat, death and respawning.
+
+## 85. Reusable audio production
+
+Build an organized audio library using authorized assets.
+
+Classify sounds by:
+
+- Eating.
+- UI.
+- Movement.
+- Impacts.
+- Elemental attacks.
+- Transformations.
+- Guardians.
+- Bosses.
+- Environmental ambience.
+- Music.
+
+Create layered sound events where appropriate.
+
+Avoid repeatedly uploading duplicate sounds.
+
+Verify current audio upload limits and permissions.
+
+Test audio volume, playback distance, concurrency and repetition.
+
+Never use unauthorized copyrighted audio.
+
+Ensure settings correctly control music and sound-effect volumes.
+
+## 86. Official Roblox Studio MCP integration
+
+The official Roblox Studio MCP is already registered in Codex.
+
+Inspect the actual available tools before assuming capabilities.
+
+Use official documentation:
+
+https://create.roblox.com/docs/studio/mcp
+
+Investigate supported operations for:
+
+- Instance inspection.
+- Script editing.
+- Asset search.
+- Mesh generation.
+- Property modification.
+- Playtesting.
+- Virtual inputs.
+- Console inspection.
+- Screenshots.
+- Open Cloud access.
+
+Prefer official supported tools over unnecessary third-party MCP servers.
+
+If the official connection fails, follow the existing recovery procedures.
+
+Only consider an independently verified third-party fallback if necessary and authorized.
+
+Do not install unknown plugins or execute untrusted code.
+
+## 87. Secure asset uploads and credentials
+
+Investigate Roblox's official MCP-based Open Cloud integration:
+
+https://create.roblox.com/docs/studio/mcp-open-cloud
+
+Prefer scoped authorization over manually managing API keys where supported.
+
+If a separate API key is genuinely required:
+
+- Explain the minimum permissions needed.
+- Ask the owner to configure it securely.
+- Use environment variables or an appropriate secret store.
+- Never request that credentials be pasted into chat.
+- Never store secrets in project files.
+- Never print secrets in logs.
+- Never commit credentials to Git.
+
+Do not request broad account permissions unnecessarily.
+
+Prepare assets locally when upload authorization is unavailable.
+
+Never publish the game, create paid products or spend money without explicit approval.
+
+## 88. Automated visual regression system
+
+Maintain consistent gameplay screenshot checkpoints.
+
+Capture the same camera angles, lighting conditions and UI states after major changes.
+
+Compare:
+
+- Before and after.
+- Reference and implementation.
+- Desktop and mobile.
+- Different creature sizes.
+- Different mutations.
+- Different effect settings.
+
+Where practical, use automated image comparison to detect unexpected visual changes.
+
+Use human-style visual assessment to judge aesthetics.
+
+Do not confuse pixel similarity with artistic quality.
+
+Never present generated concept images as actual gameplay screenshots.
+
+## 89. Full integration verification
+
+Every specialized workflow must integrate into one coherent game.
+
+For example, a new mutation is incomplete until its:
+
+- Gameplay configuration.
+- Creature model.
+- Rig.
+- Animations.
+- Icon.
+- Inventory entry.
+- Ability logic.
+- VFX.
+- Audio.
+- Unlock requirements.
+- Persistence.
+- Multiplayer behavior.
+- Performance.
+- Automated tests.
+
+are connected and verified.
+
+Do not allow separate teams or agents to produce disconnected components.
+
+Maintain a shared asset registry and interface contracts.
+
+## 90. Maximum-quality development loop
+
+For every major feature, execute:
+
+DESIGN → BUILD → VALIDATE → PLAYTEST → INSPECT → PROFILE → FIX → RETEST → SAVE.
+
+For every significant failure:
+
+REPRODUCE → DIAGNOSE → REPAIR → REGRESSION TEST → UPDATE SKILL.
+
+Use the specialized skills to improve efficiency over time.
+
+Do not repeatedly generate new implementations of systems that already work.
+
+Do not allow documentation or toolchain setup to consume the entire session.
+
+If a specialized tool is unavailable, continue with the best supported alternative.
+
+## 91. Immediate execution order
+
+Begin with the existing FEED IT! project.
+
+Do not restart it.
+
+1. Inspect current project files and Studio state.
+2. Preserve a working backup.
+3. Identify all available tools.
+4. Establish the source-control and verification pipeline.
+5. Create the initial essential Codex skills.
+6. Run a baseline Studio playtest.
+7. Identify critical gameplay and visual weaknesses.
+8. Fix critical failures.
+9. Improve the actual HUD.
+10. Improve the original monster model.
+11. Improve feeding animations and feedback.
+12. Validate Snack Village navigation.
+13. Improve mutation visuals.
+14. Run automated tests.
+15. Run actual gameplay tests.
+16. Inspect available screenshots.
+17. Fix discovered regressions.
+18. Continue toward the existing M1 milestone.
+
+Keep the previously defined first playable milestone authoritative.
+
+Additional tooling must accelerate development, not postpone gameplay indefinitely.
+
+## 92. Hardware and cost restrictions
+
+Optimize development for the existing Windows 11 laptop.
+
+Prefer cloud-based processing for expensive AI workloads when authorized.
+
+Avoid unnecessary:
+
+- Large model downloads.
+- Duplicate software installations.
+- Excessive temporary files.
+- Multiple heavy applications running simultaneously.
+- Unbounded cache growth.
+- Paid subscriptions.
+- API expenses.
+
+Use free and existing resources first.
+
+Ask before introducing significant storage requirements or paid services.
+
+## 93. Final acceptance criteria
+
+The final product must retain every previously requested feature.
+
+It must also demonstrate:
+
+- Reproducible builds.
+- Maintainable source files.
+- Automated regression testing.
+- Reusable specialized development skills.
+- Original professional-quality assets.
+- Consistent UI design.
+- Validated map navigation.
+- Polished animations.
+- Coherent visual effects.
+- Balanced sound design.
+- Reliable multiplayer.
+- Secure persistence.
+- Measured performance.
+- Actual gameplay verification.
+
+A toolchain is not the finished game.
+
+A screenshot is not proof of functional gameplay.
+
+A passing build is not proof of enjoyment.
+
+Do not declare the game finished until its actual implementation and testing justify that claim.
+
+## FINAL COMMAND
+
+Use this tutorial to transform our existing development process into a professional, specialized, self-improving Roblox game production pipeline.
+
+Preserve all previous requirements and all working progress.
+
+Do not merely create skills and stop.
+
+Use those skills to build the actual game.
+
+Continuously identify mistakes, fix their root causes, preserve the solutions and prevent regressions.
+
+Aim for exceptional visual craftsmanship and gameplay quality.
+
+Do not produce generic AI-generated environments, primitive character models, flat interfaces or unfinished mechanics.
+
+Build, test, inspect, improve and repeat.
+
+Continue until the current milestone passes every applicable quality gate or a genuine blocker requires user intervention.
+
+BEGIN ACTIVE DEVELOPMENT NOW.

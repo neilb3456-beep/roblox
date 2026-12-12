@@ -1,0 +1,9 @@
+{
+  "blender": "5.2.5 LTS",
+  "objects": 3,
+  "verts": 114,
+  "faces": 128,
+  "triangles": 224,
+  "render_exists": true,
+  "render": "smoke.png"
+}

@@ -1,0 +1,11 @@
+# FEED IT! — Mutate Your Monster
+
+**New developer:** start with [CONTINUE_HERE.md](CONTINUE_HERE.md), [HANDOFF.md](HANDOFF.md), and [CURRENT_STATE.md](CURRENT_STATE.md). The paragraphs below are historical prototype notes; the current implemented/tested status is in those handoff files and [TEST_REPORT.md](TEST_REPORT.md). The full directives are preserved under `references/user_briefs/`.
+
+Local Roblox Studio development place: `FEED_IT.rbxlx`. Nothing has been published or purchased. Open the place and press Play. Progress currently uses an isolated Studio session adapter; it resets when that server stops.
+
+Playable systems installed: Snack Village, a first Sunny Meadow challenge, 81 edible pickups across 15 food definitions, feeding and visible growth, food DNA tint, three elemental families, six mutation recipes, one harvest ability per mutation, moving Bramble Golem and two Bramblelings, one-time Meadow completion, earnable Pipseed pet and Thornheart guardian, mutation and food journals, upgrade and settings controls. The guardian gives a server-owned 8 damage bonus to ability hits after Meadow completion. The current monster is a companion to the standard avatar.
+
+Controls: normal Roblox movement; E / gamepad X / Feed button to feed; Q / gamepad Y / ability button. The Meadow gate opens at level 5. Collect its six unique seeds and defeat two Bramblelings to clear it. Boss rewards are credited once per contributor. Studio sound remains intentionally muted for background development.
+
+The visual rescue now includes seven original sculpted creature meshes, an orchard tree mesh repeated in the rebuilt village, three sculpted starter foods, a compact portrait HUD, seven illustrated navigation controls, a two-column mutation collection and a server-validated travel menu. Plaza inlay, planted edges and monument supports have been added. See `evidence/hud-pass-b-desktop.jpg`, `evidence/hud-pass-b-a06.jpg`, `evidence/village-art-pass-b-play.jpg` and `evidence/starter-food-meshes-play.jpg`, all captured from actual Studio Play. The work is still below the requested professional visual standard: buildings, twelve remaining food definitions, rigging, full combat hotbar, ability kits and ultimate remain unfinished. Live persistence, multiplayer and phone hardware performance are unverified. Nothing was purchased or publicly published.
