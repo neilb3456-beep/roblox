@@ -2,7 +2,7 @@
 local G={Attributes={Seed=17}}
 function G.OnGenerate(params,root)
  local V=Vector3.new; local rgb=Color3.fromHex
- local palette={grass=rgb("A8CC93"),cream=rgb("F4E5CC"),road=rgb("B1A3B4"),ink=rgb("5A526C"),wood=rgb("9D6D63"),leaf=rgb("72AE88")}
+ local palette={grass=rgb("719459"),cream=rgb("EFE3C8"),road=rgb("B1A3B4"),ink=rgb("5A526C"),wood=rgb("65372B"),leaf=rgb("72AE88")}
  local function p(name,size,pos,color,shape,mat)
   local a=Instance.new("Part"); a.Name=name; a.Size=size; a.CFrame=CFrame.new(pos); a.Color=color; a.Anchored=true
   a.TopSurface=Enum.SurfaceType.Smooth; a.BottomSurface=Enum.SurfaceType.Smooth; a.Material=mat or Enum.Material.SmoothPlastic
@@ -28,12 +28,67 @@ function G.OnGenerate(params,root)
   if template then
    local sculpt=template:Clone(); sculpt.Name="OrchardTree"; sculpt:ScaleTo(s*1.5)
    local _,extent=sculpt:GetBoundingBox()
-   sculpt:PivotTo(CFrame.new(x,extent.Y*.5+.5,z)); sculpt.Parent=root
+   sculpt:PivotTo(CFrame.new(x,extent.Y*.5+.5,z)*CFrame.Angles(0,x*.71+z*.39,0)); sculpt.Parent=root
    return
   end
   p("Trunk",V(0.8*s,3*s,0.8*s),V(x,1.8*s,z),palette.wood,nil,Enum.Material.Wood)
   ball("Canopy",V(4.7*s,4.1*s,4.5*s),V(x,4*s,z),palette.leaf)
   ball("CanopyLight",V(3.7*s,3.7*s,3.5*s),V(x-1*s,5.1*s,z-.5*s),rgb("98C790"))
+ end
+ -- Dragonhaven joinery. Decor has no collision or physics cost on the walkways.
+ local red,jade,brass,tile,stone=rgb("982F2B"),rgb("1F4A3D"),rgb("D8AB4B"),rgb("283A47"),rgb("B9AE99")
+ local function decor(n,size,pos,c,m,roll)
+  local a=p(n,size,pos,c,nil,m)
+  a.CanCollide=false; a.CanTouch=false; a.CanQuery=false
+  if roll then a.CFrame*=CFrame.Angles(0,0,roll) end
+  return a
+ end
+ local function lantern(x,y,z,s)
+  local center=V(x,y,z)
+  local silk=ball("VermilionSilk",V(1.55,1.95,1.55)*s,center,rgb("F45127"))
+  silk.CanCollide=false; silk.Material=Enum.Material.Neon
+  for _,k in {-1,1} do
+   decor("GiltLanternCap",V(.98,.2,.98)*s,center+V(0,k*.86*s,0),brass,Enum.Material.Metal)
+  end
+  decor("LanternCord",V(.1,1.1,.1)*s,center+V(0,1.47*s,0),palette.wood,Enum.Material.Wood)
+  decor("SilkTassel",V(.18,.76,.18)*s,center-V(0,1.31*s,0),red,Enum.Material.Fabric)
+  local glow=Instance.new("PointLight")
+  glow.Color=rgb("FFA24D"); glow.Range=9*s; glow.Brightness=.78; glow.Parent=silk
+ end
+ -- Each side of the hip roof sweeps up in three progressively steeper facets.
+ local function eaves(x,y,z,width,depth)
+  local center=V(x,y,z)
+  decor("VermilionLintel",V(width*.79,.86,depth*.56),center-V(0,.78,0),red,Enum.Material.Wood)
+  decor("GiltFascia",V(width*.8,.15,depth*.57),center-V(0,1.18,0),brass,Enum.Material.Metal)
+  for _,side in {-1,1} do
+   for _,facet in {{0,.30,0,0},{.30,.43,0,.024},{.43,.5,.024,.065}} do
+    local a,b,ya,yb=table.unpack(facet)
+    local rise=math.atan2(yb-ya,b-a)*side
+    local mid=center+V(side*width*(a+b)/2,width*(ya+yb)/2,0)
+    local span=width*math.sqrt((b-a)^2+(yb-ya)^2)+.13
+    decor("CloudEave",V(span,.6,depth),mid,tile,Enum.Material.Slate,rise)
+    decor("GiltEdge",V(span,.15,depth+.1),mid-V(0,.26,0),brass,Enum.Material.Metal,rise)
+   end
+   do
+    local face=side
+    local r=decor("HipRoof",V(width*.83,.55,depth*.58),center+V(0,depth*.145,face*depth*.234),tile,Enum.Material.Slate)
+    r.CFrame*=CFrame.Angles(face*.52,0,0)
+   end
+   decor("Bracket",V(width*.17,.48,depth*.55),center+V(side*width*.302,-1.4,0),jade,Enum.Material.Wood,side*.31)
+  end
+  decor("Crest",V(width*.86,.53,.63),center+V(0,depth*.30,0),brass,Enum.Material.Metal)
+ end
+ local function gate(x,z,y,width)
+  for _,side in {-1,1} do
+   local px=x+side*width*.31
+   decor("LacquerPillar",V(1.22,y-1,1.22),V(px,(y+1)/2,z),red,Enum.Material.Wood)
+   decor("CarvedFoot",V(2.15,1.86,2.15),V(px,1.72,z),stone,Enum.Material.Granite)
+   for _,level in {2.67,y-3,y-2.4} do
+    decor("PillarCollar",V(1.65,.28,1.65),V(px,level,z),brass,Enum.Material.Metal)
+   end
+   lantern(x+side*width*.39,y-2.65,z+1.44,1.25)
+  end
+  eaves(x,y,z,width,6)
  end
  local function house(x,z,col,roof,variant)
   variant=variant or 1
@@ -98,17 +153,28 @@ function G.OnGenerate(params,root)
  -- Identity-oriented first part keeps procedural regeneration pivots stable.
  local origin=p("GenerationOrigin",V(.1,.1,.1),V(0,0,0),palette.grass)
  origin.Transparency=1; origin.CanCollide=false; origin.CanTouch=false; origin.CanQuery=false
- -- Floating confection island with a generous, readable street plan.
- cylinder("IslandRim",V(7,228,228),V(0,-3,0),rgb("C7AD95")).Material=Enum.Material.Sandstone
- cylinder("Meadow",V(1.2,222,222),V(0,0,0),palette.grass).Material=Enum.Material.Grass
- p("MainSidewalk",V(24,.3,185),V(0,.75,0),palette.cream,nil,Enum.Material.Sandstone)
- p("CrossSidewalk",V(186,.3,24),V(0,.76,5),palette.cream,nil,Enum.Material.Sandstone)
- p("MainRoad",V(15,.3,183),V(0,.94,0),palette.road,nil,Enum.Material.Cobblestone)
- p("CrossRoad",V(184,.3,15),V(0,.95,5),palette.road,nil,Enum.Material.Cobblestone)
- for z=-80,80,12 do p("RoadDash",V(.6,.04,4),V(0,1.12,z),palette.cream); params:Pause() end
- for x=-78,78,12 do p("RoadDash",V(4,.04,.6),V(x,1.13,5),palette.cream) end
+ -- Terraced stone lanes follow the orchard, with open sightlines to the first pickup.
+ local function lane(axis,first,last,center,drift)
+  local function offset(t) return center+drift*math.sin((t-35)*.051) end
+  for t=first,last,5 do
+   local o=offset(t)
+   local slope=math.atan2(offset(t+2.5)-offset(t-2.5),5)
+   local cf=axis=="z" and CFrame.new(o,.84,t)*CFrame.Angles(0,slope,0)
+    or CFrame.new(t,.82,o)*CFrame.Angles(0,math.pi*.5-slope,0)
+   local slab=p("GardenWay",V(15.6,.45,5.55),V(0,0,0),t%3==0 and stone or rgb("C0B7A5"),nil,Enum.Material.Cobblestone)
+   slab.CFrame=cf
+   for _,side in {-1,1} do
+    local border=decor("CurbStone",V(1.15,.55,4.96),V(0,0,0),rgb("897966"),Enum.Material.Slate)
+    border.CFrame=cf*CFrame.new(side*(7.8+.17*math.cos(t)),0,0)
+   end
+  end
+ end
+ lane("z",-90,35,0,3.6)
+ lane("x",-80,75,5,4.1)
+ cylinder("CrossingCourt",V(.4,28,28),V(-3,.91,1),stone).Material=Enum.Material.Cobblestone
+ params:Pause()
  -- Arrival plaza, fountain and bespoke welcome arch.
- cylinder("Plaza",V(.5,40,40),V(0,1.1,55),rgb("EBD6BD"))
+ cylinder("Plaza",V(.5,40,40),V(0,1.1,55),rgb("CBB994")).Material=Enum.Material.Limestone
  -- Carved stone inlay gives the broad arrival platform rhythm from ground view.
  for i=1,20 do
   local angle=i*math.pi/10
@@ -127,15 +193,20 @@ function G.OnGenerate(params,root)
  -- Keep the welcome arch behind the default gameplay camera; its old back
  -- face covered the upper sky on every spawn capture.
  for _,x in {-17,17} do p("WelcomePost",V(1.5,11,1.5),V(x,6,82),palette.wood,nil,Enum.Material.Wood) end
- sign("EVERGROVE VILLAGE",V(0,12,82),35,rgb("678E7D"))
+ sign("DRAGONHAVEN",V(0,12,82),35,rgb("678E7D"))
  cylinder("FountainBase",V(1,12,12),V(0,1.7,43),palette.cream)
- local fountainWater=cylinder("FountainWater",V(.4,10,10),V(0,2.3,43),rgb("9FDEDF")); fountainWater.Material=Enum.Material.Glass
- cylinder("StatuePlinth",V(2,4.5,4.5),V(0,3,43),rgb("CFB9D6"))
- sign("FEED IT!",V(0,11,35),17,rgb("665075"))
- for _,x in {-9.5,9.5} do
-  p("MonumentPost",V(1.1,8,1.1),V(x,5.1,35),rgb("765C6F"),nil,Enum.Material.Wood)
-  p("MonumentPostCap",V(1.8,.45,1.8),V(x,9.2,35),rgb("F5D488"),nil,Enum.Material.Metal)
-  ball("MonumentLight",V(.8,.8,.8),V(x,10.2,35),rgb("FFE5A3")).Material=Enum.Material.Neon
+ local fountainWater=cylinder("FountainWater",V(.4,10,10),V(0,2.3,43),rgb("68D5C1")); fountainWater.Material=Enum.Material.Glass
+ cylinder("StatuePlinth",V(2,4.5,4.5),V(0,3,43),jade).Material=Enum.Material.Marble
+ gate(0,35,14,31)
+ sign("FEED IT!",V(0,11,36.04),16,jade)
+ for _,side in {-1,1} do
+  for i=1,3 do
+   local z=38-i*8
+   local x=side*(19+i%2*3)
+   tree(x,z,2.15+(i%2)*.46)
+   local rock=decor("GardenRock",V(4+i,2.7,3.4),V(x-side*3,.84,z+2),stone,Enum.Material.Rock,side*.24)
+   rock.Shape=Enum.PartType.Ball
+  end
  end
  -- Market stalls.
  p("MarketPatio",V(42,.4,34),V(-39,1,-31),rgb("EDDCC1"))
@@ -146,9 +217,17 @@ function G.OnGenerate(params,root)
   for k=1,8 do p("AwningStripe",V(1.05,.4,7),V(x-4+k,8.1,-31),k%2==0 and rgb("F2B08C") or palette.cream) end
   for k=1,4 do ball("DisplayFruit",V(1.2,1.2,1.2),V(x-3+k*1.3,4.8,-30),rgb("E78587")) end
  end
- sign("THE FRUIT LOOP",V(-38,10,-34),30,rgb("6B957B"))
+ sign("FRUIT MARKET",V(-38,9.3,-26),19,jade)
  house(-45,33,rgb("F0BEA1"),rgb("C47E84"),1); house(-70,30,rgb("E1CFAB"),rgb("8BA8A5"),2)
  house(-68,61,rgb("C1BCD9"),rgb("9582AD"),3); params:Pause()
+ eaves(-39,11.8,-32,38,10)
+ eaves(48,12.9,-34,33,19)
+ eaves(-39,13.5,-76,38,23)
+ eaves(82,16.8,27,46,7)
+ eaves(0,22,-97,39,10)
+ for _,x in {-54,-43,-32,-21,36,60} do
+  lantern(x,8.5,x<0 and -27 or -24,.92)
+ end
  -- Park with pond, bridges and benches.
  cylinder("PondRim",V(.6,27,27),V(47,1,41),palette.cream)
  cylinder("Pond",V(.3,24,24),V(47,1.45,41),rgb("83C4CA"))
@@ -161,11 +240,11 @@ function G.OnGenerate(params,root)
  sign("NIBBLE PARK",V(47,6,65),22,rgb("6B957B"))
  -- Power station: striped stacks, coils and neon cores.
  p("PowerPad",V(33,.6,28),V(48,1,-29),rgb("9CA3B9"))
- p("PowerBuilding",V(22,10,15),V(48,6,-34),rgb("82B8BA"),nil,Enum.Material.Brick)
+ p("PowerBuilding",V(22,10,15),V(48,6,-34),rgb("C6AF90"),nil,Enum.Material.Brick)
  p("PowerRoof",V(25,1,18),V(48,11.3,-34),palette.ink,nil,Enum.Material.Metal)
  p("PowerParapet",V(26,1.2,1.3),V(48,12,-25.5),rgb("5D6677"),nil,Enum.Material.Metal)
  for _,x in {39,57} do
-  p("PowerPilaster",V(1.6,10.5,1.2),V(x,6,-25.9),rgb("D1D3C7"),nil,Enum.Material.Sandstone)
+  p("PowerPilaster",V(1.6,10.5,1.2),V(x,6,-25.9),red,nil,Enum.Material.Sandstone)
   p("PowerWindow",V(3.2,4,.4),V(x,7,-25.1),rgb("A8DFD9"),nil,Enum.Material.Glass)
   p("PowerWindowBar",V(.3,4,.5),V(x,7,-24.8),rgb("5D6677"),nil,Enum.Material.Metal)
  end
@@ -180,7 +259,7 @@ function G.OnGenerate(params,root)
  sign("FIZZWORKS",V(48,9,-42),22,palette.ink)
  -- Laboratory with a round reactor and edible experiment trays.
  p("LabPad",V(36,.5,29),V(-39,1,-71),palette.cream)
- p("Lab",V(29,11,19),V(-39,6.5,-76),rgb("C9BFD7"),nil,Enum.Material.Brick)
+ p("Lab",V(29,11,19),V(-39,6.5,-76),stone,nil,Enum.Material.Brick)
  p("LabRoof",V(32,.8,22),V(-39,12.4,-76),rgb("6E638C"),nil,Enum.Material.Slate)
  p("LabCornice",V(32,.7,1.1),V(-39,11.8,-65.8),rgb("F0DBB8"),nil,Enum.Material.Sandstone)
  for _,x in {-51,-27} do
@@ -236,18 +315,7 @@ function G.OnGenerate(params,root)
  sign("SUNNY MEADOW",V(0,19,-93),32,rgb("6F8E99"))
  sign("LEVEL 5  /  FIRST ADVENTURE",V(0,12,-93),28,rgb("8F819C"))
  -- Aetherwild's wooded saddle joins the village and meadow into walkable land.
- -- Overlapping round shelves keep the coast irregular without a fragile mesh.
- for _,shelf in {
-  {"WhisperwoodShelf",125,0,158},
-  {"WhisperwoodNorth",122,-77,114},
-  {"DragonspireFoothill",173,-82,92},
- } do
-  cylinder(shelf[1].."Rim",V(7,shelf[4]+4,shelf[4]+4),V(shelf[2],-3.3,shelf[3]),rgb("A58E77")).Material=Enum.Material.Sandstone
-  cylinder(shelf[1],V(1.2,shelf[4],shelf[4]),V(shelf[2],0,shelf[3]),rgb("78A77A")).Material=Enum.Material.Grass
- end
- -- Sunny Meadow is the first adventure district of the same island.
- cylinder("MeadowIslandRim",V(8,148,148),V(230,-4.5,0),rgb("A88568"))
- cylinder("SunnyMeadow",V(1.3,144,144),V(230,0,0),rgb("95C482"))
+ -- Ground and coastline are authored by tools/BakeDragonhaven.luau.
  for i=1,18 do
   local x=83+i*7
   local z=math.sin(i*.7)*2.7
@@ -351,14 +419,13 @@ function G.OnGenerate(params,root)
  -- Boundary planting, clustered flowers, street lamps.
  local random=Random.new(params.Attributes.Seed)
  for i=1,36 do
-  local a=i*math.pi*2/36; tree(math.cos(a)*101,math.sin(a)*101,.8+random:NextNumber()*.5); params:Pause()
+  local a=i*math.pi*2/36; if i%9~=0 then tree(math.cos(a)*101,math.sin(a)*101,1.35+random:NextNumber()*1.6) end; params:Pause()
  end
  for _,pos in {V(-23,0,48),V(26,0,69),V(-25,0,20),V(68,0,68),V(-65,0,-4),V(27,0,-48),V(-68,0,-48)} do tree(pos.X,pos.Z,1) end
  for _,z in {-55,-15,25,70} do
   for _,x in {-12,12} do
    p("LampPost",V(.45,7,.45),V(x,4.5,z),palette.ink)
-   local globe=ball("LampGlobe",V(1.6,1.6,1.6),V(x,8.3,z),rgb("FFF0C3")); globe.Material=Enum.Material.Neon
-   local light=Instance.new("PointLight"); light.Color=rgb("FFDEAA"); light.Brightness=.7; light.Range=13; light.Shadows=false; light.Parent=globe
+   lantern(x,7.1,z+.71,.76)
   end
  end
  for i=1,34 do

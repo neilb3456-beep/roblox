@@ -1,0 +1,11 @@
+{
+  "Passed": [
+    "Arrival and return portals land on solid meadow",
+    "All six seed pickups sit above reachable ground",
+    "Central walking route has no solid head-height blockage",
+    "Monster growth leaves free space at meadow spawn",
+    "Village and meadow share a safe walkable crossing",
+    "Crossing respects level gate and changes district"
+  ],
+  "Failed": []
+}
