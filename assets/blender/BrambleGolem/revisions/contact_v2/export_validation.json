@@ -1,0 +1,48 @@
+{
+  "importer_only": [
+    "Icosphere"
+  ],
+  "bones": 29,
+  "meshes": 68,
+  "actions": [
+    "defeat",
+    "emerge",
+    "enrage",
+    "ground_slam",
+    "hit_react",
+    "idle_breath",
+    "punch_heavy",
+    "punch_l",
+    "punch_r",
+    "roar",
+    "rock_throw",
+    "root_eruption",
+    "stagger",
+    "turn",
+    "walk"
+  ],
+  "triangles": 7192,
+  "missing_uv": [],
+  "out_of_bounds_uv": 0,
+  "zero_area_uv": 0,
+  "unweighted_vertices": 0,
+  "contact_frames": [
+    34,
+    35,
+    36,
+    37,
+    38
+  ],
+  "feet_max_drift": 0,
+  "min_world_z": -1.6987323760986328e-06,
+  "impact_z": [
+    -2e-06,
+    -1e-06
+  ],
+  "clearance_at_peak": [
+    6.835384,
+    6.835384
+  ],
+  "samples": 60,
+  "source_fps": 30
+}

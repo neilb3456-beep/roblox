@@ -1,0 +1,22 @@
+{
+  "clip": "ground_slam", "fps": 30, "loop": false,
+  "angles": "degrees around character X relative to parent, converted to bone-local XYZ",
+  "interpolation": "smooth trapezoidal anticipation, fast descent, held contact, rebound",
+  "columns": ["frame", "spine", "upperArm", "forearm", "head", "fingers"],
+  "poses": [
+    [1,0,0,0,0,0],
+    [9,15,-10,-8,-10,9],
+    [22,-14,-111,-26,13,27],
+    [26,-16,-118,-21,16,28],
+    [30,-8,-83,-22,5,25],
+    [33,25,-34,-5,-19,15],
+    [34,39,-39,5,-27,7],
+    [38,39,-39,5,-27,7],
+    [44,25,-32,-10,-18,4],
+    [55,4,-5,1,-4,1],
+    [60,0,0,0,0,0]
+  ],
+  "events": {"anticipation": 1, "telegraph": 9, "descent": 27, "contact": 34,
+             "sound": 34, "dustRing": 34, "recover": 39, "ready": 60},
+  "integration": "Offline proposal only. Stretch anticipation to match the authoritative warning duration. Trigger contact, sound, and ring on the server impact timestamp."
+}
