@@ -1,5 +1,13 @@
 # Visual review — actual frames only
 
+## Dragonhaven Reborn • visual gate FAIL
+
+See evidence/reborn_before.jpg, reborn_light.jpg, reborn_gate1.jpg (buried paths), reborn_gate2.jpg (corrected), reborn_island.jpg and dragonhaven_feed.jpg. The warm courtyard, eaves and peaks read clearly. The trees repeat and the skyline is pointed. The battery stacks, sign placement, simplified roof forms and one-piece companion need more work. No dragon approval. The source board remains private. No new reference-video assessment.
+
+Phone simulation comparisons are a06_reborn_initial.jpg vs a06_reborn.jpg and a06_boss_before.jpg vs dragonhaven_mobile_boss.jpg. The 705×280 safe viewport now separates objective, hotbar and action deck. Menu and mutation captures in a06_nav.jpg and a06_journal.jpg. Tablet simulation is dragonhaven_tablet.jpg. These are Studio captures. Physical device behavior remains unverified.
+
+Subjective review on these captures, out of ten. HUD 6, typography 6, icons 5, colors 7, composition 6, models 5, lighting 6, combat effects 4, camera 6, readability 7, originality 6, mobile 6, cohesion 6. Motion quality needs a recorded sequence.
+
 2026-12-12 handoff inspection: a fresh Studio Play spawn frame after the pending house patch shows readable HUD and entry sign with no obvious central overlap at the sampled desktop viewport. The scene still reads as a prototype with flat open ground, repetitive trees and primitive architecture; visual gate remains FAIL. The first Blender Workbench preview showed a severe neck spike, which was fixed. Current `EternalGuardian_front.png`, `EternalGuardian_side.png` and `EternalGuardian_three_quarter.png` are **model draft previews**, not gameplay evidence. The head and body surface still look too simple for the signature landmark; visual asset gate remains FAIL.
 
 2026-12-12 connected island pass: [`aetherwild-2026-12-12-play.jpg`](evidence/aetherwild-2026-12-12-play.jpg) is the actual spawn-camera Play frame with the M1/E/R/F hotbar and Evergrove HUD. [`aetherwild-overview-2026-12-12-play.jpg`](evidence/aetherwild-overview-2026-12-12-play.jpg) is an elevated actual Play capture of the new walkable saddle, forest, stone crossing and sanctuary ruins. The route is visibly continuous and game objects exist, but the coastline still reads as three joined circles, the forest and meadow are thin, the temple is rudimentary, architecture lacks detailed silhouettes, and the normal avatar dominates. Hotbar slots are legible but their glyphs and materials need professional art. No visual quality gate passes. These frames are Studio captures, not generated promotional art.

@@ -1,5 +1,11 @@
 # Continuation instructions
 
+## Dragonhaven Reborn • 12 December 2026
+
+Current gameplay commit **f1e1cf1** on public **dev/codex-assets**, verified against GitHub. Owner-only source lineage **6d4b3ae** on dev/owner-production. Fetch before editing. Older notes below are historical. The public branch has separate ancestry to protect restricted reference boards. Never push private history. See [collaboration](COLLABORATION.md), [current production notes](knowledge/Production_Pipeline/Dragonhaven.md) and [latest brief](MASTER_DIRECTIVE.md).
+
+Open FEED_IT.rbxlx. Dragon art remains deferred. The first priority is to rerun StudioGameplayChecks with an active rendered client, press E and verify LastEat before starting the temporary Script. Review tests/dragonhaven-studio.json. Then check compact menus, the arena and multiplayer world rewards. The new Bramble GLB is offline only. Visual and release gates remain open.
+
 ## SyphoDev Roblox AI Skills (Codex)
 
 The upstream SyphoDev skill collection is vendored at `third_party/SyphoDev-roblox-ai-skills/` and its Codex-discoverable copies are under `.agents/skills/`. Upstream agent briefs are preserved in `.agents/upstream-agents/`; they are Claude-oriented source definitions, not executable Codex agent configuration. Read `docs/SKILL_COMPATIBILITY.md` before using their scripts or workflow. Use the existing FEED IT architecture and project-specific skills first; load an upstream skill only for its relevant craft workflow. Do not run installers, download dependencies, upload/publish assets, or invoke paid services without the explicit authorization described in project directives. Kaggle is prohibited for this project. Keep `LOCAL.md`, credentials and machine-specific paths out of commits.

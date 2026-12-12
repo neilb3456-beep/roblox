@@ -1,5 +1,11 @@
 # Continue here
 
+## Dragonhaven Reborn • 12 December 2026
+
+Current gameplay commit **f1e1cf1** on public **dev/codex-assets**, verified against GitHub. Owner-only source lineage **6d4b3ae** on dev/owner-production. Fetch before editing. Older notes below are historical. The public branch has separate ancestry to protect restricted reference boards. Never push private history. See [collaboration](COLLABORATION.md), [current production notes](knowledge/Production_Pipeline/Dragonhaven.md) and [latest brief](MASTER_DIRECTIVE.md).
+
+Open FEED_IT.rbxlx. Dragon art remains deferred. The first priority is to rerun StudioGameplayChecks with an active rendered client, press E and verify LastEat before starting the temporary Script. Review tests/dragonhaven-studio.json. Then check compact menus, the arena and multiplayer world rewards. The new Bramble GLB is offline only. Visual and release gates remain open.
+
 1. Open `HANDOFF.md`, `MASTER_DIRECTIVE.md`, `AGENTS.md`, and `CURRENT_STATE.md`. Read the full latest brief at `references/user_briefs/legendary-evolution-definitive-full-production-directive.txt`.
 2. Pull the latest private repository changes before editing. Confirm `git status` and the commit recorded in `CURRENT_STATE.md`. Do not overwrite another developer's uncommitted place.
 3. Open `FEED_IT.rbxlx` in Roblox Studio and enable Studio MCP. Discover its current Studio ID. Run `python tools/verify_project.py` to check all nine mapped Luau sources against the saved place.

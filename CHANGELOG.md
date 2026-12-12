@@ -1,5 +1,7 @@
 # Changelog
 
+Dragonhaven Reborn • 7008c1b public intake, fb2d8f9 lighting, f40c138 material kit, 4f8d608 Bramble contact V2, 882d16b terrain and paths, f1e1cf1 scheduler, bite motion, camera and compact layout. See TEST_REPORT.md for actual results.
+
 ## 2026-12-12 — portable handoff checkpoint
 
 - Preserved all available pasted directives and the supplied stone-golem image in the project.

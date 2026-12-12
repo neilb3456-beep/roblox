@@ -20,3 +20,6 @@ Created a separate deterministic source and editable model under `assets/blender
 BrambleGolem draft • assets/blender/BrambleGolem • 69 meshes, 6,880 triangles, 20 bones, 15 actions reimported. 28 meshes lack UVs. Slam contact needs work. No Studio import.
 
 BrambleGolem revisions/contact_v2 • verified GLB 68 meshes, 7,192 tris, 29 bones, 15 actions. Contact checked only for slam. Painted UV atlas and Studio import pending.
+
+Bramble contact_v2 • project art worker • BrambleGolem_v2.blend, revise.py, check.py, BrambleGolem_v2.glb. 7 materials, 68 meshes, 7192 triangles, 29 bones, 15 actions. Original procedural work. See ANIMATION_REGISTRY.md. Painted atlas, UV overlap inspection, art approval, import and playback remain open.
+Material kit • project materials worker • assets/materials/build.py and catalog.json. Twelve original sets with four maps each. Studio application pending permission.

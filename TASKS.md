@@ -1,5 +1,11 @@
 # Current tasks — 2026-12-12
 
+## Dragonhaven Reborn • 12 December 2026
+
+Current gameplay commit **f1e1cf1** on public **dev/codex-assets**, verified against GitHub. Owner-only source lineage **6d4b3ae** on dev/owner-production. Fetch before editing. Older notes below are historical. The public branch has separate ancestry to protect restricted reference boards. Never push private history. See [collaboration](COLLABORATION.md), [current production notes](knowledge/Production_Pipeline/Dragonhaven.md) and [latest brief](MASTER_DIRECTIVE.md).
+
+Open FEED_IT.rbxlx. Dragon art remains deferred. The first priority is to rerun StudioGameplayChecks with an active rendered client, press E and verify LastEat before starting the temporary Script. Review tests/dragonhaven-studio.json. Then check compact menus, the arena and multiplayer world rewards. The new Bramble GLB is offline only. Visual and release gates remain open.
+
 Handoff priority: `CONTINUE_HERE.md` and `CURRENT_STATE.md` record the exact cross-computer continuation. The pending village source was deployed, rebuilt and saved with 9/9 parity; fresh map Play checks passed 6/6. The Eternal Guardian draft's neck was fixed and the 7-mesh GLB re-import passed, but its visual quality remains below the landmark target. Next: improve its anatomy/surface, obtain Studio asset-upload permissions and integrate it. Repeat gameplay, combat and boss suites after further map work. Keep Dragonhaven, Longwei, the 900-second boss cycle, animation and monetization as open requirements.
 
 Current saved checkpoint: four-slot combat and first connected Aetherwild crossing. Next highest-priority work is a genuine island art pass: replace the visible circular coast seams, add varied dense forest, improve village buildings, create a memorable mountain/temple landmark, and inspect from the default camera and elevated Play view. Keep the six passing crossing checks and 19/9 gameplay/boss regressions. After geography, improve food/creature articulation, then Longwei and the 15-minute encounter system. ForgeMCP 3D costs 60 credits against 30 available; use native/procedural/Blender alternatives unless credits change. Do not spend or publish. Detailed evidence and open quality gaps are in `TEST_REPORT.md` and `VISUAL_REVIEW.md`.

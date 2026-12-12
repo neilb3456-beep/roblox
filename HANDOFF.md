@@ -1,5 +1,11 @@
 # Portable development handoff
 
+## Dragonhaven Reborn • 12 December 2026
+
+Current gameplay commit **f1e1cf1** on public **dev/codex-assets**, verified against GitHub. Owner-only source lineage **6d4b3ae** on dev/owner-production. Fetch before editing. Older notes below are historical. The public branch has separate ancestry to protect restricted reference boards. Never push private history. See [collaboration](COLLABORATION.md), [current production notes](knowledge/Production_Pipeline/Dragonhaven.md) and [latest brief](MASTER_DIRECTIVE.md).
+
+Open FEED_IT.rbxlx. Dragon art remains deferred. The first priority is to rerun StudioGameplayChecks with an active rendered client, press E and verify LastEat before starting the temporary Script. Review tests/dragonhaven-studio.json. Then check compact menus, the arena and multiplayer world rewards. The new Bramble GLB is offline only. Visual and release gates remain open.
+
 ## Start on another computer
 
 1. Obtain the private Git repository or the portable archive plus `FEED_IT-history.bundle`. Keep the repository private. Run `git lfs install` only if future commits introduce LFS-tracked assets; this checkpoint does not require LFS.

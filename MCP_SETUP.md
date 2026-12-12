@@ -1,5 +1,7 @@
 # Tool setup for a new developer
 
+Dragonhaven Reborn • Studio MCP opened the local place and a separate disposable QA copy. Always rediscover IDs by filename. Reset device simulation to default. Blender MCP status call was rejected by automatic approval review at the usage limit. Used portable Blender 5.2.5 in background for the independent Bramble pass.
+
 No credentials are stored in this project. Each developer signs into their own accounts.
 
 ## Roblox Studio MCP

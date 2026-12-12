@@ -1,5 +1,7 @@
 # FEED IT! — Legendary Evolution
 
+Dragonhaven • The original SnackVillage identifier remains stable. Follow the snack trail from the lantern gate. Collect DNA and evolve, unlock Sunny Meadow, then join Bramble in the arena. A server-relative 15-minute event promotes the beginner encounter without removing earned damage. No economic or purchase changes.
+
 The latest full binding art/gameplay brief is `references/user_briefs/legendary-evolution-definitive-full-production-directive.txt`; see `MASTER_DIRECTIVE.md` for the preserved directive index. Dragonhaven, the Eternal Guardian, Celestial Palace, Longwei and timed world bosses are target requirements, not implemented features at this checkpoint.
 
 ## Current world direction — 2026-12-12

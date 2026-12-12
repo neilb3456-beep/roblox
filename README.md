@@ -1,5 +1,7 @@
 # FEED IT! — Mutate Your Monster
 
+The current shared development branch is **dev/codex-assets**. See [Continue here](CONTINUE_HERE.md). The older main ZIP is historical. [Dragonhaven in Studio Play](evidence/dragonhaven_feed.jpg) • [Mobile boss retest](evidence/dragonhaven_mobile_boss.jpg) • [Development skills by SyphoDev](https://www.youtube.com/@SyphoDev).
+
 **New developer:** start with [CONTINUE_HERE.md](CONTINUE_HERE.md), [HANDOFF.md](HANDOFF.md), and [CURRENT_STATE.md](CURRENT_STATE.md). The paragraphs below are historical prototype notes; the current implemented/tested status is in those handoff files and [TEST_REPORT.md](TEST_REPORT.md). The full directives are preserved under `references/user_briefs/`.
 
 Local Roblox Studio development place: `FEED_IT.rbxlx`. Nothing has been published or purchased. Open the place and press Play. Progress currently uses an isolated Studio session adapter; it resets when that server stops.

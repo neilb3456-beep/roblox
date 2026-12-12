@@ -1,5 +1,7 @@
 # Boss registry — 2026-12-12
 
+Bramble has a 420 HP beginner form between events and 840 HP world form every 900 seconds with a 180-second window. See knowledge/Production_Pipeline/Dragonhaven.md for clock rules and remaining gates. Existing generated segments remain the runtime boss.
+
 | Boss | Role | Status | Verification |
 |---|---|---|---|
 | Bramble Golem | Introductory regional boss | Implemented prototype | Fresh single-client Studio boss suite 9/9; art and camera still need work |

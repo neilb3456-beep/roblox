@@ -1,5 +1,12 @@
 # Bugs and repairs
 
+## Dragonhaven Reborn defects
+
+- P1 OPEN. In a new native-E run, FeedItQAResult failed initial XP and DNA. Additional attempts showed camera viewport 1×1. Rendering or input focus suspected. Recheck on an active viewport. Do not substitute S.Feed for native E.
+- P1 FIXED in the A06 simulation. At 705×280 safe area, boss and objective overlapped the hotbar. Repositioned the top panels, reduced the bottom deck and added a two-row menu. Opened the mutation panel. Smaller screens still need checks.
+- P2 FIXED in the same simulation. World join entered the electric orchard with the camera facing away. Land along the arena axis, wait for replication and reset camera yaw over two render steps. No camera override with Reduced Motion.
+- P2 OPEN. Tablet close approach still crowds the boss nameplate. Long-range recovery envelope excludes the new scenery. Art and bounds need a further pass.
+
 2026-12-12 B022 (P1 asset, PARTIALLY FIXED): the first Blender Eternal Guardian draft had a tall neck spike caused by accumulating the neck offset from the previous point rather than a fixed base. Corrected the source and regenerated front/side/three-quarter views; the spike is gone. The face and body surface still look too simple for the required landmark, so the visual defect remains OPEN. GLB re-import in Blender passed, but Studio import is blocked by missing asset scopes and upload-folder approval.
 
 2026-12-12 B019 (P1 map, FIXED): first connected-island traversal test found a Sunstone at x=192 blocking the path. The Meadow sunstone placement now offsets any stone near the crossing; same six map checks pass in fresh Play. B020 (test isolation, RESOLVED): running map and gameplay QA in the same Play session invalidated the native-E feed precondition (17/19); a fresh session with verified E feed passed 19/19. The same mixed session's boss test missed one hit (8/9); a fresh boss session passed 9/9. Keep these suites isolated. B021 (P1 visual, OPEN): elevated Play view still shows connected circular shelves, sparse vegetation and unfinished temple/architecture. B005 visual rejection remains open.

@@ -1,5 +1,7 @@
 # FEED IT knowledge index
 
+Start with [Dragonhaven Reborn](Production_Pipeline/Dragonhaven.md) for the shared branch, terrain reproduction, tests and remaining art work.
+
 Read this before repeating research or applying a previously failed method. Keep findings brief, attributed, and tied to a concrete game decision.
 
 - [Known repairs](Known_Failures/registry.md): procedural pivot, phone UI rules, runtime module cache, Studio connection.

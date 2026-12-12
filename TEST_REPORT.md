@@ -1,5 +1,11 @@
 # Test report — 2026-12-12
 
+## Dragonhaven Reborn • mixed results
+
+See tests/dragonhaven-studio.json. Local Studio Play, one client. Across separate runs before the final landing and compact layout refinements, 65 checks passed across eight suites. Gameplay 19, map 6, world timing 7, boss 9, combat 6, meadow 9, traversal 4, final phase 5. Phase result was read manually from BramblePhaseThreeQA after the polling helper looked for the wrong name. The first input run failed two preconditions when the key request omitted Client. A rendered retry succeeded with native E, LastEat and DNA 0.25. Later repeat after the last client edits had 17/19 with the two input-dependent assertions failing again. The next two attempts reported 1×1 client viewports with no LastEat and no registered input. These are unresolved. Final clock 7/7 and traversal 4/4. All 81 pickups clear terrain. Saved source parity 9/9. No test Script shipped.
+
+WorldClock uses controlled time in a separate Play server. Native Join Battle click verified via accelerated announcement and arrival. The real 15-minute soak, multi-client behavior, live persistence, controller and physical phones are NOT TESTED. Rojo, Selene and StyLua BLOCKED. No claim of a full passing final suite.
+
 Handoff checkpoint after pending village architecture source was deployed and the place saved: `tools/verify_project.py` PASS, all 9 mapped sources match `FEED_IT.rbxlx`; village generation error empty; fresh single-client Studio Play `tests/MapValidation.server.lua` **6/6 PASS**. The spawn was visually inspected in actual Play and remains below the visual quality gate. Prior gameplay/combat/boss results below remain historical for this new village-art save; they were not rerun in this handoff. Blender Eternal Guardian preview is not Studio gameplay evidence.
 
 Blender asset check after neck repair: background export completed; clean GLB re-import into Blender 5.2.5 LTS reported **7 mesh objects, 7 materials, 20,094 triangles**, dimensions **12.95 × 14.57 × 27.35 m**. Three review renders were inspected. This validates a local file, not Roblox compatibility or in-game appearance; Studio import remains BLOCKED on asset scopes and upload approval.

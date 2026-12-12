@@ -1,5 +1,9 @@
 # Observed performance
 
+## Dragonhaven Reborn
+
+The terrain bake reported 129,976 cells. Studio generation reported 1,401 village descendants, up from 1,056. Mobile safe UI measured 705×280 in Galaxy A06 simulation and 1080×752 on simulated iPad 9. The late 1×1 hidden viewport invalidates rendering benchmarks. No valid FPS or hardware result. Profile draw calls, frame time and memory with visible rendering before enabling streaming. Keep streaming off while client code assumes distant pickups and boss replicas are present.
+
 2026-12-12 handoff: the rebuilt village returned 1,061 `FeedItWorld` descendants and an empty GenerationError. This is an instance count only. No FPS, memory, network, mobile device or extended-session measurement was performed for this save. Performance gate remains NOT TESTED.
 
 2026-12-12 connected Aetherwild pass: generator returned an empty GenerationError and 949 descendants in `FeedItWorld` after regeneration. This is an instance count, **not** an FPS, memory or mobile performance benchmark. New land/forest and four-slot combat effects have no measured device frame time yet. Performance gate remains **NOT TESTED** for this saved revision.
