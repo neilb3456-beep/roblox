@@ -1,0 +1,206 @@
+{
+  "WetFlagstone": {
+    "swatch": "#B9AE99",
+    "baseMaterial": "Slate",
+    "studsPerTile": 12,
+    "roughness": 0.35,
+    "metalness": 0,
+    "meanRoughness": 0.35,
+    "meanMetalness": 0.0,
+    "maxNormalError": 0.00572,
+    "wrapMismatchPixels": 0,
+    "sha256": {
+      "ColorMap": "ccf7095592566beb9a497656811730e95563e70cf9f31a9d461ba6151e749d91",
+      "NormalMap": "b1651f1f83552b742686c0302c80832afeb27796a0a246216c4cdb1e3763e5f6",
+      "RoughnessMap": "66c6cdbb0978ac86d6b29172435a96625a4620cb9514f39840f733161f9d5a0f",
+      "MetalnessMap": "f818a2fa866dbd2bd5b408508cc24539a1b579787aaf5bd408ffb684383ccef1"
+    }
+  },
+  "Granite": {
+    "swatch": "#8C8A84",
+    "baseMaterial": "Granite",
+    "studsPerTile": 8,
+    "roughness": 0.82,
+    "metalness": 0.05,
+    "meanRoughness": 0.82,
+    "meanMetalness": 0.05098,
+    "maxNormalError": 0.00474,
+    "wrapMismatchPixels": 0,
+    "sha256": {
+      "ColorMap": "2a4f1f434e4f125130518dcf0915e3d6ca82c519091bfeb84c57e1892c045ea6",
+      "NormalMap": "7fd8444e58dd452608601e30bb2e9f5369e6530c565d86241e08c5b01d57bd2d",
+      "RoughnessMap": "b5310ba3a34582e78721d9ca8d5b0f5eb542f7376ce79e557538633a70a11799",
+      "MetalnessMap": "deee6e988c9eed9d47791a92cea4a707e4d72227b885a9038e7a5232d344f208"
+    }
+  },
+  "PolishedJade": {
+    "swatch": "#1F4A3D",
+    "baseMaterial": "Marble",
+    "studsPerTile": 4,
+    "roughness": 0.22,
+    "metalness": 0,
+    "meanRoughness": 0.21999,
+    "meanMetalness": 0.0,
+    "maxNormalError": 0.00038,
+    "wrapMismatchPixels": 0,
+    "sha256": {
+      "ColorMap": "8b7c39e17b541618dc80ca1bec52139daba6d113ae4c1129dc18e66fa5c7388b",
+      "NormalMap": "19c876827783885dc73f96bc9fd65f239948d8be104fa88a78dd271073382a73",
+      "RoughnessMap": "fc555a4d9ac3c4eaf161016883da82f0105f0d8644f9760ce2a2fa352415d87d",
+      "MetalnessMap": "f818a2fa866dbd2bd5b408508cc24539a1b579787aaf5bd408ffb684383ccef1"
+    }
+  },
+  "RoofTile": {
+    "swatch": "#273542",
+    "baseMaterial": "Slate",
+    "studsPerTile": 6,
+    "roughness": 0.46,
+    "metalness": 0,
+    "meanRoughness": 0.45999,
+    "meanMetalness": 0.0,
+    "maxNormalError": 0.00591,
+    "wrapMismatchPixels": 0,
+    "sha256": {
+      "ColorMap": "660a12760baa3baaa6f890933b3bdcaaa7645c6439daf25a53db9860271f5e66",
+      "NormalMap": "873c5183f33e3bf8a3066aed6299c89e87c85dc2787085b2b303870d176b43aa",
+      "RoughnessMap": "3ecd1699c6c21832c080f4a389d13af18e8e261e9b94b567fa6e3693b22799a7",
+      "MetalnessMap": "f818a2fa866dbd2bd5b408508cc24539a1b579787aaf5bd408ffb684383ccef1"
+    }
+  },
+  "CrimsonLacquer": {
+    "swatch": "#8E2A2A",
+    "baseMaterial": "Wood",
+    "studsPerTile": 5,
+    "roughness": 0.28,
+    "metalness": 0.1,
+    "meanRoughness": 0.28001,
+    "meanMetalness": 0.10196,
+    "maxNormalError": 0.00174,
+    "wrapMismatchPixels": 0,
+    "sha256": {
+      "ColorMap": "4460f396e7f8ff27cd63bb6e204244667ac10ef1a8da5be3bd42d25d60e47393",
+      "NormalMap": "6581ef5fd039215d373b7129ea11465c84feb1475213717ca8b0cba6e73c90e9",
+      "RoughnessMap": "df1a71cb1cf5fd3aa8f21f4c1faa4a6b7c67f23ad16324d2428f8984beae85dd",
+      "MetalnessMap": "89f65b6d9e8933c91a64b17ece8ca23de69045167ada95703d1f4c4d7575ec80"
+    }
+  },
+  "ImperialGold": {
+    "swatch": "#C9A227",
+    "baseMaterial": "Metal",
+    "studsPerTile": 3,
+    "roughness": 0.3,
+    "metalness": 1,
+    "meanRoughness": 0.3,
+    "meanMetalness": 1.0,
+    "maxNormalError": 0.00241,
+    "wrapMismatchPixels": 0,
+    "sha256": {
+      "ColorMap": "fd3d9e22c85a30421d0247507ce73c210cfa084ee30908b974c2d0562c99cf85",
+      "NormalMap": "d1d573781c8de7a33de5b435e7d2ffbefc723a8adbd3576fb7c95ed75721dcc5",
+      "RoughnessMap": "f0a4c6e8cda59c83c841ce63f0a787f4be79c95590c9cf80bc21cac341d09225",
+      "MetalnessMap": "64d23bf35ed7214e88fafa339d500d5b37e1dab11a0c9f12f9373aff4ffb9c80"
+    }
+  },
+  "AgedBronze": {
+    "swatch": "#6B5B3E",
+    "baseMaterial": "Metal",
+    "studsPerTile": 4,
+    "roughness": 0.55,
+    "metalness": 0.9,
+    "meanRoughness": 0.55,
+    "meanMetalness": 0.90196,
+    "maxNormalError": 0.00431,
+    "wrapMismatchPixels": 0,
+    "sha256": {
+      "ColorMap": "4542293031c252f4b120a3eb8567a5fa8635afe5effeb49d1566fc58b6110fe6",
+      "NormalMap": "3f6db165091c52756f711612090b506d703ee69a75b948b604fd9fedbbb0d90f",
+      "RoughnessMap": "b5ba0fe1546253e7d56c440dac9e0b7247747c340ee28ce40db658e7eac4724f",
+      "MetalnessMap": "9f7463ce684f9ef88d1231358a0ddeaa2b8d99814ced04087cd3005a93e7dfec"
+    }
+  },
+  "NaturalWood": {
+    "swatch": "#845033",
+    "baseMaterial": "Wood",
+    "studsPerTile": 5,
+    "roughness": 0.64,
+    "metalness": 0,
+    "meanRoughness": 0.64,
+    "meanMetalness": 0.0,
+    "maxNormalError": 0.00425,
+    "wrapMismatchPixels": 0,
+    "sha256": {
+      "ColorMap": "8bd18c93c747efcd92669f6e2d4728fc1660d330eeeace5d2b11f70caf2d9733",
+      "NormalMap": "505431948232a5d97a4ca44879072dd199ea902202a90f0582fc83b365454964",
+      "RoughnessMap": "13c7c00590e0fe5efca7a2b8cc2cd3cafa9129a545b8e92abc8580dffc088bf6",
+      "MetalnessMap": "f818a2fa866dbd2bd5b408508cc24539a1b579787aaf5bd408ffb684383ccef1"
+    }
+  },
+  "Bark": {
+    "swatch": "#594236",
+    "baseMaterial": "Wood",
+    "studsPerTile": 6,
+    "roughness": 0.9,
+    "metalness": 0,
+    "meanRoughness": 0.9,
+    "meanMetalness": 0.0,
+    "maxNormalError": 0.00517,
+    "wrapMismatchPixels": 0,
+    "sha256": {
+      "ColorMap": "7bbaa82e92bb0e38fdef5e5afe74b47fe6a8e83cc07f95b548fd12402bf40342",
+      "NormalMap": "a1267d9b5fef64f0492dd56d498cdfe77c1916b7aa7044d1b8c22eaad77039c0",
+      "RoughnessMap": "2a09d808a43175135db285d914e457a67ee087fbb85689e3ed87f7a59626b5c6",
+      "MetalnessMap": "f818a2fa866dbd2bd5b408508cc24539a1b579787aaf5bd408ffb684383ccef1"
+    }
+  },
+  "Foliage": {
+    "swatch": "#41633A",
+    "baseMaterial": "Grass",
+    "studsPerTile": 5,
+    "roughness": 0.75,
+    "metalness": 0,
+    "meanRoughness": 0.75,
+    "meanMetalness": 0.0,
+    "maxNormalError": 0.00597,
+    "wrapMismatchPixels": 0,
+    "sha256": {
+      "ColorMap": "b4dd503773d07dbaf07b93cf765ef2f5ebb27b64c4af3ab84f09f5bdf048c722",
+      "NormalMap": "cc15618d7751053057df38aab96bf131fb7a3416f3103a7bf2c1d2b6009048dd",
+      "RoughnessMap": "17e5f0f91a4c12c924bb5fe7eadd3f9399ce8b4603ffbfdb80aeb408584470fa",
+      "MetalnessMap": "f818a2fa866dbd2bd5b408508cc24539a1b579787aaf5bd408ffb684383ccef1"
+    }
+  },
+  "Cloth": {
+    "swatch": "#24406B",
+    "baseMaterial": "Fabric",
+    "studsPerTile": 2,
+    "roughness": 0.95,
+    "metalness": 0,
+    "meanRoughness": 0.95001,
+    "meanMetalness": 0.0,
+    "maxNormalError": 0.00307,
+    "wrapMismatchPixels": 0,
+    "sha256": {
+      "ColorMap": "50d425a51d1bad9229a447786f59b3bf32cf61ff39b9273a37944a9787987531",
+      "NormalMap": "db3544423349bd03d79169998e25c4a2050ab5c1d7fa56d0dcafb8bf4706ec5a",
+      "RoughnessMap": "a193f2c34bae04b399e70fd82650a17c323310b697bcb69c99824b1e1bfb72bc",
+      "MetalnessMap": "f818a2fa866dbd2bd5b408508cc24539a1b579787aaf5bd408ffb684383ccef1"
+    }
+  },
+  "IvoryHorn": {
+    "swatch": "#D9CDB0",
+    "baseMaterial": "Marble",
+    "studsPerTile": 3,
+    "roughness": 0.45,
+    "metalness": 0,
+    "meanRoughness": 0.45,
+    "meanMetalness": 0.0,
+    "maxNormalError": 0.00045,
+    "wrapMismatchPixels": 0,
+    "sha256": {
+      "ColorMap": "ef0c504163f90d91368a4cca565ab87a229301093411ac24e0e048b117b284a7",
+      "NormalMap": "6cc3b070ef43366e51ea3500b02384f4fa2594d3eda150ea7eabdc9a498052e4",
+      "RoughnessMap": "f1df0a31e8f93a315f53a5037291cd107bd52b8ee05d0923c29491cc5f35be48",
+      "MetalnessMap": "f818a2fa866dbd2bd5b408508cc24539a1b579787aaf5bd408ffb684383ccef1"
+    }
+  }
+}
